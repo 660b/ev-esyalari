@@ -1,11 +1,13 @@
 // ============================================================
 // SRYC - Sürüm ve İndirme Ayarları (Yeni sürümde burayı güncelleyin)
 // ============================================================
-const SURUM = "1.0.0";
-const DOSYA_BOYUTU = "368 KB";
+const SURUM = "1.1.0";
+const DOSYA_BOYUTU = "892 KB";
 const OYUN_SURUMU = "Minecraft Bedrock 26.65";
 const INDIRME_DOSYA_ADI = `EvEsyalari_v${SURUM}.mcaddon`;
 const INDIRME_YOLU = `indir/${INDIRME_DOSYA_ADI}`;
+const INDIRME_ZIP_ADI = `EvEsyalari_v${SURUM}.zip`;
+const INDIRME_ZIP_YOLU = `indir/${INDIRME_ZIP_ADI}`;
 
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
@@ -55,8 +57,10 @@ const UI_TEXT = {
     ev_title: "Ev Eşyaları Add-On",
     ev_desc: "Bedrock dünyalarına etkileşimli mobilyalar, birleşen koltuk-halı-perde-tezgah-TV ünitesi sistemleri, bilgisayar masaları, akıllı renkli lambalar, anahtarlı çelik kasa, kahve makinesi, mikrodalga, akıllı telefon, güvenlik kamerası ve banyo seti ekleyen kapsamlı ev paketi. Windows ve Mobilde test edildi, kusursuz çalışır.",
     ev_hero_badge: `${OYUN_SURUMU} • v${SURUM} • Windows & Mobil • Ücretsiz`,
-    btn_download: `Ücretsiz İndir (v${SURUM})`,
+    btn_download: `Ücretsiz İndir .mcaddon (v${SURUM})`,
+    btn_download_zip: `ZIP İndir (v${SURUM})`,
     downloading: `${INDIRME_DOSYA_ADI} indiriliyor...`,
+    downloading_zip: `${INDIRME_ZIP_ADI} indiriliyor...`,
     meta_platforms: "Windows & Mobil",
     ev_cta_items: "Tüm Eşyaları İncele",
     ev_cta_install: "Nasıl Kurulur?",
@@ -125,8 +129,10 @@ const UI_TEXT = {
     ev_title: "Home Furniture Add-On",
     ev_desc: "A massive furniture & smart-home pack for Minecraft Bedrock featuring connecting sofas, rugs, curtains, counters, TV stands, computer desks, smart RGB lamps, steel safes, coffee maker, microwave, smartphone, security cameras, and bathroom sets. Tested flawlessly on Windows & Mobile.",
     ev_hero_badge: `${OYUN_SURUMU} • v${SURUM} • Windows & Mobile • Free`,
-    btn_download: `Free Download (v${SURUM})`,
+    btn_download: `Free Download .mcaddon (v${SURUM})`,
+    btn_download_zip: `Download ZIP (v${SURUM})`,
     downloading: `Downloading ${INDIRME_DOSYA_ADI}...`,
+    downloading_zip: `Downloading ${INDIRME_ZIP_ADI}...`,
     meta_platforms: "Windows & Mobile",
     ev_cta_items: "Browse All Items",
     ev_cta_install: "How to Install?",
@@ -298,24 +304,33 @@ const ONE_CIKANLAR = [
 // ============================================================
 const SURUM_NOTLARI = [
   {
-    surum: "v1.0.0",
-    tarih: "Kapsamlı Sürüm",
-    tarih_en: "Full Release",
+    surum: "v1.1.0",
+    tarih: "Büyük İçerik ve Kararlılık Güncellemesi",
+    tarih_en: "Major Content & Stability Update",
     maddeler: [
-      "Salon, mutfak, yatak odası, banyo, elektronik, aydınlatma/dekor ve güvenlik kategorilerinde 42 etkileşimli eşya grubu (550+ blok ve eşya) eklendi.",
-      "Mutfak genişlemesi: 16 renkli birleşen tezgah & ada, lavabolu/ocaklı/fırınlı tezgahlar, mikrodalga, kahve makinesi (+4 kahve eşyası) ve pedallı çöp kutusu eklendi.",
-      "Salon ve dekor genişlemesi: 16 renkli birleşen koltuk/kanepe/L/U, birleşen halı, perde, ayna, kitaplık, şezlonglar, 8 süs bitkisi, sehpa ailesi ve birleşen TV ünitesi ailesi eklendi.",
-      "Aydınlatma ve elektronik: 38 yeni lamba modeli, 16 renkli akıllı lambalar, 5 çeşit bilgisayar masası (tek/çift/3'lü/köşe), animasyonlu TV, bilgisayar, yazıcı ve akıllı telefon eklendi.",
-      "Güvenlik: 6 kilitli kapı, sensörlü otomatik kapı, kapı zili, canlı güvenlik kamerası ve özel kilitli/anahtarlı 27 slot çelik kasa eklendi.",
-      "Windows ve Mobil (Android / iOS) cihazlarda test edildi; çok oyunculu güvenlik ve piston/patlama korumaları Minecraft Bedrock 26.65 için doğrulandı."
+      "Mutfak yenilikleri: 16 renkli birleşen mutfak tezgahı ve mutfak adası, lavabolu/ocaklı/fırınlı tezgah varyantları, mikrodalga, kahve makinesi (+4 kahve eşyası) ve pedallı çöp kutusu eklendi.",
+      "Salon ve dekor yenilikleri: 16 renkli birleşen koltuk/kanepe/L/U takımları, 16 renkli birleşen halı ve perde, birleşen ayna, 16 renkli kitaplık (12 görünür kitap yuvası), 16 renkli şezlong, 8 süs bitkisi, sehpa ailesi (4 çeşit × 8 ton) ve birleşen TV ünitesi ailesi (3 çeşit × 8 ton) eklendi.",
+      "Aydınlatma ve elektronik yenilikleri: 38 yeni lamba modeli, 16 renkli akıllı lambalar (telefon & düğme uyumlu), 5 çeşit bilgisayar masası (boş, tek, çift, 3'lü, köşe — animasyonlu ekranlı ve yazıcı bağlantılı) eklendi.",
+      "Güvenlik yenilikleri: sensörlü otomatik cam kapı, melodili kapı zili ve kendine özel kilit/anahtarlı, patlama/kırılma korumalı 27 slot çelik kasa eklendi.",
+      "Hata düzeltmeleri ve iyileştirmeler: yaratıcı envanter 8 kategori grubuna düzenlendi, çok oyunculu güvenlik ve piston/patlama korumaları eklendi, çöp kutusu kapak yönü ve kasa kilitleme düzeltildi, bilgisayar masası modelleri büyütüldü, Windows ve Mobil (Android/iOS) testleri kusursuz geçti."
     ],
     maddeler_en: [
-      "Added 42 interactive item groups (550+ blocks & items) across Living Room, Kitchen, Bedroom, Bathroom, Electronics, Lighting & Decor, and Security.",
-      "Kitchen expansion: 16-color connecting counters & islands, sink/stove/oven counters, microwave, coffee maker (+4 coffee items), and pedal trash can.",
-      "Living Room & Decor expansion: 16-color connecting sofas (L/U/Sofa), connecting rugs, curtains, mirrors, bookshelves, sun loungers, 8 plants, coffee tables, and connecting TV stands.",
-      "Lighting & Electronics: 38 designer lamps, 16-color smart RGB lamps, 5 computer desk styles, animated TV, PC, printer, and smartphone.",
-      "Security: 6 lockable doors, motion-sensor automatic door, doorbell, live security cameras, and key-locked 27-slot steel safe.",
-      "Tested flawlessly on Windows and Mobile (Android / iOS) with multiplayer safety for Minecraft Bedrock 26.65."
+      "Kitchen additions: 16-color connecting counters & islands, sink/stove/oven counter variants, microwave, coffee maker (+4 coffee items), and pedal trash can.",
+      "Living room & decor additions: 16-color connecting sofas (L/U/Sofa), connecting rugs & curtains, connecting mirror, 16-color bookshelves (12 visible book slots), 16-color sun loungers, 8 houseplants, coffee table family (4 styles × 8 tones), and connecting TV stands (3 styles × 8 tones).",
+      "Lighting & electronics additions: 38 designer lamps, 16-color smart RGB lamps (phone & switch compatible), and 5 computer desk setups (empty, single, dual, triple, corner with animated screens & printer cable support).",
+      "Security additions: motion-sensor automatic glass door, musical doorbell, and key-locked 27-slot steel safe with break & explosion protection.",
+      "Fixes & polish: organized creative inventory groups, multiplayer safety, piston/explosion protections, trash can lid & safe lock fixes, larger computer desk models, and verified flawless on Windows & Mobile."
+    ]
+  },
+  {
+    surum: "v1.0.0",
+    tarih: "İlk Sürüm",
+    tarih_en: "Initial Release",
+    maddeler: [
+      "Temel 22 eşya grubu eklendi: masa lambası, animasyonlu TV + kumanda, koltuk, 16 renkli masa-sandalye, elbise dolabı, komodin, fırın/büyük fırın, 4 buzdolabı, 6 kilitli kapı, 16 renkli yatak, şömine, müzik çalar, bilgisayar, yazıcı+kablo, tablolar, akvaryum, duvar saati, çamaşır makinesi, elektrik sistemi, banyo seti, telefon ve güvenlik kamerası."
+    ],
+    maddeler_en: [
+      "Initial 22 item groups: table lamp, animated TV + remote, armchair, 16-color tables & chairs, wardrobe, dresser, ovens, 4 fridges, 6 lockable doors, 16-color beds, fireplace, music player, computer, printer & cable, art frames, aquarium, wall clock, washing machine, electrical system, bathroom set, smartphone, and security camera."
     ]
   }
 ];
@@ -1063,6 +1078,8 @@ let downloadBound = false;
 function setupDownloadSection() {
   const btn = document.getElementById("download-btn");
   const btnText = document.getElementById("download-btn-text");
+  const zipBtn = document.getElementById("download-zip-btn");
+  const zipBtnText = document.getElementById("download-zip-btn-text");
   const metaVersion = document.getElementById("meta-version");
   const metaSize = document.getElementById("meta-size");
   const metaGame = document.getElementById("meta-game");
@@ -1072,14 +1089,18 @@ function setupDownloadSection() {
   if (btn) {
     btn.setAttribute("href", INDIRME_YOLU);
     btn.setAttribute("download", INDIRME_DOSYA_ADI);
-    if (!downloadBound) {
-      downloadBound = true;
-      btn.addEventListener("click", () => {
-        if (note) note.textContent = t("downloading");
-      });
-    }
+  }
+  if (zipBtn) {
+    zipBtn.setAttribute("href", INDIRME_ZIP_YOLU);
+    zipBtn.setAttribute("download", INDIRME_ZIP_ADI);
+  }
+  if (!downloadBound) {
+    downloadBound = true;
+    if (btn) btn.addEventListener("click", () => { if (note) note.textContent = t("downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("downloading_zip"); });
   }
   if (btnText) btnText.textContent = t("btn_download");
+  if (zipBtnText) zipBtnText.textContent = t("btn_download_zip");
   if (metaVersion) metaVersion.textContent = `v${SURUM}`;
   if (metaSize) metaSize.textContent = DOSYA_BOYUTU;
   if (metaGame) metaGame.textContent = OYUN_SURUMU;

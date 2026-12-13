@@ -1017,3 +1017,8 @@ body {
 .lang-toggle .lang-sep {
   opacity: 0.45;
 }
+
+.btn-download-zip {
+  padding: 15px 20px;
+  gap: 8px;
+}
