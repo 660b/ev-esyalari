@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ev Eşyaları Add-On — SRYC</title>
+  <meta name="description" content="SRYC Ev Eşyaları Add-On: Minecraft Bedrock 26.65 (Windows & Mobil) için 42 etkileşimli eşya grubu." />
+  <meta name="theme-color" content="#0d1117" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="SRYC" />
+  <meta property="og:title" content="Ev Eşyaları Add-On — SRYC" />
+  <meta property="og:description" content="Etkileşimli mobilyalar, mutfak seti, bilgisayar masaları, akıllı lambalar, kasa, telefon, güvenlik kamerası ve daha fazlası. Ücretsiz .mcaddon indir." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Ev Eşyaları Add-On — SRYC" />
+  <meta name="twitter:description" content="SRYC Ev Eşyaları Add-On — Minecraft Bedrock 26.65." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230d1117'/%3E%3Crect x='1' y='1' width='14' height='14' fill='%2318202c'/%3E%3Crect x='3' y='3' width='10' height='10' fill='%233fb950'/%3E%3Crect x='5' y='5' width='6' height='6' fill='%230d1117'/%3E%3Crect x='6' y='6' width='4' height='4' fill='%23e3b341'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="ev-esyalari">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SRYC">
+        <span class="brand-cube" aria-hidden="true"></span>
+        <span class="brand-name">SRYC</span>
+      </a>
+      <nav class="nav-links" aria-label="Eklenti Menüsü">
+        <a href="index.html#eklentiler" class="nav-back" data-i18n="nav_back">← Eklentiler</a>
+        <a href="#one-cikanlar" data-i18n="nav_featured">Öne Çıkanlar</a>
+        <a href="#esyalar" data-i18n="nav_items">Eşyalar</a>
+        <a href="#surum-notlari" data-i18n="nav_changelog">Neler Yeni</a>
+        <a href="#kurulum" data-i18n="nav_install">Kurulum</a>
+        <a href="#sss" data-i18n="nav_faq">SSS</a>
+        <a href="#indir" class="nav-cta" data-i18n="nav_download">İndir</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Dil değiştir / Switch language">
+          <span class="lang-opt" data-lang="tr">TR</span>
+          <span class="lang-sep">|</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="ad-slot ad-slot-top" data-ad-slot="top" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="indir">
+      <div class="container hero-inner">
+        <nav class="breadcrumb" aria-label="Sayfa Yolu">
+          <a href="index.html">SRYC</a>
+          <span aria-hidden="true">/</span>
+          <a href="index.html#eklentiler" data-i18n="nav_addons">Eklentiler</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="addon_evesyalari_name">Ev Eşyaları</span>
+        </nav>
+        <div class="hero-badge" id="hero-badge">Minecraft Bedrock 26.65 • Ücretsiz Add-On</div>
+        <h1 data-i18n="ev_title">Ev Eşyaları Add-On</h1>
+        <p class="hero-desc" data-i18n="ev_desc">
+          Bedrock dünyalarına etkileşimli mobilyalar, birleşen koltuk-halı-perde-tezgah-TV ünitesi sistemleri, bilgisayar masaları, akıllı renkli lambalar, anahtarlı çelik kasa, kahve makinesi, mikrodalga, akıllı telefon, güvenlik kamerası ve banyo seti ekleyen kapsamlı ev paketi. Windows ve Mobilde test edildi, kusursuz çalışır.
+        </p>
+        <div class="hero-actions">
+          <a href="#" id="download-btn" class="btn-download" download>
+            <span class="btn-icon" aria-hidden="true">⬇</span>
+            <span id="download-btn-text">Ücretsiz İndir (.mcaddon)</span>
+          </a>
+          <div class="download-meta" id="download-meta" aria-label="Paket Bilgileri">
+            <span class="meta-pill" id="meta-version">v1.0.0</span>
+            <span class="meta-pill" id="meta-size">368 KB</span>
+            <span class="meta-pill meta-pill-game" id="meta-game">Minecraft Bedrock 26.65</span>
+            <span class="meta-pill" data-i18n="meta_platforms">Windows &amp; Mobil</span>
+          </div>
+        </div>
+        <div class="hero-subactions">
+          <a href="#esyalar" class="btn-secondary" data-i18n="ev_cta_items">Tüm Eşyaları İncele</a>
+          <a href="#kurulum" class="btn-secondary" data-i18n="ev_cta_install">Nasıl Kurulur?</a>
+          <a href="index.html#eklentiler" class="btn-secondary" data-i18n="ev_cta_back">← Tüm Eklentiler</a>
+        </div>
+        <p id="download-note" class="download-note" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="one-cikanlar">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="featured_heading">Öne Çıkanlar</h2>
+          <p data-i18n="featured_sub">Paketin en çok dikkat çeken etkileşimli sistemleri.</p>
+        </div>
+        <div id="featured-grid" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="esyalar">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-i18n="items_heading">Paketteki Eşyalar</span> <span id="items-count-badge" class="count-badge"></span></h2>
+          <p data-i18n="items_sub">Kategori seçebilir veya arama yaparak paketteki tüm eşyaları inceleyebilirsiniz.</p>
+        </div>
+
+        <div class="items-controls">
+          <div id="category-filters" class="category-filters" role="tablist" aria-label="Eşya Kategorileri"></div>
+          <div class="search-wrap">
+            <label for="item-search" class="sr-only" data-i18n="search_item_label">Eşya ara</label>
+            <input
+              type="search"
+              id="item-search"
+              class="search-input"
+              placeholder="Eşya veya özellik ara... (ör. kasa, tezgah, bilgisayar masası, akıllı lamba)"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div id="items-grid" class="items-grid"></div>
+        <p id="items-empty" class="items-empty" data-i18n="items_empty" hidden>Aramanıza uygun eşya bulunamadı.</p>
+      </div>
+    </section>
+
+    <div class="ad-slot ad-slot-mid" data-ad-slot="mid" aria-hidden="true"></div>
+
+    <section class="section section-alt" id="galeri" hidden>
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="gallery_heading">Oyun İçi Galeri</h2>
+          <p data-i18n="gallery_sub">Büyütmek için ekran görüntülerine tıklayın.</p>
+        </div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="surum-notlari">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="changelog_heading">Neler Yeni?</h2>
+          <p data-i18n="changelog_sub">Sürüm geçmişi ve pakete eklenen özellikler.</p>
+        </div>
+        <div id="changelog-list" class="changelog-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="kurulum">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="install_heading">Nasıl Kurulur?</h2>
+          <p data-i18n="install_sub">4 basit adımda dünyana ekleyip hemen kullanmaya başlayabilirsin.</p>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step_1_title">Dosyayı İndir</h3>
+            <p data-i18n="step_1_desc">Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code id="install-filename">EvEsyalari_v1.0.0.mcaddon</code> dosyasını indir.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step_2_title">Çift Tıkla ve İçe Aktar</h3>
+            <p data-i18n="step_2_desc">İndirdiğin <code>.mcaddon</code> dosyasına dokun veya çift tıkla; Minecraft Bedrock otomatik açılır ve paketi içe aktarır.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step_3_title">Behavior Pack'i Etkinleştir</h3>
+            <p data-i18n="step_3_desc">Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Ev Eşyaları</em> paketini etkinleştir. Resource Pack otomatik bağlanır.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="step_4_title">Eşyaları Kullan</h3>
+            <p data-i18n="step_4_desc">Dünyaya girdikten sonra <strong>Yaratıcı Envanter</strong>'den veya <code>/give @s evesyalari:...</code> komutuyla eşyaları alabilir, hayatta kalma modunda üretebilirsin.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="sss">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faq_heading">Sık Sorulan Sorular</h2>
+          <p data-i18n="faq_sub">Uyumluluk, bilinen sınırlar ve kullanım hakkında merak edilenler.</p>
+        </div>
+        <div id="faq-list" class="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Görsel Önizleme" hidden>
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Kapat">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand" data-i18n="footer_ev_brand">SRYC — Ev Eşyaları Add-On</p>
+      <p class="footer-disclaimer" data-i18n="footer_disclaimer">
+        Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

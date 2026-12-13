@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Alan adınızı GitHub Pages'te yayınladıktan sonra güncelleyin
+Sitemap: https://ornek-site.github.io/evesyalari/sitemap.xml

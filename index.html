@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SRYC — Minecraft Bedrock Eklentileri</title>
+  <meta name="description" content="SRYC tarafından Minecraft Bedrock (Windows & Mobil) için geliştirilen ücretsiz, etkileşimli eklentiler ve Add-On koleksiyonu." />
+  <meta name="theme-color" content="#0d1117" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="SRYC" />
+  <meta property="og:title" content="SRYC — Minecraft Bedrock Eklentileri" />
+  <meta property="og:description" content="Minecraft Bedrock için özgün ve etkileşimli Add-On eklentilerini incele, istediğin eklentinin sayfasına gir ve ücretsiz indir." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="SRYC — Minecraft Bedrock Eklentileri" />
+  <meta name="twitter:description" content="SRYC Minecraft Bedrock eklenti merkezi." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230d1117'/%3E%3Crect x='1' y='1' width='14' height='14' fill='%2318202c'/%3E%3Crect x='3' y='3' width='10' height='10' fill='%233fb950'/%3E%3Crect x='5' y='5' width='6' height='6' fill='%230d1117'/%3E%3Crect x='6' y='6' width='4' height='4' fill='%23e3b341'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SRYC">
+        <span class="brand-cube" aria-hidden="true"></span>
+        <span class="brand-name">SRYC</span>
+      </a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="#eklentiler" data-i18n="nav_addons">Eklentiler</a>
+        <a href="#hakkinda" data-i18n="nav_about">Hakkında</a>
+        <a href="ev-esyalari.html" class="nav-cta" data-i18n="addon_evesyalari_name">Ev Eşyaları</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Dil değiştir / Switch language">
+          <span class="lang-opt" data-lang="tr">TR</span>
+          <span class="lang-sep">|</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="ad-slot ad-slot-top" data-ad-slot="top" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero hero-hub">
+      <div class="container hero-inner">
+        <div class="hero-badge" data-i18n="home_badge">SRYC • Minecraft Bedrock Add-On Merkezi</div>
+        <h1 data-i18n="home_title">SRYC Eklentileri</h1>
+        <p class="hero-desc" data-i18n="home_desc">
+          Minecraft Bedrock dünyaların için sıfırdan tasarlanan, Windows ve Mobilde kusursuz çalışan, etkileşimli ve çok oyunculu uyumlu ücretsiz eklentiler. İndirmek istediğin eklentiyi aşağıdan seçerek detay sayfasına geçebilirsin.
+        </p>
+        <div class="hero-subactions">
+          <a href="#eklentiler" class="btn-download" data-i18n="home_cta_addons">Eklentileri İncele</a>
+          <a href="#hakkinda" class="btn-secondary" data-i18n="home_cta_about">SRYC Hakkında</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="eklentiler">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-i18n="addons_heading">Eklentiler</span> <span id="addons-count-badge" class="count-badge"></span></h2>
+          <p data-i18n="addons_sub">İncelemek ve indirmek istediğin eklenti kartına tıkla.</p>
+        </div>
+
+        <div class="items-controls">
+          <div class="search-wrap">
+            <label for="addon-search" class="sr-only" data-i18n="search_addon_label">Eklenti ara</label>
+            <input
+              type="search"
+              id="addon-search"
+              class="search-input"
+              placeholder="Eklenti ara... (ör. Ev Eşyaları, mobilya)"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div id="addons-grid" class="addons-grid"></div>
+        <p id="addons-empty" class="items-empty" data-i18n="addons_empty" hidden>Aramanıza uygun eklenti bulunamadı.</p>
+      </div>
+    </section>
+
+    <div class="ad-slot ad-slot-mid" data-ad-slot="mid" aria-hidden="true"></div>
+
+    <section class="section" id="hakkinda">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="about_heading">SRYC Hakkında</h2>
+          <p data-i18n="about_sub">Tüm eklentiler tek çatı altında, düzenli ve ücretsiz.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="about_1_title">Özgün Tasarım</h3>
+            <p data-i18n="about_1_desc">Her eklentinin modelleri, dokuları ve sistemleri sıfırdan Minecraft Bedrock için hazırlanır.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="about_2_title">Windows &amp; Mobil Uyumlu</h3>
+            <p data-i18n="about_2_desc">Hem Windows hem mobil cihazlarda test edilip doğrulandı; çok oyunculu dünyalarda kusursuz çalışır.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="about_3_title">Kolay Kurulum</h3>
+            <p data-i18n="about_3_desc">Tek <code>.mcaddon</code> dosyasıyla çift tıklayıp anında dünyana ekleyebilirsin.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="about_4_title">Yeni Eklentiler Yolda</h3>
+            <p data-i18n="about_4_desc">SRYC koleksiyonu sürekli büyüyor; yeni eklentiler hazır oldukça bu listede yerini alacak.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">SRYC</p>
+      <p class="footer-disclaimer" data-i18n="footer_disclaimer">
+        Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

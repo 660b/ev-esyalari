@@ -1,0 +1,1350 @@
+// ============================================================
+// SRYC - Sürüm ve İndirme Ayarları (Yeni sürümde burayı güncelleyin)
+// ============================================================
+const SURUM = "1.0.0";
+const DOSYA_BOYUTU = "368 KB";
+const OYUN_SURUMU = "Minecraft Bedrock 26.65";
+const INDIRME_DOSYA_ADI = `EvEsyalari_v${SURUM}.mcaddon`;
+const INDIRME_YOLU = `indir/${INDIRME_DOSYA_ADI}`;
+
+// ============================================================
+// SRYC - Dil Yönetimi (TR / EN)
+// ============================================================
+let aktifDil = "tr";
+try {
+  const savedLang = localStorage.getItem("sryc_lang");
+  if (savedLang === "en" || savedLang === "tr") aktifDil = savedLang;
+} catch {}
+
+const UI_TEXT = {
+  tr: {
+    title_home: "SRYC — Minecraft Bedrock Eklentileri",
+    title_ev: "Ev Eşyaları Add-On — SRYC",
+    nav_addons: "Eklentiler",
+    nav_about: "Hakkında",
+    nav_back: "← Eklentiler",
+    nav_featured: "Öne Çıkanlar",
+    nav_items: "Eşyalar",
+    nav_changelog: "Neler Yeni",
+    nav_install: "Kurulum",
+    nav_faq: "SSS",
+    nav_download: "İndir",
+    addon_evesyalari_name: "Ev Eşyaları",
+    home_badge: "SRYC • Minecraft Bedrock Add-On Merkezi",
+    home_title: "SRYC Eklentileri",
+    home_desc: "Minecraft Bedrock dünyaların için sıfırdan tasarlanan, Windows ve Mobilde kusursuz çalışan, etkileşimli ve çok oyunculu uyumlu ücretsiz eklentiler. İndirmek istediğin eklentiyi aşağıdan seçerek detay sayfasına geçebilirsin.",
+    home_cta_addons: "Eklentileri İncele",
+    home_cta_about: "SRYC Hakkında",
+    addons_heading: "Eklentiler",
+    addons_sub: "İncelemek ve indirmek istediğin eklenti kartına tıkla.",
+    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, mobilya)",
+    addons_empty: "Aramanıza uygun eklenti bulunamadı.",
+    addons_live_badge: (n) => `${n} Yayında`,
+    addon_open_cta: "Eklenti Sayfasına Git & İndir →",
+    addon_soon_cta: "Yakında Eklenecek",
+    about_heading: "SRYC Hakkında",
+    about_sub: "Tüm eklentiler tek çatı altında, düzenli ve ücretsiz.",
+    about_1_title: "Özgün Tasarım",
+    about_1_desc: "Her eklentinin modelleri, dokuları ve sistemleri sıfırdan Minecraft Bedrock için hazırlanır.",
+    about_2_title: "Windows & Mobil Uyumlu",
+    about_2_desc: "Hem Windows hem mobil cihazlarda test edilip doğrulandı; çok oyunculu dünyalarda kusursuz çalışır.",
+    about_3_title: "Kolay Kurulum",
+    about_3_desc: "Tek <code>.mcaddon</code> dosyasıyla dokunup veya çift tıklayıp anında dünyana ekleyebilirsin.",
+    about_4_title: "Yeni Eklentiler Yolda",
+    about_4_desc: "SRYC koleksiyonu sürekli büyüyor; yeni eklentiler hazır oldukça bu listede yerini alacak.",
+    ev_title: "Ev Eşyaları Add-On",
+    ev_desc: "Bedrock dünyalarına etkileşimli mobilyalar, birleşen koltuk-halı-perde-tezgah-TV ünitesi sistemleri, bilgisayar masaları, akıllı renkli lambalar, anahtarlı çelik kasa, kahve makinesi, mikrodalga, akıllı telefon, güvenlik kamerası ve banyo seti ekleyen kapsamlı ev paketi. Windows ve Mobilde test edildi, kusursuz çalışır.",
+    ev_hero_badge: `${OYUN_SURUMU} • v${SURUM} • Windows & Mobil • Ücretsiz`,
+    btn_download: `Ücretsiz İndir (v${SURUM})`,
+    downloading: `${INDIRME_DOSYA_ADI} indiriliyor...`,
+    meta_platforms: "Windows & Mobil",
+    ev_cta_items: "Tüm Eşyaları İncele",
+    ev_cta_install: "Nasıl Kurulur?",
+    ev_cta_back: "← Tüm Eklentiler",
+    featured_heading: "Öne Çıkanlar",
+    featured_sub: "Paketin en çok dikkat çeken etkileşimli sistemleri.",
+    items_heading: "Paketteki Eşyalar",
+    items_sub: "Kategori seçebilir veya arama yaparak paketteki tüm eşyaları inceleyebilirsiniz.",
+    search_item_ph: "Eşya veya özellik ara... (ör. kasa, tezgah, bilgisayar masası, akıllı lamba)",
+    items_empty: "Aramanıza uygun eşya bulunamadı.",
+    items_badge_all: (n) => `${n} Eşya Grubu`,
+    gallery_heading: "Oyun İçi Galeri",
+    gallery_sub: "Büyütmek için ekran görüntülerine tıklayın.",
+    changelog_heading: "Neler Yeni?",
+    changelog_sub: "Sürüm geçmişi ve pakete eklenen özellikler.",
+    install_heading: "Nasıl Kurulur?",
+    install_sub: "4 basit adımda dünyana ekleyip hemen kullanmaya başlayabilirsin.",
+    step_1_title: "Dosyayı İndir",
+    step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
+    step_2_title: "Dokun / Çift Tıkla ve İçe Aktar",
+    step_2_desc: "İndirdiğin <code>.mcaddon</code> dosyasına mobilde dokun veya bilgisayarda çift tıkla; Minecraft Bedrock otomatik açılır ve paketi içe aktarır.",
+    step_3_title: "Behavior Pack'i Etkinleştir",
+    step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Ev Eşyaları</em> paketini etkinleştir. Resource Pack otomatik bağlanır.",
+    step_4_title: "Eşyaları Kullan",
+    step_4_desc: "Dünyaya girdikten sonra <strong>Yaratıcı Envanter</strong>'den veya <code>/give @s evesyalari:...</code> komutuyla eşyaları alabilir, hayatta kalma modunda üretebilirsin.",
+    faq_heading: "Sık Sorulan Sorular",
+    faq_sub: "Uyumluluk, bilinen sınırlar ve kullanım hakkında merak edilenler.",
+    footer_ev_brand: "SRYC — Ev Eşyaları Add-On",
+    footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
+  },
+  en: {
+    title_home: "SRYC — Minecraft Bedrock Add-Ons",
+    title_ev: "Home Furniture Add-On — SRYC",
+    nav_addons: "Add-Ons",
+    nav_about: "About",
+    nav_back: "← Add-Ons",
+    nav_featured: "Highlights",
+    nav_items: "Items",
+    nav_changelog: "What's New",
+    nav_install: "Install",
+    nav_faq: "FAQ",
+    nav_download: "Download",
+    addon_evesyalari_name: "Home Furniture",
+    home_badge: "SRYC • Minecraft Bedrock Add-On Hub",
+    home_title: "SRYC Add-Ons",
+    home_desc: "Free, interactive, multiplayer-safe Add-Ons built from scratch for Minecraft Bedrock and tested flawlessly on Windows and Mobile. Pick an add-on below to view details and download.",
+    home_cta_addons: "Browse Add-Ons",
+    home_cta_about: "About SRYC",
+    addons_heading: "Add-Ons",
+    addons_sub: "Click any add-on card to open its page and download.",
+    search_addon_ph: "Search add-ons... (e.g. Home Furniture, decor)",
+    addons_empty: "No add-ons matched your search.",
+    addons_live_badge: (n) => `${n} Live`,
+    addon_open_cta: "Open Add-On Page & Download →",
+    addon_soon_cta: "Coming Soon",
+    about_heading: "About SRYC",
+    about_sub: "All add-ons in one place — organized and free.",
+    about_1_title: "Original Design",
+    about_1_desc: "Every model, texture, and interactive system is crafted from scratch for Minecraft Bedrock.",
+    about_2_title: "Windows & Mobile Tested",
+    about_2_desc: "Tested on both Windows and Mobile devices with flawless performance and full multiplayer safety.",
+    about_3_title: "Easy Install",
+    about_3_desc: "Tap on mobile or double-click the single <code>.mcaddon</code> file to import directly into Minecraft.",
+    about_4_title: "More Add-Ons Coming",
+    about_4_desc: "The SRYC library keeps growing; new add-ons will appear here as soon as they are ready.",
+    ev_title: "Home Furniture Add-On",
+    ev_desc: "A massive furniture & smart-home pack for Minecraft Bedrock featuring connecting sofas, rugs, curtains, counters, TV stands, computer desks, smart RGB lamps, steel safes, coffee maker, microwave, smartphone, security cameras, and bathroom sets. Tested flawlessly on Windows & Mobile.",
+    ev_hero_badge: `${OYUN_SURUMU} • v${SURUM} • Windows & Mobile • Free`,
+    btn_download: `Free Download (v${SURUM})`,
+    downloading: `Downloading ${INDIRME_DOSYA_ADI}...`,
+    meta_platforms: "Windows & Mobile",
+    ev_cta_items: "Browse All Items",
+    ev_cta_install: "How to Install?",
+    ev_cta_back: "← All Add-Ons",
+    featured_heading: "Highlights",
+    featured_sub: "The most popular interactive systems in this pack.",
+    items_heading: "Items in This Pack",
+    items_sub: "Filter by category or search to explore every item in the add-on.",
+    search_item_ph: "Search items or features... (e.g. safe, counter, desk, smart lamp)",
+    items_empty: "No items matched your search.",
+    items_badge_all: (n) => `${n} Item Groups`,
+    gallery_heading: "In-Game Gallery",
+    gallery_sub: "Click any screenshot to enlarge.",
+    changelog_heading: "What's New?",
+    changelog_sub: "Version history and added features.",
+    install_heading: "How to Install?",
+    install_sub: "Add it to your world in 4 simple steps.",
+    step_1_title: "Download the File",
+    step_1_desc: `Click the <strong>Download</strong> button above to get <code>${INDIRME_DOSYA_ADI}</code>.`,
+    step_2_title: "Tap / Double-Click to Import",
+    step_2_desc: "Tap the <code>.mcaddon</code> file on mobile or double-click on PC; Minecraft Bedrock opens and imports automatically.",
+    step_3_title: "Enable Behavior Pack",
+    step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Ev Eşyaları</em>. The Resource Pack links automatically.",
+    step_4_title: "Enjoy in Game",
+    step_4_desc: "Grab items from the <strong>Creative Inventory</strong>, craft them in Survival, or use <code>/give @s evesyalari:...</code>.",
+    faq_heading: "Frequently Asked Questions",
+    faq_sub: "Compatibility, known limits, and usage details.",
+    footer_ev_brand: "SRYC — Home Furniture Add-On",
+    footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
+  }
+};
+
+const KATEGORI_ADLARI = {
+  "Tümü": { tr: "Tümü", en: "All" },
+  "Salon": { tr: "Salon", en: "Living Room" },
+  "Mutfak": { tr: "Mutfak", en: "Kitchen" },
+  "Yatak Odası": { tr: "Yatak Odası", en: "Bedroom" },
+  "Banyo": { tr: "Banyo", en: "Bathroom" },
+  "Elektronik": { tr: "Elektronik", en: "Electronics" },
+  "Aydınlatma ve Dekor": { tr: "Aydınlatma ve Dekor", en: "Lighting & Decor" },
+  "Güvenlik": { tr: "Güvenlik", en: "Security" }
+};
+
+function t(key) {
+  return (UI_TEXT[aktifDil] && UI_TEXT[aktifDil][key]) ?? UI_TEXT.tr[key] ?? key;
+}
+
+function katAdi(kat) {
+  return KATEGORI_ADLARI[kat]?.[aktifDil] ?? kat;
+}
+
+// ============================================================
+// SRYC Eklentiler Listesi (Yeni eklenti eklemek için tek kayıt ekleyin)
+// ============================================================
+const EKLENTILER = [
+  {
+    ad: "Ev Eşyaları",
+    ad_en: "Home Furniture",
+    sayfa: "ev-esyalari.html",
+    surum: `v${SURUM}`,
+    surum_en: `v${SURUM}`,
+    oyunSurumu: OYUN_SURUMU,
+    etiket: "42 Eşya Grubu • 550+ Blok & Eşya",
+    etiket_en: "42 Item Groups • 550+ Blocks & Items",
+    durum: "yayinda",
+    aciklama: "Etkileşimli mobilyalar, birleşen koltuk-halı-perde-tezgah-TV ünitesi sistemleri, bilgisayar masaları, akıllı renkli lambalar, anahtarlı kasa, kahve makinesi, mikrodalga, çöp kutusu, akıllı telefon, güvenlik kamerası ve banyo seti.",
+    aciklama_en: "Interactive furniture, connecting sofas, rugs, curtains, counters & TV stands, computer desks, smart RGB lamps, steel safe, coffee maker, microwave, trash can, smartphone, security cameras, and bathroom set.",
+    gorsel: "",
+    ikon: "ev_esyalari"
+  },
+  {
+    ad: "Yeni SRYC Eklentileri",
+    ad_en: "New SRYC Add-Ons",
+    sayfa: "",
+    surum: "Yakında",
+    surum_en: "Soon",
+    oyunSurumu: "Minecraft Bedrock",
+    etiket: "Geliştirme Aşamasında",
+    etiket_en: "In Development",
+    durum: "yakinda",
+    aciklama: "Yeni SRYC eklentileri geliştirildikçe burada listelenecek ve kendi indirme sayfasına sahip olacak.",
+    aciklama_en: "Upcoming SRYC add-ons will be listed here with their own dedicated download pages.",
+    gorsel: "",
+    ikon: "yakinda"
+  }
+];
+
+// ============================================================
+// Ev Eşyaları Kategorileri
+// ============================================================
+const KATEGORILER = [
+  "Tümü",
+  "Salon",
+  "Mutfak",
+  "Yatak Odası",
+  "Banyo",
+  "Elektronik",
+  "Aydınlatma ve Dekor",
+  "Güvenlik"
+];
+
+// ============================================================
+// Ev Eşyaları Listesi (TR + EN)
+// ============================================================
+const ESYALAR = [
+  { ad: "Koltuk", ad_en: "Armchair", kategori: "Salon", varyasyon: "4 yön", varyasyon_en: "4 directions", aciklama: "Oturulabilir klasik tekli koltuk.", aciklama_en: "Classic sittable single armchair.", gorsel: "", ikon: "koltuk" },
+  { ad: "Renkli Birleşen Koltuk ve Kanepeler", ad_en: "Connecting Colored Sofas", kategori: "Salon", varyasyon: "16 renk • L / U / Kanepe", varyasyon_en: "16 colors • L / U / Sofa", aciklama: "16 renk, yan yana koyunca otomatik birleşen köşe/orta parçalar, hazır kanepe, L ve U takımları, oturulabilir.", aciklama_en: "16 colors with auto-connecting corners, ready-made Sofa, L and U presets, all sittable.", gorsel: "", ikon: "koltuk_renkli" },
+  { ad: "Masa ve Sandalye", ad_en: "Tables & Chairs", kategori: "Salon", varyasyon: "16 renk • 4 yuva", varyasyon_en: "16 colors • 4 slots", aciklama: "16 renk, yan yana birleşen masa ayakları, masaya 4 eşya koyma ve oturulabilir sandalye.", aciklama_en: "16 colors, connecting table legs, 4 tabletop item slots, and sittable chairs.", gorsel: "", ikon: "masa_sandalye" },
+  { ad: "Sehpa Ailesi", ad_en: "Coffee Table Family", kategori: "Salon", varyasyon: "4 çeşit • 8 ton", varyasyon_en: "4 styles • 8 tones", aciklama: "Ahşap, yarı saydam camlı, 9 slot çekmeceli ve yuvarlak sehpa; üst yüzeyde 4 eşya yuvası.", aciklama_en: "Wooden, translucent glass, 9-slot drawer, and round coffee tables with 4 tabletop display slots.", gorsel: "", ikon: "sehpa" },
+  { ad: "TV Ünitesi Ailesi", ad_en: "TV Stand Family", kategori: "Salon", varyasyon: "3 çeşit • 8 ton", varyasyon_en: "3 styles • 8 tones", aciklama: "Açık raflı, 18 slot kapaklı ve 18 slot çekmeceli TV üniteleri; yan yana otomatik birleşir, üstüne TV konur.", aciklama_en: "Open shelf, 18-slot cabinet, and 18-slot drawer TV stands that connect side-by-side.", gorsel: "", ikon: "unite" },
+  { ad: "Kitaplık", ad_en: "Bookshelf", kategori: "Salon", varyasyon: "16 renk • 12 yuva", varyasyon_en: "16 colors • 12 slots", aciklama: "16 renk, 12 kitap yuvalı depo; koyulan kitaplar raflarda görsel olarak görünür.", aciklama_en: "16 colors with 12 book storage slots; placed books appear visually on the shelves.", gorsel: "", ikon: "kitaplik" },
+  { ad: "Şezlonglar", ad_en: "Sun Loungers", kategori: "Salon", varyasyon: "16 renk • 2 blok", varyasyon_en: "16 colors • 2 blocks", aciklama: "16 renk, 2 blok boyunda eğimli sırtlıklı rahat şezlong; üzerine oturulabilir/uzanılabilir.", aciklama_en: "16 colors, 2-block-long reclining loungers you can sit and relax on.", gorsel: "", ikon: "sezlong" },
+  { ad: "Şömine", ad_en: "Fireplace", kategori: "Salon", varyasyon: "2 blok • Yakıtlı", varyasyon_en: "2 blocks • Fuel", aciklama: "Odun ve kömür yakıtıyla yanar, animasyonlu alev ve sıcak ışık verir.", aciklama_en: "Burns logs and coal with animated flames and warm light.", gorsel: "", ikon: "somine" },
+  { ad: "Televizyon + Kumanda", ad_en: "TV + Remote", kategori: "Salon", varyasyon: "8 animasyonlu kanal", varyasyon_en: "8 animated channels", aciklama: "Büyük LCD ekran, 8 animasyonlu kanal, kumandayla uzaktan kanal değiştirme ve kapatma.", aciklama_en: "Large LCD screen with 8 animated channels and remote control.", gorsel: "", ikon: "televizyon" },
+  { ad: "Müzik Çalar", ad_en: "Music Player", kategori: "Salon", varyasyon: "4 kanal", varyasyon_en: "4 channels", aciklama: "4 farklı tarzda kodla üretilen müzik ve animasyonlu ekolayzer göstergesi.", aciklama_en: "4 procedural music channels with an animated equalizer display.", gorsel: "", ikon: "muzik_calar" },
+
+  { ad: "Fırın ve Büyük Fırın", ad_en: "Modern & Double Oven", kategori: "Mutfak", varyasyon: "2 boyut", varyasyon_en: "2 sizes", aciklama: "Yalnızca yemek ve türevlerini pişirir, açılır kapak ve parlak pişirme camı.", aciklama_en: "Cooks food items with opening glass doors and glowing heating interior.", gorsel: "", ikon: "firin" },
+  { ad: "Buzdolabı", ad_en: "Refrigerator", kategori: "Mutfak", varyasyon: "4 çeşit • 27/54 slot", varyasyon_en: "4 types • 27/54 slots", aciklama: "Normal, büyük, saydam ve büyük saydam modeller; yalnızca yiyecek kabul eder.", aciklama_en: "Standard, double, glass, and double glass fridges; food-only storage.", gorsel: "", ikon: "buzdolabi" },
+  { ad: "Mutfak Tezgahı ve Mutfak Adası", ad_en: "Kitchen Counter & Island", kategori: "Mutfak", varyasyon: "16 renk • Birleşen", varyasyon_en: "16 colors • Connecting", aciklama: "16 renk, otomatik köşe/uç birleşme, mermer tabla ve üst yüzeyde 4 eşya yuvası.", aciklama_en: "16 colors with auto corner/end connecting, marble top, and 4 surface item slots.", gorsel: "", ikon: "tezgah" },
+  { ad: "Lavabolu, Ocaklı ve Fırınlı Tezgahlar", ad_en: "Sink, Stove & Oven Counters", kategori: "Mutfak", varyasyon: "3 çeşit • 16 renk", varyasyon_en: "3 types • 16 colors", aciklama: "Akan sulu eviyeli tezgah, 4 bağımsız gözlü ocaklı tezgah ve ankastre fırınlı tezgah.", aciklama_en: "Running-water sink counter, 4-burner stove counter, and built-in oven counter.", gorsel: "", ikon: "tezgah_ocak" },
+  { ad: "Mikrodalga", ad_en: "Microwave", kategori: "Mutfak", varyasyon: "Hızlı pişirme", varyasyon_en: "Fast cooking", aciklama: "Yemekleri hızlı ısıtır, açılır cam kapak, geri sayım animasyonu ve dönen yemek görünümü.", aciklama_en: "Quickly cooks food with opening glass door, countdown display, and spinning food.", gorsel: "", ikon: "mikrodalga" },
+  { ad: "Kahve Makinesi ve Kahve Çeşitleri", ad_en: "Coffee Maker & Drinks", kategori: "Mutfak", varyasyon: "Sade / Sütlü • Hız", varyasyon_en: "Black / Latte • Speed", aciklama: "Kahve Çekirdeği, Bardak, Sade ve Sütlü Kahve; içildiğinde hız efekti verir ve bardağı geri döner.", aciklama_en: "Coffee Beans, Mug, Black & Milk Coffee; grants Speed boost and returns the empty mug.", gorsel: "", ikon: "kahve" },
+  { ad: "Çöp Kutusu", ad_en: "Trash Can", kategori: "Mutfak", varyasyon: "27 slot • Pedallı", varyasyon_en: "27 slots • Pedal lid", aciklama: "Pedallı açılır metal kapak, içine bırakılan eşyaları 2 saniye sonra otomatik siler.", aciklama_en: "Pedal-opening metal lid; automatically deletes dropped items after 2 seconds.", gorsel: "", ikon: "cop" },
+
+  { ad: "Çift Kişilik Renkli Yataklar", ad_en: "Double Colored Beds", kategori: "Yatak Odası", varyasyon: "16 renk • 2×2", varyasyon_en: "16 colors • 2×2", aciklama: "16 renk çift kişilik yatak; gece uyuma, gece atlama ve yeniden doğma noktası belirleme.", aciklama_en: "16 colors 2×2 double beds with night sleep, night skip, and respawn point.", gorsel: "", ikon: "yatak" },
+  { ad: "Elbise Dolabı", ad_en: "Wardrobe", kategori: "Yatak Odası", varyasyon: "2 blok • 4 zırh yuvası", varyasyon_en: "2 blocks • 4 armor slots", aciklama: "2 blok boy, açılır çift kapak ve içeride görünür şekilde 4 parça zırh sergileme.", aciklama_en: "2-block tall double-door wardrobe that visibly displays stored armor inside.", gorsel: "", ikon: "elbise_dolabi" },
+  { ad: "Komodin", ad_en: "Dresser", kategori: "Yatak Odası", varyasyon: "27 slot", varyasyon_en: "27 slots", aciklama: "Açılır üst çekmeceli 27 slotluk depolama komodini.", aciklama_en: "27-slot storage dresser with an opening top drawer.", gorsel: "", ikon: "komodin" },
+
+  { ad: "Banyo Seti", ad_en: "Bathroom Set", kategori: "Banyo", varyasyon: "4 parça", varyasyon_en: "4 pieces", aciklama: "Akan sulu Lavabo, açılır kapılı 3 blok Duş, oturulabilir ve eğilince sifonlu Klozet, doldurulabilir Küvet.", aciklama_en: "Running-water Sink, 3-block Shower with doors, sittable flushing Toilet, and fillable Bathtub.", gorsel: "", ikon: "banyo" },
+  { ad: "Çamaşır Makinesi ve Deterjan", ad_en: "Washing Machine & Detergent", kategori: "Banyo", varyasyon: "Animasyonlu davul", varyasyon_en: "Animated drum", aciklama: "Deterjanla çalışır, köpüklü dönen davul animasyonuyla boyalı deri zırhları temizler.", aciklama_en: "Uses detergent and an animated foamy drum to wash dye off leather armor.", gorsel: "", ikon: "camasir" },
+
+  { ad: "Bilgisayar", ad_en: "Computer", kategori: "Elektronik", varyasyon: "6 uygulama", varyasyon_en: "6 apps", aciklama: "Notlar, Konumlarım, Görevler, 16×16 Çizim, Güvenlik Kameraları ve Bilgi paneli.", aciklama_en: "Notes, Waypoints, Tasks, 16×16 Pixel Paint, Security Cameras, and Info apps.", gorsel: "", ikon: "bilgisayar" },
+  { ad: "Bilgisayar Masası Ailesi", ad_en: "Computer Desk Family", kategori: "Elektronik", varyasyon: "5 çeşit • 8 ton", varyasyon_en: "5 types • 8 tones", aciklama: "Boş (4 yuvalı), Tek, Çift, 3'lü ve Köşe masalar; animasyonlu ekranlar, bilgisayar menüsü ve yazıcı kablo desteği.", aciklama_en: "Empty (4 slots), Single, Dual, Triple & Corner desks with animated screens, PC menu, and printer cables.", gorsel: "", ikon: "bmasa" },
+  { ad: "Yazıcı, Kablo ve Basılmış Resim", ad_en: "Printer, Cable & Prints", kategori: "Elektronik", varyasyon: "Kablolu baskı", varyasyon_en: "Wired printing", aciklama: "Bilgisayar veya bilgisayar masasına kabloyla bağlanır, çizimleri basıp tabloya asılabilir eşya üretir.", aciklama_en: "Connects via cable to computers/desks and prints pixel art you can hang in frames.", gorsel: "", ikon: "yazici" },
+  { ad: "Telefon", ad_en: "Smartphone", kategori: "Elektronik", varyasyon: "Akıllı Ev + Mesaj", varyasyon_en: "Smart Home + Chat", aciklama: "Akıllı Ev uzaktan kontrol paneli, köylü botlarla mesajlaşma, arama zili ve kamera uygulaması.", aciklama_en: "Smart Home remote control, villager bot messaging, ringtone calls, and camera app.", gorsel: "", ikon: "telefon" },
+  { ad: "Elektrik Sistemi", ad_en: "Electrical System", kategori: "Elektronik", varyasyon: "Düğme + Kablo", varyasyon_en: "Switch + Wire", aciklama: "Duvar düğmesi ve elektrik kablosuyla 8 alıcıya (avize, lamba, pervane) kadar uzaktan kontrol.", aciklama_en: "Wall switch and electrical wire linking up to 8 receivers (lamps, chandeliers, fans).", gorsel: "", ikon: "elektrik" },
+
+  { ad: "Masa Lambası", ad_en: "Table Lamp", kategori: "Aydınlatma ve Dekor", varyasyon: "Açık / Kapalı", varyasyon_en: "On / Off", aciklama: "Sağ tıkla veya telefondan açılıp kapanır.", aciklama_en: "Toggle on/off by right-click or via Smartphone.", gorsel: "", ikon: "lamba" },
+  { ad: "Avize ve Tavan Pervanesi", ad_en: "Chandelier & Ceiling Fan", kategori: "Aydınlatma ve Dekor", varyasyon: "Tavan • Düğmeli", varyasyon_en: "Ceiling • Switch", aciklama: "6 kollu parlak avize ve dönen kanatlı tavan pervanesi; düğmeye bağlanarak çalışır.", aciklama_en: "6-arm glowing chandelier and spinning ceiling fan controlled by wall switches.", gorsel: "", ikon: "avize" },
+  { ad: "Yeni Lamba Ailesi", ad_en: "Designer Lamp Family", kategori: "Aydınlatma ve Dekor", varyasyon: "38 model", varyasyon_en: "38 models", aciklama: "4 avize (küre, kristal, sarkıt, halka), 24 abajur (klasik/modern/başucu), 8 ayaklı lamba, kemer lamba ve bahçe direği.", aciklama_en: "4 chandeliers, 24 table lamps, 8 floor lamps, arch lamp, and garden post — all switch-compatible.", gorsel: "", ikon: "lamba_aile" },
+  { ad: "Akıllı Renkli Lambalar", ad_en: "Smart RGB Lamps", kategori: "Aydınlatma ve Dekor", varyasyon: "3 model • 16 renk", varyasyon_en: "3 models • 16 colors", aciklama: "Akıllı Ampul, Akıllı Abajur ve Akıllı Ayaklı Lamba; 16 parlak renk, telefon, düğme ve elle renk değiştirme.", aciklama_en: "Smart Bulb, Table Lamp & Floor Lamp with 16 glowing colors via phone, switch, or tap.", gorsel: "", ikon: "akilli_lamba" },
+  { ad: "Renkli Birleşen Halı", ad_en: "Connecting Colored Rugs", kategori: "Aydınlatma ve Dekor", varyasyon: "16 renk • Birleşen", varyasyon_en: "16 colors • Connecting", aciklama: "16 renk, yan yana konduğunda kenar bordürlerini otomatik birleştiren ince halı.", aciklama_en: "16 colors of thin rugs that seamlessly merge borders when placed together.", gorsel: "", ikon: "hali" },
+  { ad: "Renkli Birleşen Perde", ad_en: "Connecting Colored Curtains", kategori: "Aydınlatma ve Dekor", varyasyon: "16 renk • Açılır", varyasyon_en: "16 colors • Opening", aciklama: "16 renk, duvara asılır, yan yana birleşir ve sağ tıkla grup hâlinde açılıp kapanır.", aciklama_en: "16 colors of wall-mounted curtains that connect and open/close as a group.", gorsel: "", ikon: "perde" },
+  { ad: "Birleşen Ayna", ad_en: "Connecting Mirror", kategori: "Aydınlatma ve Dekor", varyasyon: "Duvar • Birleşen", varyasyon_en: "Wall • Connecting", aciklama: "Duvara asılır; yan yana ve üst üste konduğunda çerçevesi otomatik birleşerek büyük ayna olur.", aciklama_en: "Wall mirror that merges horizontally and vertically into large framed mirrors.", gorsel: "", ikon: "ayna" },
+  { ad: "Süs Bitkileri", ad_en: "Houseplants", kategori: "Aydınlatma ve Dekor", varyasyon: "8 çeşit", varyasyon_en: "8 varieties", aciklama: "8 farklı saksılı ev bitkisi ve kaktüs ile iç mekan dekorasyonu.", aciklama_en: "8 decorative potted plants and cacti for cozy interiors.", gorsel: "", ikon: "bitki" },
+  { ad: "Akvaryum ve Balık Yemi", ad_en: "Aquarium & Fish Food", kategori: "Aydınlatma ve Dekor", varyasyon: "2 blok • Animasyonlu", varyasyon_en: "2 blocks • Animated", aciklama: "2 blok genişliğinde cam akvaryum, yüzen renkli balıklar ve balık yemiyle besleme.", aciklama_en: "2-block glass aquarium with animated swimming fish and feeding interaction.", gorsel: "", ikon: "akvaryum" },
+  { ad: "Duvar Saati", ad_en: "Wall Clock", kategori: "Aydınlatma ve Dekor", varyasyon: "Canlı saat", varyasyon_en: "Live time", aciklama: "Oyun içi gerçek saati hareketli akrep ve yelkovanla gösterir.", aciklama_en: "Displays live in-game time with moving hour and minute hands.", gorsel: "", ikon: "duvar_saati" },
+  { ad: "Tablo ve Modern Ev Tabloları", ad_en: "Frames & Modern Art", kategori: "Aydınlatma ve Dekor", varyasyon: "7 boyut • 3 çerçeve", varyasyon_en: "7 sizes • 3 frames", aciklama: "Basılmış resim asma çerçevesi ve 1×1'den 4×2'ye kadar 7 boyutta modern ev tabloları.", aciklama_en: "Custom print frames plus multi-block modern artworks in 7 sizes.", gorsel: "", ikon: "tablo" },
+
+  { ad: "Kilitlenebilir Kapılar", ad_en: "Lockable Doors", kategori: "Güvenlik", varyasyon: "6 çeşit • Kilit + Anahtar", varyasyon_en: "6 types • Lock + Key", aciklama: "Meşe, koyu ahşap, demir, camlı, ambar ve parmaklık kapı; renk kodlu kapı kilidi ve anahtarı.", aciklama_en: "6 door styles with color-coded door locks and matching personal keys.", gorsel: "", ikon: "kapi" },
+  { ad: "Otomatik Kapı ve Kapı Zili", ad_en: "Automatic Door & Doorbell", kategori: "Güvenlik", varyasyon: "Sensörlü • Melodili", varyasyon_en: "Sensor • Chime", aciklama: "Oyuncu yaklaşınca otomatik açılan cam sürgülü kapı ve basıldığında melodi çalan duvar zili.", aciklama_en: "Motion-activated glass sliding door and musical wall doorbell.", gorsel: "", ikon: "otomatik_kapi" },
+  { ad: "Güvenlik Kamerası", ad_en: "Security Camera", kategori: "Güvenlik", varyasyon: "Duvar / Tavan • Alarm", varyasyon_en: "Wall / Ceiling • Alarm", aciklama: "Telefondan ve bilgisayardan canlı kamera izleme, radar ve hareket alarmı.", aciklama_en: "Live camera viewing from Phone or PC with radar and motion alerts.", gorsel: "", ikon: "kamera" },
+  { ad: "Kasa, Kasa Kilidi ve Kasa Anahtarı", ad_en: "Steel Safe, Lock & Key", kategori: "Güvenlik", varyasyon: "27 slot • Korumalı", varyasyon_en: "27 slots • Protected", aciklama: "27 slotluk ağır çelik kasa; kendine özel kilit ve anahtar, kilitliyken kırılma, patlama ve yetkisiz erişime karşı tam koruma.", aciklama_en: "27-slot heavy steel safe with dedicated lock & key; break, explosion, and access protected when locked.", gorsel: "", ikon: "kasa" }
+];
+
+// ============================================================
+// Öne Çıkanlar Şeridi
+// ============================================================
+const ONE_CIKANLAR = [
+  { ad: "Bilgisayar Masaları", ad_en: "Computer Desks", aciklama: "Tek, çift, 3'lü ve köşe setup; animasyonlu ekranlar ve tam bilgisayar menüsü.", aciklama_en: "Single, dual, triple & corner setups with animated screens and full PC menu.", gorsel: "", ikon: "bmasa" },
+  { ad: "Akıllı Renkli Lambalar", ad_en: "Smart RGB Lamps", aciklama: "16 farklı renkte parlayan akıllı ampul, abajur ve ayaklı lambaları telefondan yönet.", aciklama_en: "Control 16 glowing colors on smart bulbs, table lamps & floor lamps from your phone.", gorsel: "", ikon: "akilli_lamba" },
+  { ad: "Mutfak Tezgah & Cihazlar", ad_en: "Kitchen Counters & Appliances", aciklama: "Birleşen tezgahlar, ocak, lavabo, fırın, mikrodalga, kahve makinesi ve çöp kutusu.", aciklama_en: "Connecting counters, stove, sink, ovens, microwave, coffee maker & pedal trash can.", gorsel: "", ikon: "tezgah" },
+  { ad: "Çelik Kasa & Güvenlik", ad_en: "Steel Safe & Security", aciklama: "Özel anahtarlı çelik kasa, kilitli kapılar, otomatik kapı ve canlı güvenlik kamerası.", aciklama_en: "Key-locked steel safe, lockable doors, automatic door & live security cameras.", gorsel: "", ikon: "kasa" },
+  { ad: "Birleşen Salon Mobilyaları", ad_en: "Connecting Living Room Sets", aciklama: "16 renkli birleşen koltuk, halı, perde, ayna, TV ünitesi ve sehpa aileleri.", aciklama_en: "16-color connecting sofas, rugs, curtains, mirrors, TV stands & coffee tables.", gorsel: "", ikon: "koltuk_renkli" }
+];
+
+// ============================================================
+// Sürüm Notları
+// ============================================================
+const SURUM_NOTLARI = [
+  {
+    surum: "v1.0.0",
+    tarih: "Kapsamlı Sürüm",
+    tarih_en: "Full Release",
+    maddeler: [
+      "Salon, mutfak, yatak odası, banyo, elektronik, aydınlatma/dekor ve güvenlik kategorilerinde 42 etkileşimli eşya grubu (550+ blok ve eşya) eklendi.",
+      "Mutfak genişlemesi: 16 renkli birleşen tezgah & ada, lavabolu/ocaklı/fırınlı tezgahlar, mikrodalga, kahve makinesi (+4 kahve eşyası) ve pedallı çöp kutusu eklendi.",
+      "Salon ve dekor genişlemesi: 16 renkli birleşen koltuk/kanepe/L/U, birleşen halı, perde, ayna, kitaplık, şezlonglar, 8 süs bitkisi, sehpa ailesi ve birleşen TV ünitesi ailesi eklendi.",
+      "Aydınlatma ve elektronik: 38 yeni lamba modeli, 16 renkli akıllı lambalar, 5 çeşit bilgisayar masası (tek/çift/3'lü/köşe), animasyonlu TV, bilgisayar, yazıcı ve akıllı telefon eklendi.",
+      "Güvenlik: 6 kilitli kapı, sensörlü otomatik kapı, kapı zili, canlı güvenlik kamerası ve özel kilitli/anahtarlı 27 slot çelik kasa eklendi.",
+      "Windows ve Mobil (Android / iOS) cihazlarda test edildi; çok oyunculu güvenlik ve piston/patlama korumaları Minecraft Bedrock 26.65 için doğrulandı."
+    ],
+    maddeler_en: [
+      "Added 42 interactive item groups (550+ blocks & items) across Living Room, Kitchen, Bedroom, Bathroom, Electronics, Lighting & Decor, and Security.",
+      "Kitchen expansion: 16-color connecting counters & islands, sink/stove/oven counters, microwave, coffee maker (+4 coffee items), and pedal trash can.",
+      "Living Room & Decor expansion: 16-color connecting sofas (L/U/Sofa), connecting rugs, curtains, mirrors, bookshelves, sun loungers, 8 plants, coffee tables, and connecting TV stands.",
+      "Lighting & Electronics: 38 designer lamps, 16-color smart RGB lamps, 5 computer desk styles, animated TV, PC, printer, and smartphone.",
+      "Security: 6 lockable doors, motion-sensor automatic door, doorbell, live security cameras, and key-locked 27-slot steel safe.",
+      "Tested flawlessly on Windows and Mobile (Android / iOS) with multiplayer safety for Minecraft Bedrock 26.65."
+    ]
+  }
+];
+
+// ============================================================
+// Galeri (assets/ekran/ klasörüne görsel koyup dosya adlarını buraya ekleyin)
+// ============================================================
+const GALERI_GORSELLERI = [];
+
+// ============================================================
+// Sık Sorulan Sorular (TR + EN)
+// ============================================================
+const SSS_LISTESI = [
+  {
+    soru: "Hangi Minecraft sürümüyle uyumlu?",
+    soru_en: "Which Minecraft version is supported?",
+    cevap: "Ev Eşyaları Add-On'u <strong>Minecraft Bedrock 26.65</strong> için geliştirildi. İleri veya daha eski Bedrock sürümlerinde API değişiklikleri nedeniyle uyumsuzluk yaşanabilir.",
+    cevap_en: "Built for <strong>Minecraft Bedrock 26.65</strong>. Older or newer Bedrock versions may vary due to Script API changes."
+  },
+  {
+    soru: "Hangi cihazlarda çalışır?",
+    soru_en: "Which devices does it work on?",
+    cevap: "Paket <strong>Windows ve Mobil (Android / iOS)</strong> cihazlarda test edildi ve <strong>kusursuz çalışıyor</strong>. Konsol sürümlerinde uyumluluk henüz doğrulanmamıştır.",
+    cevap_en: "Tested on <strong>Windows and Mobile (Android / iOS)</strong> devices and works <strong>flawlessly</strong>. Console compatibility has not been verified yet."
+  },
+  {
+    soru: "Minecraft Java Edition'da çalışır mı?",
+    soru_en: "Does it work on Minecraft Java Edition?",
+    cevap: "Hayır. SRYC eklentileri yalnızca Minecraft Bedrock Edition (.mcaddon) içindir; Java Edition'da çalışmaz.",
+    cevap_en: "No. SRYC add-ons are made exclusively for Minecraft Bedrock Edition (.mcaddon) and do not work on Java Edition."
+  },
+  {
+    soru: "Arkadaşlarla çok oyunculu oynanabilir mi?",
+    soru_en: "Is it multiplayer-safe with friends?",
+    cevap: "Evet. Tüm depo, kilitli kapı, çelik kasa, akıllı lamba, telefon, bilgisayar ve pişirme sistemleri çok oyunculu dünyalarda güvenli çalışacak şekilde tasarlandı.",
+    cevap_en: "Yes. All storage, locks, steel safes, smart lamps, phones, computers, and cooking systems are designed for multiplayer safety."
+  },
+  {
+    soru: "Mevcut bir dünyaya ekleyebilir miyim?",
+    soru_en: "Can I add it to an existing world?",
+    cevap: "Evet. Mevcut dünyanızın ayarlarından <strong>Behavior Packs</strong> bölümüne girip Ev Eşyaları paketini etkinleştirebilirsiniz. Eklemeden önce dünyanızın yedeğini almanız önerilir.",
+    cevap_en: "Yes. Enable the pack under <strong>Behavior Packs</strong> in your world settings. Making a backup first is always recommended."
+  },
+  {
+    soru: "Paket ücretsiz mi?",
+    soru_en: "Is the add-on free?",
+    cevap: "Evet, SRYC üzerindeki tüm eklentiler tamamen ücretsizdir.",
+    cevap_en: "Yes, every add-on on SRYC is completely free."
+  },
+  {
+    soru: "Bilinen sınırlar nelerdir?",
+    soru_en: "Are there any known limitations?",
+    cevap: "Bedrock eklenti sınırları nedeniyle telefonda gerçek sesli arama veya video akışı yoktur (yalnızca zil sesi çalar); kamera uygulaması fotoğraf için oyunun kendi ekran görüntüsü özelliğini kullanır; mesajlaşma kişileri yapay zeka değil kural tabanlı cevaplar verir.",
+    cevap_en: "Due to Bedrock add-on limits, phone calls play ringtones without real voice/video streaming; the camera app uses the game's screenshot tool; and messaging contacts use rule-based replies."
+  }
+];
+
+// ============================================================
+// Detaylı 96×64 Piksel-Art Sahne Görselleri (Özgün SVG)
+// ============================================================
+function getPlaceholderSvg(tip) {
+  const glowColors = {
+    somine: "#f97316", lamba: "#fde047", avize: "#fde047", lamba_aile: "#fbbf24",
+    akilli_lamba: "#ec4899", televizyon: "#38bdf8", bilgisayar: "#38bdf8", bmasa: "#22d3ee",
+    akvaryum: "#0ea5e9", firin: "#f97316", tezgah_ocak: "#ef4444", mikrodalga: "#facc15",
+    telefon: "#38bdf8", kamera: "#ef4444", kasa: "#eab308", otomatik_kapi: "#38bdf8",
+    ev_esyalari: "#3fb950", muzik_calar: "#22c55e", kahve: "#d97706", ayna: "#7dd3fc"
+  };
+  const glow = glowColors[tip] || "#3fb950";
+
+  const scenes = {
+    ev_esyalari: `
+      <rect x="0" y="46" width="96" height="18" fill="#1b2433"/>
+      <rect x="0" y="46" width="96" height="2" fill="#2c3a4f"/>
+      <rect x="26" y="24" width="44" height="24" fill="#334155"/>
+      <rect x="28" y="26" width="40" height="20" fill="#475569"/>
+      <polygon points="20,25 48,7 76,25" fill="#d97706"/>
+      <polygon points="24,25 48,10 72,25" fill="#f59e0b"/>
+      <rect x="60" y="10" width="6" height="10" fill="#64748b"/>
+      <rect x="42" y="32" width="12" height="16" fill="#7c4a21"/>
+      <rect x="44" y="34" width="8" height="14" fill="#a16207"/>
+      <rect x="50" y="40" width="2" height="2" fill="#fde047"/>
+      <rect x="31" y="31" width="8" height="8" fill="#0f172a"/>
+      <rect x="32" y="32" width="6" height="6" fill="#38bdf8"/>
+      <rect x="34" y="32" width="1" height="6" fill="#bae6fd"/>
+      <rect x="57" y="31" width="8" height="8" fill="#0f172a"/>
+      <rect x="58" y="32" width="6" height="6" fill="#fde047"/>
+      <rect x="12" y="36" width="8" height="12" fill="#15803d"/>
+      <rect x="14" y="32" width="4" height="6" fill="#22c55e"/>
+      <rect x="76" y="36" width="8" height="12" fill="#15803d"/>
+      <rect x="78" y="32" width="4" height="6" fill="#22c55e"/>`,
+
+    yakinda: `
+      <rect x="0" y="48" width="96" height="16" fill="#131a26"/>
+      <rect x="28" y="14" width="40" height="34" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+      <rect x="34" y="20" width="28" height="22" fill="#0f172a"/>
+      <rect x="45" y="23" width="6" height="11" fill="#e3b341"/>
+      <rect x="45" y="36" width="6" height="4" fill="#e3b341"/>
+      <rect x="16" y="24" width="8" height="8" fill="#1e293b"/>
+      <rect x="72" y="24" width="8" height="8" fill="#1e293b"/>`,
+
+    koltuk: `
+      <rect x="0" y="49" width="96" height="15" fill="#18202c"/>
+      <rect x="26" y="16" width="44" height="22" fill="#7f1d1d"/>
+      <rect x="29" y="18" width="38" height="18" fill="#b91c1c"/>
+      <rect x="32" y="21" width="32" height="12" fill="#dc2626"/>
+      <rect x="20" y="26" width="10" height="20" fill="#6b1515"/>
+      <rect x="22" y="28" width="6" height="16" fill="#991b1b"/>
+      <rect x="66" y="26" width="10" height="20" fill="#6b1515"/>
+      <rect x="68" y="28" width="6" height="16" fill="#991b1b"/>
+      <rect x="30" y="34" width="36" height="12" fill="#ef4444"/>
+      <rect x="30" y="44" width="36" height="3" fill="#7f1d1d"/>
+      <rect x="23" y="46" width="5" height="6" fill="#451a03"/>
+      <rect x="68" y="46" width="5" height="6" fill="#451a03"/>`,
+
+    koltuk_renkli: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="10" y="20" width="76" height="18" fill="#1e3a8a"/>
+      <rect x="13" y="22" width="22" height="14" fill="#2563eb"/>
+      <rect x="37" y="22" width="22" height="14" fill="#3b82f6"/>
+      <rect x="61" y="22" width="22" height="14" fill="#2563eb"/>
+      <rect x="6" y="28" width="8" height="19" fill="#172554"/>
+      <rect x="82" y="28" width="8" height="19" fill="#172554"/>
+      <rect x="14" y="36" width="68" height="11" fill="#60a5fa"/>
+      <rect x="36" y="36" width="2" height="11" fill="#1d4ed8"/>
+      <rect x="58" y="36" width="2" height="11" fill="#1d4ed8"/>
+      <rect x="20" y="27" width="8" height="8" fill="#fbbf24"/>
+      <rect x="68" y="27" width="8" height="8" fill="#f43f5e"/>
+      <rect x="9" y="47" width="4" height="5" fill="#451a03"/>
+      <rect x="83" y="47" width="4" height="5" fill="#451a03"/>`,
+
+    masa_sandalye: `
+      <rect x="0" y="51" width="96" height="13" fill="#18202c"/>
+      <rect x="16" y="28" width="46" height="5" fill="#b45309"/>
+      <rect x="16" y="28" width="46" height="2" fill="#d97706"/>
+      <rect x="19" y="33" width="4" height="20" fill="#78350f"/>
+      <rect x="55" y="33" width="4" height="20" fill="#78350f"/>
+      <rect x="26" y="23" width="8" height="5" fill="#f8fafc"/>
+      <rect x="27" y="24" width="6" height="3" fill="#38bdf8"/>
+      <rect x="44" y="22" width="6" height="6" fill="#ef4444"/>
+      <rect x="68" y="18" width="6" height="22" fill="#15803d"/>
+      <rect x="66" y="36" width="16" height="5" fill="#22c55e"/>
+      <rect x="67" y="41" width="3" height="12" fill="#78350f"/>
+      <rect x="78" y="41" width="3" height="12" fill="#78350f"/>`,
+
+    sehpa: `
+      <rect x="0" y="51" width="96" height="13" fill="#18202c"/>
+      <rect x="18" y="32" width="60" height="5" fill="#78350f"/>
+      <rect x="24" y="33" width="48" height="3" fill="#7dd3fc" opacity="0.8"/>
+      <rect x="28" y="33" width="10" height="2" fill="#e0f2fe"/>
+      <rect x="21" y="37" width="5" height="16" fill="#451a03"/>
+      <rect x="70" y="37" width="5" height="16" fill="#451a03"/>
+      <rect x="26" y="44" width="44" height="3" fill="#92400e"/>
+      <rect x="30" y="26" width="10" height="6" fill="#f8fafc"/>
+      <rect x="32" y="28" width="6" height="2" fill="#92400e"/>
+      <rect x="54" y="25" width="14" height="7" fill="#dc2626"/>
+      <rect x="56" y="27" width="10" height="3" fill="#fde047"/>`,
+
+    unite: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="26" y="9" width="44" height="22" fill="#0f172a"/>
+      <rect x="29" y="12" width="38" height="16" fill="#1e293b"/>
+      <rect x="32" y="15" width="32" height="10" fill="#38bdf8" opacity="0.5"/>
+      <rect x="44" y="31" width="8" height="4" fill="#334155"/>
+      <rect x="8" y="35" width="80" height="4" fill="#b45309"/>
+      <rect x="8" y="39" width="80" height="13" fill="#78350f"/>
+      <rect x="11" y="41" width="22" height="9" fill="#92400e"/>
+      <rect x="37" y="41" width="22" height="9" fill="#451a03"/>
+      <rect x="39" y="44" width="18" height="2" fill="#38bdf8"/>
+      <rect x="63" y="41" width="22" height="9" fill="#92400e"/>
+      <rect x="19" y="45" width="6" height="2" fill="#cbd5e1"/>
+      <rect x="71" y="45" width="6" height="2" fill="#cbd5e1"/>
+      <rect x="12" y="52" width="4" height="4" fill="#334155"/>
+      <rect x="80" y="52" width="4" height="4" fill="#334155"/>`,
+
+    kitaplik: `
+      <rect x="0" y="54" width="96" height="10" fill="#18202c"/>
+      <rect x="24" y="8" width="48" height="48" fill="#78350f"/>
+      <rect x="28" y="12" width="40" height="11" fill="#1e293b"/>
+      <rect x="28" y="26" width="40" height="11" fill="#1e293b"/>
+      <rect x="28" y="40" width="40" height="11" fill="#1e293b"/>
+      <rect x="30" y="13" width="6" height="10" fill="#ef4444"/><rect x="37" y="14" width="5" height="9" fill="#3b82f6"/>
+      <rect x="43" y="13" width="6" height="10" fill="#22c55e"/><rect x="52" y="15" width="5" height="8" fill="#eab308"/>
+      <rect x="58" y="13" width="7" height="10" fill="#a855f7"/>
+      <rect x="30" y="27" width="7" height="10" fill="#06b6d4"/><rect x="38" y="28" width="5" height="9" fill="#f97316"/>
+      <rect x="46" y="27" width="6" height="10" fill="#ec4899"/><rect x="54" y="27" width="5" height="10" fill="#84cc16"/>
+      <rect x="31" y="41" width="6" height="10" fill="#eab308"/><rect x="38" y="42" width="6" height="9" fill="#ef4444"/>
+      <rect x="48" y="41" width="7" height="10" fill="#3b82f6"/><rect x="58" y="42" width="6" height="9" fill="#f8fafc"/>`,
+
+    sezlong: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <polygon points="16,22 34,36 30,41 12,27" fill="#0284c7"/>
+      <polygon points="18,20 34,33 32,36 16,23" fill="#38bdf8"/>
+      <rect x="30" y="36" width="50" height="7" fill="#0284c7"/>
+      <rect x="32" y="34" width="46" height="4" fill="#38bdf8"/>
+      <rect x="20" y="24" width="9" height="5" fill="#f8fafc"/>
+      <rect x="22" y="43" width="4" height="10" fill="#94a3b8"/>
+      <rect x="72" y="43" width="4" height="10" fill="#94a3b8"/>
+      <rect x="22" y="43" width="54" height="2" fill="#cbd5e1"/>`,
+
+    somine: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="30" y="4" width="36" height="16" fill="#475569"/>
+      <rect x="22" y="18" width="52" height="5" fill="#334155"/>
+      <rect x="24" y="23" width="48" height="31" fill="#64748b"/>
+      <rect x="24" y="29" width="48" height="2" fill="#475569"/>
+      <rect x="24" y="37" width="48" height="2" fill="#475569"/>
+      <rect x="32" y="30" width="32" height="24" fill="#0f172a"/>
+      <rect x="36" y="47" width="24" height="5" fill="#78350f"/>
+      <rect x="40" y="37" width="16" height="12" fill="#ea580c"/>
+      <rect x="43" y="34" width="10" height="14" fill="#f97316"/>
+      <rect x="45" y="38" width="6" height="10" fill="#fde047"/>
+      <rect x="47" y="42" width="2" height="5" fill="#fef9c3"/>
+      <rect x="38" y="33" width="2" height="2" fill="#fb923c"/>
+      <rect x="56" y="35" width="2" height="2" fill="#fde047"/>`,
+
+    televizyon: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="14" y="10" width="68" height="36" fill="#0f172a"/>
+      <rect x="17" y="13" width="62" height="30" fill="#1e293b"/>
+      <rect x="19" y="15" width="11" height="26" fill="#38bdf8"/>
+      <rect x="30" y="15" width="11" height="26" fill="#fde047"/>
+      <rect x="41" y="15" width="12" height="26" fill="#22c55e"/>
+      <rect x="53" y="15" width="12" height="26" fill="#ec4899"/>
+      <rect x="65" y="15" width="12" height="26" fill="#ef4444"/>
+      <rect x="43" y="46" width="10" height="5" fill="#334155"/>
+      <rect x="34" y="50" width="28" height="3" fill="#475569"/>
+      <rect x="76" y="44" width="3" height="2" fill="#22c55e"/>`,
+
+    muzik_calar: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="28" y="13" width="40" height="6" fill="#1e293b"/>
+      <rect x="34" y="14" width="28" height="4" fill="#0f172a"/>
+      <rect x="46" y="15" width="4" height="2" fill="#ef4444"/>
+      <rect x="20" y="19" width="56" height="33" fill="#78350f"/>
+      <rect x="23" y="22" width="50" height="27" fill="#92400e"/>
+      <rect x="26" y="25" width="16" height="18" fill="#0f172a"/>
+      <rect x="54" y="25" width="16" height="18" fill="#0f172a"/>
+      <rect x="29" y="28" width="10" height="12" fill="#334155"/>
+      <rect x="57" y="28" width="10" height="12" fill="#334155"/>
+      <rect x="44" y="26" width="2" height="14" fill="#22c55e"/>
+      <rect x="47" y="30" width="2" height="10" fill="#eab308"/>
+      <rect x="50" y="24" width="2" height="16" fill="#38bdf8"/>`,
+
+    firin: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="22" y="10" width="52" height="44" fill="#334155"/>
+      <rect x="25" y="13" width="46" height="8" fill="#1e293b"/>
+      <rect x="28" y="15" width="12" height="4" fill="#0ea5e9"/>
+      <rect x="46" y="15" width="4" height="4" fill="#94a3b8"/>
+      <rect x="53" y="15" width="4" height="4" fill="#94a3b8"/>
+      <rect x="60" y="15" width="4" height="4" fill="#ef4444"/>
+      <rect x="28" y="24" width="40" height="3" fill="#cbd5e1"/>
+      <rect x="27" y="29" width="42" height="21" fill="#0f172a"/>
+      <rect x="30" y="32" width="36" height="15" fill="#ea580c"/>
+      <rect x="34" y="35" width="28" height="9" fill="#fb923c"/>
+      <rect x="38" y="38" width="20" height="4" fill="#fde047"/>`,
+
+    buzdolabi: `
+      <rect x="0" y="54" width="96" height="10" fill="#18202c"/>
+      <rect x="28" y="6" width="40" height="50" fill="#cbd5e1"/>
+      <rect x="30" y="8" width="36" height="16" fill="#f1f5f9"/>
+      <rect x="30" y="26" width="36" height="28" fill="#e2e8f0"/>
+      <rect x="34" y="29" width="22" height="21" fill="#7dd3fc" opacity="0.55"/>
+      <rect x="34" y="35" width="22" height="2" fill="#f8fafc"/>
+      <rect x="34" y="42" width="22" height="2" fill="#f8fafc"/>
+      <rect x="37" y="31" width="5" height="4" fill="#ef4444"/>
+      <rect x="45" y="38" width="6" height="4" fill="#22c55e"/>
+      <rect x="60" y="11" width="3" height="10" fill="#475569"/>
+      <rect x="60" y="30" width="3" height="14" fill="#475569"/>`,
+
+    tezgah: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="10" y="20" width="76" height="6" fill="#f1f5f9"/>
+      <rect x="10" y="24" width="76" height="2" fill="#cbd5e1"/>
+      <rect x="12" y="26" width="72" height="28" fill="#334155"/>
+      <rect x="15" y="29" width="20" height="21" fill="#475569"/>
+      <rect x="38" y="29" width="20" height="21" fill="#475569"/>
+      <rect x="61" y="29" width="20" height="21" fill="#475569"/>
+      <rect x="31" y="35" width="2" height="8" fill="#e2e8f0"/>
+      <rect x="54" y="35" width="2" height="8" fill="#e2e8f0"/>
+      <rect x="64" y="35" width="2" height="8" fill="#e2e8f0"/>
+      <rect x="20" y="14" width="10" height="6" fill="#ef4444"/>
+      <rect x="64" y="13" width="8" height="7" fill="#38bdf8"/>`,
+
+    tezgah_ocak: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="10" y="20" width="76" height="6" fill="#1e293b"/>
+      <rect x="18" y="21" width="12" height="3" fill="#ef4444"/>
+      <rect x="34" y="21" width="12" height="3" fill="#f97316"/>
+      <rect x="54" y="21" width="14" height="3" fill="#38bdf8"/>
+      <rect x="60" y="12" width="3" height="9" fill="#cbd5e1"/>
+      <rect x="56" y="12" width="7" height="2" fill="#cbd5e1"/>
+      <rect x="12" y="26" width="72" height="28" fill="#334155"/>
+      <rect x="18" y="30" width="30" height="20" fill="#0f172a"/>
+      <rect x="21" y="33" width="24" height="14" fill="#ea580c"/>
+      <rect x="54" y="30" width="24" height="20" fill="#475569"/>`,
+
+    mikrodalga: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="14" y="18" width="68" height="32" fill="#64748b"/>
+      <rect x="17" y="21" width="44" height="26" fill="#1e293b"/>
+      <rect x="20" y="24" width="38" height="20" fill="#fef08a" opacity="0.85"/>
+      <rect x="31" y="33" width="16" height="6" fill="#b45309"/>
+      <rect x="64" y="21" width="15" height="9" fill="#0f172a"/>
+      <rect x="66" y="24" width="11" height="3" fill="#22c55e"/>
+      <rect x="66" y="34" width="4" height="4" fill="#cbd5e1"/>
+      <rect x="73" y="34" width="4" height="4" fill="#cbd5e1"/>
+      <rect x="66" y="41" width="11" height="4" fill="#38bdf8"/>`,
+
+    kahve: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="24" y="10" width="38" height="44" fill="#1e293b"/>
+      <rect x="27" y="13" width="32" height="12" fill="#334155"/>
+      <rect x="31" y="16" width="12" height="4" fill="#38bdf8"/>
+      <rect x="49" y="16" width="6" height="4" fill="#ef4444"/>
+      <rect x="29" y="25" width="28" height="24" fill="#0f172a"/>
+      <rect x="41" y="25" width="4" height="11" fill="#78350f"/>
+      <rect x="35" y="36" width="16" height="13" fill="#f8fafc"/>
+      <rect x="51" y="39" width="4" height="7" fill="#f8fafc"/>
+      <rect x="37" y="38" width="12" height="3" fill="#92400e"/>
+      <rect x="68" y="38" width="12" height="14" fill="#f8fafc"/>
+      <rect x="70" y="34" width="2" height="3" fill="#cbd5e1"/>
+      <rect x="74" y="32" width="2" height="4" fill="#cbd5e1"/>`,
+
+    cop: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="54" y="10" width="5" height="22" fill="#cbd5e1"/>
+      <rect x="59" y="13" width="3" height="16" fill="#94a3b8"/>
+      <rect x="32" y="24" width="28" height="28" fill="#cbd5e1"/>
+      <rect x="35" y="24" width="22" height="5" fill="#1e293b"/>
+      <rect x="31" y="32" width="30" height="3" fill="#475569"/>
+      <rect x="31" y="42" width="30" height="3" fill="#475569"/>
+      <rect x="34" y="51" width="24" height="3" fill="#334155"/>
+      <rect x="26" y="48" width="10" height="4" fill="#1e293b"/>`,
+
+    yatak: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="10" y="20" width="10" height="34" fill="#78350f"/>
+      <rect x="12" y="26" width="74" height="18" fill="#ef4444"/>
+      <rect x="20" y="22" width="18" height="9" fill="#f8fafc"/>
+      <rect x="20" y="26" width="18" height="3" fill="#e2e8f0"/>
+      <rect x="40" y="26" width="44" height="16" fill="#dc2626"/>
+      <rect x="40" y="32" width="44" height="4" fill="#f87171"/>
+      <rect x="10" y="42" width="76" height="6" fill="#92400e"/>
+      <rect x="12" y="48" width="6" height="6" fill="#451a03"/>
+      <rect x="78" y="48" width="6" height="6" fill="#451a03"/>`,
+
+    elbise_dolabi: `
+      <rect x="0" y="54" width="96" height="10" fill="#18202c"/>
+      <rect x="24" y="6" width="48" height="50" fill="#78350f"/>
+      <rect x="28" y="10" width="19" height="42" fill="#a16207"/>
+      <rect x="49" y="10" width="19" height="42" fill="#1e293b"/>
+      <rect x="52" y="15" width="13" height="2" fill="#cbd5e1"/>
+      <rect x="54" y="18" width="9" height="10" fill="#38bdf8"/>
+      <rect x="55" y="29" width="7" height="10" fill="#0284c7"/>
+      <rect x="43" y="28" width="2" height="8" fill="#fde047"/>`,
+
+    komodin: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="22" y="16" width="52" height="5" fill="#78350f"/>
+      <rect x="24" y="21" width="48" height="33" fill="#92400e"/>
+      <rect x="28" y="24" width="40" height="8" fill="#b45309"/>
+      <rect x="42" y="27" width="12" height="2" fill="#fde047"/>
+      <rect x="28" y="34" width="40" height="8" fill="#b45309"/>
+      <rect x="42" y="37" width="12" height="2" fill="#fde047"/>
+      <rect x="28" y="44" width="40" height="8" fill="#b45309"/>
+      <rect x="42" y="47" width="12" height="2" fill="#fde047"/>`,
+
+    banyo: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="14" y="32" width="44" height="18" fill="#f1f5f9"/>
+      <rect x="18" y="34" width="36" height="6" fill="#38bdf8"/>
+      <rect x="16" y="50" width="6" height="4" fill="#94a3b8"/>
+      <rect x="50" y="50" width="6" height="4" fill="#94a3b8"/>
+      <rect x="68" y="10" width="4" height="42" fill="#94a3b8"/>
+      <rect x="60" y="10" width="12" height="4" fill="#cbd5e1"/>
+      <rect x="61" y="16" width="2" height="12" fill="#7dd3fc"/>
+      <rect x="65" y="18" width="2" height="14" fill="#38bdf8"/>`,
+
+    camasir: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="26" y="10" width="44" height="44" fill="#e2e8f0"/>
+      <rect x="28" y="12" width="40" height="9" fill="#cbd5e1"/>
+      <rect x="31" y="14" width="12" height="5" fill="#94a3b8"/>
+      <rect x="52" y="14" width="4" height="4" fill="#38bdf8"/>
+      <rect x="59" y="14" width="5" height="5" fill="#475569"/>
+      <circle cx="48" cy="36" r="13" fill="#334155"/>
+      <circle cx="48" cy="36" r="10" fill="#0284c7"/>
+      <path d="M39,37 Q48,31 57,37 A10,10 0 0 1 39,37 Z" fill="#38bdf8"/>
+      <circle cx="44" cy="33" r="2" fill="#e0f2fe"/>
+      <circle cx="52" cy="35" r="1.5" fill="#e0f2fe"/>`,
+
+    bilgisayar: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="18" y="12" width="44" height="28" fill="#1e293b"/>
+      <rect x="21" y="15" width="38" height="22" fill="#0284c7"/>
+      <rect x="24" y="18" width="16" height="11" fill="#f8fafc"/>
+      <rect x="24" y="18" width="16" height="3" fill="#334155"/>
+      <rect x="21" y="34" width="38" height="3" fill="#0f172a"/>
+      <rect x="36" y="40" width="8" height="6" fill="#475569"/>
+      <rect x="28" y="46" width="24" height="3" fill="#64748b"/>
+      <rect x="66" y="20" width="14" height="30" fill="#334155"/>
+      <rect x="69" y="24" width="8" height="4" fill="#1e293b"/>
+      <rect x="72" y="43" width="2" height="2" fill="#22c55e"/>`,
+
+    bmasa: `
+      <rect x="0" y="54" width="96" height="10" fill="#18202c"/>
+      <rect x="6" y="36" width="84" height="5" fill="#b45309"/>
+      <rect x="9" y="41" width="5" height="15" fill="#334155"/>
+      <rect x="82" y="41" width="5" height="15" fill="#334155"/>
+      <rect x="10" y="14" width="22" height="17" fill="#0f172a"/>
+      <rect x="12" y="16" width="18" height="13" fill="#22c55e"/>
+      <rect x="34" y="10" width="28" height="21" fill="#0f172a"/>
+      <rect x="36" y="12" width="24" height="17" fill="#38bdf8"/>
+      <rect x="64" y="14" width="22" height="17" fill="#0f172a"/>
+      <rect x="66" y="16" width="18" height="13" fill="#f97316"/>
+      <rect x="44" y="31" width="8" height="5" fill="#475569"/>
+      <rect x="34" y="34" width="22" height="2" fill="#e2e8f0"/>
+      <rect x="59" y="34" width="5" height="2" fill="#cbd5e1"/>`,
+
+    yazici: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="30" y="12" width="36" height="14" fill="#f8fafc"/>
+      <rect x="34" y="16" width="28" height="2" fill="#cbd5e1"/>
+      <rect x="18" y="24" width="60" height="22" fill="#475569"/>
+      <rect x="22" y="28" width="52" height="14" fill="#334155"/>
+      <rect x="66" y="27" width="6" height="3" fill="#22c55e"/>
+      <rect x="30" y="40" width="36" height="14" fill="#f1f5f9"/>
+      <rect x="36" y="43" width="24" height="8" fill="#38bdf8"/>`,
+
+    telefon: `
+      <rect x="0" y="54" width="96" height="10" fill="#18202c"/>
+      <rect x="32" y="6" width="32" height="52" rx="4" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+      <rect x="35" y="11" width="26" height="41" fill="#1e293b"/>
+      <rect x="38" y="15" width="9" height="9" fill="#22c55e"/>
+      <rect x="49" y="15" width="9" height="9" fill="#38bdf8"/>
+      <rect x="38" y="27" width="9" height="9" fill="#f59e0b"/>
+      <rect x="49" y="27" width="9" height="9" fill="#ec4899"/>
+      <rect x="38" y="40" width="20" height="8" fill="#334155"/>
+      <rect x="44" y="54" width="8" height="2" fill="#64748b"/>`,
+
+    elektrik: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="34" y="12" width="28" height="38" fill="#e2e8f0"/>
+      <rect x="37" y="15" width="22" height="32" fill="#f8fafc"/>
+      <rect x="43" y="23" width="10" height="16" fill="#334155"/>
+      <rect x="45" y="25" width="6" height="6" fill="#22c55e"/>
+      <path d="M62,30 L78,30 L78,18" fill="none" stroke="#f59e0b" stroke-width="3"/>
+      <circle cx="78" cy="16" r="4" fill="#fde047"/>`,
+
+    lamba: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <polygon points="32,30 40,12 56,12 64,30" fill="#fde047"/>
+      <polygon points="36,30 42,14 54,14 60,30" fill="#fef08a"/>
+      <rect x="46" y="30" width="4" height="18" fill="#94a3b8"/>
+      <rect x="36" y="48" width="24" height="5" fill="#475569"/>`,
+
+    avize: `
+      <rect x="46" y="0" width="4" height="18" fill="#94a3b8"/>
+      <rect x="22" y="18" width="52" height="5" fill="#d97706"/>
+      <rect x="24" y="23" width="6" height="10" fill="#fde047"/>
+      <rect x="45" y="23" width="6" height="10" fill="#fef08a"/>
+      <rect x="66" y="23" width="6" height="10" fill="#fde047"/>
+      <circle cx="27" cy="36" r="4" fill="#fef08a" opacity="0.5"/>
+      <circle cx="48" cy="36" r="5" fill="#fef08a" opacity="0.5"/>
+      <circle cx="69" cy="36" r="4" fill="#fef08a" opacity="0.5"/>`,
+
+    lamba_aile: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="20" y="0" width="3" height="16" fill="#cbd5e1"/>
+      <circle cx="21.5" cy="20" r="6" fill="#fef08a"/>
+      <rect x="45" y="16" width="6" height="36" fill="#64748b"/>
+      <polygon points="36,22 41,10 55,10 60,22" fill="#fbbf24"/>
+      <rect x="39" y="50" width="18" height="4" fill="#475569"/>
+      <rect x="72" y="24" width="4" height="28" fill="#334155"/>
+      <rect x="68" y="18" width="12" height="8" fill="#fde047"/>`,
+
+    akilli_lamba: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="22" y="0" width="3" height="14" fill="#475569"/>
+      <circle cx="23.5" cy="22" r="8" fill="#38bdf8"/>
+      <rect x="40" y="24" width="16" height="22" fill="#ec4899"/>
+      <rect x="38" y="46" width="20" height="6" fill="#334155"/>
+      <rect x="39" y="21" width="18" height="3" fill="#334155"/>
+      <rect x="71" y="28" width="4" height="24" fill="#475569"/>
+      <circle cx="73" cy="20" r="8" fill="#a855f7"/>
+      <rect x="65" y="50" width="16" height="4" fill="#334155"/>`,
+
+    hali: `
+      <rect x="0" y="44" width="96" height="20" fill="#18202c"/>
+      <polygon points="10,48 24,22 72,22 86,48" fill="#991b1b"/>
+      <polygon points="16,45 27,25 69,25 80,45" fill="#dc2626"/>
+      <polygon points="24,42 32,28 64,28 72,42" fill="#f59e0b"/>
+      <polygon points="32,39 37,31 59,31 64,39" fill="#dc2626"/>`,
+
+    perde: `
+      <rect x="8" y="8" width="80" height="4" fill="#94a3b8"/>
+      <rect x="18" y="12" width="60" height="40" fill="#0f172a"/>
+      <rect x="22" y="16" width="52" height="32" fill="#38bdf8" opacity="0.35"/>
+      <rect x="12" y="12" width="22" height="44" fill="#7e22ce"/>
+      <rect x="16" y="12" width="4" height="44" fill="#a855f7"/>
+      <rect x="24" y="12" width="4" height="44" fill="#9333ea"/>
+      <rect x="62" y="12" width="22" height="44" fill="#7e22ce"/>
+      <rect x="68" y="12" width="4" height="44" fill="#9333ea"/>
+      <rect x="76" y="12" width="4" height="44" fill="#a855f7"/>`,
+
+    ayna: `
+      <rect x="20" y="8" width="56" height="48" fill="#475569"/>
+      <rect x="24" y="12" width="48" height="40" fill="#bae6fd"/>
+      <polygon points="24,12 42,12 24,34" fill="#f0f9ff" opacity="0.8"/>
+      <polygon points="48,12 58,12 28,52 24,52 24,44" fill="#e0f2fe" opacity="0.65"/>`,
+
+    bitki: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <polygon points="36,36 60,36 56,54 40,54" fill="#b45309"/>
+      <rect x="34" y="34" width="28" height="4" fill="#d97706"/>
+      <rect x="46" y="18" width="4" height="18" fill="#15803d"/>
+      <ellipse cx="38" cy="22" rx="10" ry="6" fill="#22c55e"/>
+      <ellipse cx="58" cy="20" rx="10" ry="6" fill="#22c55e"/>
+      <ellipse cx="48" cy="14" rx="9" ry="7" fill="#4ade80"/>
+      <rect x="72" y="40" width="12" height="14" fill="#9a3412"/>
+      <rect x="75" y="26" width="6" height="14" fill="#16a34a"/>`,
+
+    akvaryum: `
+      <rect x="0" y="52" width="96" height="12" fill="#18202c"/>
+      <rect x="10" y="12" width="76" height="42" fill="#1e293b"/>
+      <rect x="14" y="16" width="68" height="34" fill="#0284c7"/>
+      <rect x="14" y="42" width="68" height="8" fill="#d97706"/>
+      <rect x="22" y="30" width="4" height="12" fill="#22c55e"/>
+      <rect x="70" y="28" width="4" height="14" fill="#16a34a"/>
+      <rect x="28" y="24" width="10" height="5" fill="#fb923c"/>
+      <polygon points="24,23 28,26.5 24,30" fill="#f97316"/>
+      <rect x="54" y="29" width="10" height="5" fill="#fde047"/>
+      <polygon points="64,28 68,31.5 64,35" fill="#eab308"/>
+      <circle cx="44" cy="22" r="2" fill="#e0f2fe"/>
+      <circle cx="46" cy="18" r="1.5" fill="#e0f2fe"/>`,
+
+    duvar_saati: `
+      <circle cx="48" cy="32" r="22" fill="#78350f"/>
+      <circle cx="48" cy="32" r="18" fill="#f8fafc"/>
+      <rect x="47" y="16" width="2" height="4" fill="#334155"/>
+      <rect x="47" y="44" width="2" height="4" fill="#334155"/>
+      <rect x="32" y="31" width="4" height="2" fill="#334155"/>
+      <rect x="60" y="31" width="4" height="2" fill="#334155"/>
+      <rect x="47" y="20" width="2" height="13" fill="#0f172a"/>
+      <rect x="47" y="31" width="11" height="2" fill="#ef4444"/>
+      <circle cx="48" cy="32" r="2.5" fill="#0f172a"/>`,
+
+    tablo: `
+      <rect x="14" y="10" width="68" height="44" fill="#78350f"/>
+      <rect x="19" y="15" width="58" height="34" fill="#38bdf8"/>
+      <circle cx="62" cy="24" r="5" fill="#fde047"/>
+      <polygon points="19,49 38,26 56,49" fill="#15803d"/>
+      <polygon points="40,49 58,28 77,49" fill="#22c55e"/>`,
+
+    kapi: `
+      <rect x="0" y="54" width="96" height="10" fill="#18202c"/>
+      <rect x="32" y="6" width="32" height="50" fill="#78350f"/>
+      <rect x="36" y="10" width="24" height="18" fill="#a16207"/>
+      <rect x="36" y="32" width="24" height="20" fill="#a16207"/>
+      <rect x="54" y="28" width="5" height="6" fill="#eab308"/>
+      <rect x="55" y="26" width="3" height="3" fill="#fde047"/>`,
+
+    otomatik_kapi: `
+      <rect x="0" y="54" width="96" height="10" fill="#18202c"/>
+      <rect x="20" y="6" width="56" height="50" fill="#475569"/>
+      <rect x="24" y="10" width="16" height="46" fill="#7dd3fc" opacity="0.7"/>
+      <rect x="56" y="10" width="16" height="46" fill="#7dd3fc" opacity="0.7"/>
+      <rect x="40" y="10" width="16" height="46" fill="#0f172a"/>
+      <rect x="42" y="7" width="12" height="3" fill="#22c55e"/>
+      <rect x="80" y="26" width="8" height="12" fill="#e2e8f0"/>
+      <rect x="82" y="30" width="4" height="4" fill="#38bdf8"/>`,
+
+    kamera: `
+      <rect x="14" y="20" width="44" height="24" fill="#e2e8f0"/>
+      <rect x="18" y="24" width="18" height="16" fill="#0f172a"/>
+      <circle cx="27" cy="32" r="5" fill="#38bdf8"/>
+      <circle cx="27" cy="32" r="2" fill="#0f172a"/>
+      <circle cx="44" cy="27" r="2.5" fill="#ef4444"/>
+      <rect x="58" y="28" width="16" height="8" fill="#64748b"/>
+      <rect x="72" y="22" width="6" height="20" fill="#475569"/>`,
+
+    kasa: `
+      <rect x="0" y="54" width="96" height="10" fill="#18202c"/>
+      <rect x="24" y="10" width="48" height="46" fill="#334155"/>
+      <rect x="28" y="14" width="40" height="38" fill="#475569"/>
+      <rect x="24" y="18" width="4" height="8" fill="#94a3b8"/>
+      <rect x="24" y="38" width="4" height="8" fill="#94a3b8"/>
+      <circle cx="54" cy="33" r="8" fill="#cbd5e1"/>
+      <circle cx="54" cy="33" r="4" fill="#334155"/>
+      <rect x="53" y="23" width="2" height="20" fill="#e2e8f0"/>
+      <rect x="44" y="32" width="20" height="2" fill="#e2e8f0"/>
+      <rect x="33" y="29" width="10" height="11" fill="#eab308"/>
+      <rect x="35" y="31" width="6" height="7" fill="#dc2626"/>
+      <rect x="35" y="25" width="6" height="4" fill="none" stroke="#fde047" stroke-width="2"/>`
+  };
+
+  const body = scenes[tip] || scenes.ev_esyalari;
+  return `<svg class="scene-svg" viewBox="0 0 96 64" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <radialGradient id="g-${tip}" cx="50%" cy="45%" r="60%">
+        <stop offset="0%" stop-color="${glow}" stop-opacity="0.22"/>
+        <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="96" height="64" fill="#101722"/>
+    <rect width="96" height="64" fill="url(#g-${tip})"/>
+    ${body}
+  </svg>`;
+}
+
+// ============================================================
+// SRYC Ana Sayfa (Eklentiler Listesi)
+// ============================================================
+let eklentiArama = "";
+
+function pickLang(obj, field) {
+  if (aktifDil === "en" && obj[`${field}_en`] !== undefined) return obj[`${field}_en`];
+  return obj[field];
+}
+
+function applyStaticTranslations() {
+  document.documentElement.lang = aktifDil;
+  const page = document.body?.dataset?.page;
+  document.title = page === "home" ? t("title_home") : t("title_ev");
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    const val = t(key);
+    if (typeof val === "string") el.innerHTML = val;
+  });
+
+  const addonSearch = document.getElementById("addon-search");
+  if (addonSearch) addonSearch.placeholder = t("search_addon_ph");
+  const itemSearch = document.getElementById("item-search");
+  if (itemSearch) itemSearch.placeholder = t("search_item_ph");
+
+  document.querySelectorAll(".lang-toggle .lang-opt").forEach((el) => {
+    el.classList.toggle("active", el.dataset.lang === aktifDil);
+  });
+}
+
+function setupLanguageToggle() {
+  const btn = document.getElementById("lang-toggle");
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    aktifDil = aktifDil === "tr" ? "en" : "tr";
+    try { localStorage.setItem("sryc_lang", aktifDil); } catch {}
+    renderAll();
+  });
+}
+
+function renderAddons() {
+  const grid = document.getElementById("addons-grid");
+  const empty = document.getElementById("addons-empty");
+  const badge = document.getElementById("addons-count-badge");
+  if (!grid) return;
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const q = eklentiArama.trim().toLocaleLowerCase(locale);
+  const filtered = EKLENTILER.filter((e) => {
+    if (!q) return true;
+    const hay = `${e.ad} ${e.ad_en || ""} ${e.surum} ${e.oyunSurumu} ${e.etiket} ${e.etiket_en || ""} ${e.aciklama} ${e.aciklama_en || ""}`.toLocaleLowerCase(locale);
+    return hay.includes(q);
+  });
+
+  const activeCount = EKLENTILER.filter((e) => e.durum === "yayinda").length;
+  if (badge) {
+    badge.textContent = t("addons_live_badge")(activeCount);
+  }
+
+  if (filtered.length === 0) {
+    grid.innerHTML = "";
+    if (empty) empty.hidden = false;
+    return;
+  }
+
+  if (empty) empty.hidden = true;
+  grid.innerHTML = filtered.map((addon) => {
+    const ad = pickLang(addon, "ad");
+    const surum = pickLang(addon, "surum");
+    const etiket = pickLang(addon, "etiket");
+    const aciklama = pickLang(addon, "aciklama");
+    const mediaHtml = addon.gorsel
+      ? `<img src="${addon.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
+      : `<div class="item-placeholder">${getPlaceholderSvg(addon.ikon)}</div>`;
+
+    if (addon.durum === "yayinda" && addon.sayfa) {
+      return `
+        <a class="addon-card" href="${addon.sayfa}">
+          <div class="addon-media">
+            ${mediaHtml}
+            <span class="item-cat-tag">${addon.oyunSurumu}</span>
+            <span class="item-tag">${surum}</span>
+          </div>
+          <div class="addon-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+            <div class="addon-badges">
+              <span class="meta-pill">${etiket}</span>
+            </div>
+            <span class="addon-cta">${t("addon_open_cta")}</span>
+          </div>
+        </a>
+      `;
+    }
+
+    return `
+      <article class="addon-card addon-card-soon" aria-disabled="true">
+        <div class="addon-media">
+          ${mediaHtml}
+          <span class="item-cat-tag">${addon.oyunSurumu}</span>
+          <span class="item-tag">${surum}</span>
+        </div>
+        <div class="addon-body">
+          <h3>${ad}</h3>
+          <p>${aciklama}</p>
+          <div class="addon-badges">
+            <span class="meta-pill">${etiket}</span>
+          </div>
+          <span class="addon-cta addon-cta-muted">${t("addon_soon_cta")}</span>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function setupAddonSearch() {
+  const input = document.getElementById("addon-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    eklentiArama = input.value;
+    renderAddons();
+  });
+}
+
+// ============================================================
+// Ev Eşyaları Sayfası (Kategori + Arama + Galeri + SSS)
+// ============================================================
+let aktifKategori = "Tümü";
+let aramaMetni = "";
+
+let downloadBound = false;
+function setupDownloadSection() {
+  const btn = document.getElementById("download-btn");
+  const btnText = document.getElementById("download-btn-text");
+  const metaVersion = document.getElementById("meta-version");
+  const metaSize = document.getElementById("meta-size");
+  const metaGame = document.getElementById("meta-game");
+  const heroBadge = document.getElementById("hero-badge");
+  const note = document.getElementById("download-note");
+
+  if (btn) {
+    btn.setAttribute("href", INDIRME_YOLU);
+    btn.setAttribute("download", INDIRME_DOSYA_ADI);
+    if (!downloadBound) {
+      downloadBound = true;
+      btn.addEventListener("click", () => {
+        if (note) note.textContent = t("downloading");
+      });
+    }
+  }
+  if (btnText) btnText.textContent = t("btn_download");
+  if (metaVersion) metaVersion.textContent = `v${SURUM}`;
+  if (metaSize) metaSize.textContent = DOSYA_BOYUTU;
+  if (metaGame) metaGame.textContent = OYUN_SURUMU;
+  if (heroBadge) heroBadge.textContent = t("ev_hero_badge");
+}
+
+function renderFeatured() {
+  const grid = document.getElementById("featured-grid");
+  if (!grid) return;
+
+  grid.innerHTML = ONE_CIKANLAR.map((item) => {
+    const ad = pickLang(item, "ad");
+    const aciklama = pickLang(item, "aciklama");
+    const mediaHtml = item.gorsel
+      ? `<img src="${item.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
+      : `<div class="item-placeholder">${getPlaceholderSvg(item.ikon)}</div>`;
+
+    return `
+      <article class="featured-card">
+        <div class="featured-media">${mediaHtml}</div>
+        <div class="featured-body">
+          <h3>${ad}</h3>
+          <p>${aciklama}</p>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function getCategoryCount(kategori) {
+  if (kategori === "Tümü") return ESYALAR.length;
+  return ESYALAR.filter((e) => e.kategori === kategori).length;
+}
+
+function renderCategoryFilters() {
+  const wrap = document.getElementById("category-filters");
+  if (!wrap) return;
+
+  wrap.innerHTML = KATEGORILER.map((kat) => {
+    const count = getCategoryCount(kat);
+    const activeClass = kat === aktifKategori ? " active" : "";
+    return `
+      <button type="button" class="filter-btn${activeClass}" data-category="${kat}" role="tab" aria-selected="${kat === aktifKategori}">
+        <span>${katAdi(kat)}</span>
+        <span class="filter-count">(${count})</span>
+      </button>
+    `;
+  }).join("");
+
+  wrap.querySelectorAll(".filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      aktifKategori = btn.dataset.category;
+      renderCategoryFilters();
+      renderItems();
+    });
+  });
+}
+
+function renderItems() {
+  const grid = document.getElementById("items-grid");
+  const empty = document.getElementById("items-empty");
+  const countBadge = document.getElementById("items-count-badge");
+  if (!grid) return;
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const q = aramaMetni.trim().toLocaleLowerCase(locale);
+  const filtered = ESYALAR.filter((esya) => {
+    const catOk = aktifKategori === "Tümü" || esya.kategori === aktifKategori;
+    if (!catOk) return false;
+    if (!q) return true;
+    const haystack = `${esya.ad} ${esya.ad_en || ""} ${esya.kategori} ${katAdi(esya.kategori)} ${esya.varyasyon} ${esya.varyasyon_en || ""} ${esya.aciklama} ${esya.aciklama_en || ""}`.toLocaleLowerCase(locale);
+    return haystack.includes(q);
+  });
+
+  if (countBadge) {
+    countBadge.textContent = aktifKategori === "Tümü" && !q
+      ? t("items_badge_all")(ESYALAR.length)
+      : `${filtered.length} / ${ESYALAR.length}`;
+  }
+
+  if (filtered.length === 0) {
+    grid.innerHTML = "";
+    if (empty) empty.hidden = false;
+    return;
+  }
+
+  if (empty) empty.hidden = true;
+  grid.innerHTML = filtered.map((esya) => {
+    const ad = pickLang(esya, "ad");
+    const varyasyon = pickLang(esya, "varyasyon");
+    const aciklama = pickLang(esya, "aciklama");
+    const mediaHtml = esya.gorsel
+      ? `<img src="${esya.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
+      : `<div class="item-placeholder">${getPlaceholderSvg(esya.ikon)}</div>`;
+
+    return `
+      <article class="item-card">
+        <div class="item-media">
+          ${mediaHtml}
+          <span class="item-cat-tag">${katAdi(esya.kategori)}</span>
+          ${varyasyon ? `<span class="item-tag">${varyasyon}</span>` : ""}
+        </div>
+        <div class="item-body">
+          <h3>${ad}</h3>
+          <p>${aciklama}</p>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function setupSearch() {
+  const input = document.getElementById("item-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    aramaMetni = input.value;
+    renderItems();
+  });
+}
+
+function renderChangelog() {
+  const list = document.getElementById("changelog-list");
+  if (!list) return;
+
+  list.innerHTML = SURUM_NOTLARI.map((kayit) => {
+    const tarih = pickLang(kayit, "tarih");
+    const maddeler = pickLang(kayit, "maddeler");
+    return `
+      <article class="changelog-card">
+        <div class="changelog-head">
+          <span class="changelog-version">${kayit.surum}</span>
+          <span class="changelog-date">${tarih}</span>
+        </div>
+        <ul class="changelog-items">
+          ${maddeler.map((m) => `<li>${m}</li>`).join("")}
+        </ul>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderGallery() {
+  const section = document.getElementById("galeri");
+  const grid = document.getElementById("gallery-grid");
+  if (!section || !grid) return;
+
+  if (!GALERI_GORSELLERI || GALERI_GORSELLERI.length === 0) {
+    section.hidden = true;
+    return;
+  }
+
+  section.hidden = false;
+  let visibleCount = GALERI_GORSELLERI.length;
+
+  grid.innerHTML = "";
+  GALERI_GORSELLERI.forEach((item) => {
+    const src = `assets/ekran/${item.dosya}`;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "gallery-card";
+
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = item.baslik || item.dosya;
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.addEventListener("error", () => {
+      btn.remove();
+      visibleCount -= 1;
+      if (visibleCount <= 0) {
+        section.hidden = true;
+      }
+    });
+
+    const cap = document.createElement("div");
+    cap.className = "gallery-caption";
+    cap.textContent = item.aciklama ? `${item.baslik} — ${item.aciklama}` : (item.baslik || item.dosya);
+
+    btn.appendChild(img);
+    btn.appendChild(cap);
+    btn.addEventListener("click", () => openLightbox(src, cap.textContent));
+    grid.appendChild(btn);
+  });
+}
+
+function openLightbox(src, caption) {
+  const box = document.getElementById("lightbox");
+  const img = document.getElementById("lightbox-img");
+  const cap = document.getElementById("lightbox-caption");
+  if (!box || !img || !cap) return;
+
+  img.src = src;
+  img.alt = caption;
+  cap.textContent = caption;
+  box.hidden = false;
+}
+
+function setupLightbox() {
+  const box = document.getElementById("lightbox");
+  const closeBtn = document.getElementById("lightbox-close");
+  if (!box || !closeBtn) return;
+
+  const close = () => {
+    box.hidden = true;
+  };
+
+  closeBtn.addEventListener("click", close);
+  box.addEventListener("click", (e) => {
+    if (e.target === box) close();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !box.hidden) close();
+  });
+}
+
+function renderFaq() {
+  const list = document.getElementById("faq-list");
+  if (!list) return;
+
+  list.innerHTML = SSS_LISTESI.map((item, index) => `
+    <div class="faq-item${index === 0 ? " open" : ""}">
+      <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+        <span>${pickLang(item, "soru")}</span>
+        <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+      </button>
+      <div class="faq-answer">${pickLang(item, "cevap")}</div>
+    </div>
+  `).join("");
+
+  list.querySelectorAll(".faq-question").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const parent = btn.closest(".faq-item");
+      const isOpen = parent.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(isOpen));
+      btn.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+    });
+  });
+}
+
+function renderAll() {
+  applyStaticTranslations();
+  const page = document.body?.dataset?.page;
+  if (page === "home") {
+    renderAddons();
+    return;
+  }
+  setupDownloadSection();
+  renderFeatured();
+  renderCategoryFilters();
+  renderItems();
+  renderChangelog();
+  renderFaq();
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  setupLanguageToggle();
+  const page = document.body?.dataset?.page;
+  if (page === "home") {
+    setupAddonSearch();
+    renderAll();
+    return;
+  }
+
+  setupSearch();
+  renderGallery();
+  setupLightbox();
+  renderAll();
+});
