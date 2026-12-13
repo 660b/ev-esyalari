@@ -933,11 +933,11 @@ function getPlaceholderSvg(tip) {
   return `<svg class="scene-svg" viewBox="0 0 96 64" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <defs>
       <radialGradient id="g-${tip}" cx="50%" cy="45%" r="60%">
-        <stop offset="0%" stop-color="${glow}" stop-opacity="0.22"/>
-        <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+        <stop offset="0%" stop-color="${glow}" stop-opacity="0.18"/>
+        <stop offset="100%" stop-color="#181512" stop-opacity="0"/>
       </radialGradient>
     </defs>
-    <rect width="96" height="64" fill="#101722"/>
+    <rect width="96" height="64" fill="#181512"/>
     <rect width="96" height="64" fill="url(#g-${tip})"/>
     ${body}
   </svg>`;
@@ -1022,12 +1022,12 @@ function renderAddons() {
     if (addon.durum === "yayinda" && addon.sayfa) {
       return `
         <a class="addon-card" href="${addon.sayfa}">
-          <div class="addon-media">
-            ${mediaHtml}
-            <span class="item-cat-tag">${addon.oyunSurumu}</span>
-            <span class="item-tag">${surum}</span>
-          </div>
+          <div class="addon-media">${mediaHtml}</div>
           <div class="addon-body">
+            <div class="addon-eyebrow">
+              <span>${addon.oyunSurumu}</span>
+              <span>${surum}</span>
+            </div>
             <h3>${ad}</h3>
             <p>${aciklama}</p>
             <div class="addon-badges">
@@ -1041,12 +1041,12 @@ function renderAddons() {
 
     return `
       <article class="addon-card addon-card-soon" aria-disabled="true">
-        <div class="addon-media">
-          ${mediaHtml}
-          <span class="item-cat-tag">${addon.oyunSurumu}</span>
-          <span class="item-tag">${surum}</span>
-        </div>
+        <div class="addon-media">${mediaHtml}</div>
         <div class="addon-body">
+          <div class="addon-eyebrow">
+            <span>${addon.oyunSurumu}</span>
+            <span>${surum}</span>
+          </div>
           <h3>${ad}</h3>
           <p>${aciklama}</p>
           <div class="addon-badges">
@@ -1198,12 +1198,12 @@ function renderItems() {
 
     return `
       <article class="item-card">
-        <div class="item-media">
-          ${mediaHtml}
-          <span class="item-cat-tag">${katAdi(esya.kategori)}</span>
-          ${varyasyon ? `<span class="item-tag">${varyasyon}</span>` : ""}
-        </div>
+        <div class="item-media">${mediaHtml}</div>
         <div class="item-body">
+          <div class="item-meta-row">
+            <span class="item-cat-label">${katAdi(esya.kategori)}</span>
+            ${varyasyon ? `<span class="item-var-label">${varyasyon}</span>` : ""}
+          </div>
           <h3>${ad}</h3>
           <p>${aciklama}</p>
         </div>
