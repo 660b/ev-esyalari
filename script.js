@@ -1,8 +1,8 @@
 // ============================================================
 // SRYC - Sürüm ve İndirme Ayarları (Yeni sürümde burayı güncelleyin)
 // ============================================================
-const SURUM = "1.1.0";
-const DOSYA_BOYUTU = "892 KB";
+const SURUM = "1.2.0";
+const DOSYA_BOYUTU = "981 KB";
 const OYUN_SURUMU = "Minecraft Bedrock 26.65";
 const INDIRME_DOSYA_ADI = `EvEsyalari_v${SURUM}.mcaddon`;
 const INDIRME_YOLU = `indir/${INDIRME_DOSYA_ADI}`;
@@ -195,8 +195,8 @@ const EKLENTILER = [
     surum: `v${SURUM}`,
     surum_en: `v${SURUM}`,
     oyunSurumu: OYUN_SURUMU,
-    etiket: "42 Eşya Grubu • 550+ Blok & Eşya",
-    etiket_en: "42 Item Groups • 550+ Blocks & Items",
+    etiket: "56 Eşya Grubu • 600+ Blok & Eşya",
+    etiket_en: "56 Item Groups • 600+ Blocks & Items",
     durum: "yayinda",
     aciklama: "Etkileşimli mobilyalar, birleşen koltuk-halı-perde-tezgah-TV ünitesi sistemleri, bilgisayar masaları, akıllı renkli lambalar, anahtarlı kasa, kahve makinesi, mikrodalga, çöp kutusu, akıllı telefon, güvenlik kamerası ve banyo seti.",
     aciklama_en: "Interactive furniture, connecting sofas, rugs, curtains, counters & TV stands, computer desks, smart RGB lamps, steel safe, coffee maker, microwave, trash can, smartphone, security cameras, and bathroom set.",
@@ -244,7 +244,10 @@ const ESYALAR = [
   { ad: "Sehpa Ailesi", ad_en: "Coffee Table Family", kategori: "Salon", varyasyon: "4 çeşit • 8 ton", varyasyon_en: "4 styles • 8 tones", aciklama: "Ahşap, yarı saydam camlı, 9 slot çekmeceli ve yuvarlak sehpa; üst yüzeyde 4 eşya yuvası.", aciklama_en: "Wooden, translucent glass, 9-slot drawer, and round coffee tables with 4 tabletop display slots.", gorsel: "", ikon: "sehpa" },
   { ad: "TV Ünitesi Ailesi", ad_en: "TV Stand Family", kategori: "Salon", varyasyon: "3 çeşit • 8 ton", varyasyon_en: "3 styles • 8 tones", aciklama: "Açık raflı, 18 slot kapaklı ve 18 slot çekmeceli TV üniteleri; yan yana otomatik birleşir, üstüne TV konur.", aciklama_en: "Open shelf, 18-slot cabinet, and 18-slot drawer TV stands that connect side-by-side.", gorsel: "", ikon: "unite" },
   { ad: "Kitaplık", ad_en: "Bookshelf", kategori: "Salon", varyasyon: "16 renk • 12 yuva", varyasyon_en: "16 colors • 12 slots", aciklama: "16 renk, 12 kitap yuvalı depo; koyulan kitaplar raflarda görsel olarak görünür.", aciklama_en: "16 colors with 12 book storage slots; placed books appear visually on the shelves.", gorsel: "", ikon: "kitaplik" },
-  { ad: "Şezlonglar", ad_en: "Sun Loungers", kategori: "Salon", varyasyon: "16 renk • 2 blok", varyasyon_en: "16 colors • 2 blocks", aciklama: "16 renk, 2 blok boyunda eğimli sırtlıklı rahat şezlong; üzerine oturulabilir/uzanılabilir.", aciklama_en: "16 colors, 2-block-long reclining loungers you can sit and relax on.", gorsel: "", ikon: "sezlong" },
+  { ad: "Şezlonglar", ad_en: "Sun Loungers", kategori: "Salon", varyasyon: "16 renk + Ahşap", varyasyon_en: "16 colors + Wood", aciklama: "16 renkli oturulabilir şezlonglar ve dekoratif ahşap şezlong.", aciklama_en: "16-color sittable loungers plus decorative wooden slatted sun lounger.", gorsel: "", ikon: "sezlong" },
+  { ad: "Birleşen Tramplen", ad_en: "Connecting Trampoline", kategori: "Salon", varyasyon: "Birleşen • Zıplama", varyasyon_en: "Connecting • Bounce", aciklama: "Yan yana koyunca dev tramplene dönüşür; üstündeyken Zıplama Desteği verir ve yaylanarak zıplatır (Shift ile sabit durulur).", aciklama_en: "Merges side-by-side into giant trampolines; grants Jump Boost and bounces players smoothly (sneak to stand still).", gorsel: "", ikon: "tramplen" },
+  { ad: "Hamak, Salıncak ve Bahçe Şemsiyesi", ad_en: "Hammock, Swing & Umbrella", kategori: "Salon", varyasyon: "3 bahçe bloğu", varyasyon_en: "3 garden blocks", aciklama: "Gerçek boyutlu direkli hamak, A-çerçeve tenteli bahçe salıncağı ve büyük gölgelik bahçe şemsiyesi.", aciklama_en: "Life-size standing hammock, A-frame canopy garden swing, and wide garden parasol.", gorsel: "", ikon: "bahce_set" },
+  { ad: "Piyano", ad_en: "Upright Piano", kategori: "Salon", varyasyon: "4 yön • Gerçek boyut", varyasyon_en: "4 directions • Life-size", aciklama: "Parlak siyah duvar piyanosu, tuş takımı, nota sehpası ve pirinç pedallar.", aciklama_en: "Glossy black upright piano with full keyboard, music stand, and brass pedals.", gorsel: "", ikon: "piyano" },
   { ad: "Şömine", ad_en: "Fireplace", kategori: "Salon", varyasyon: "2 blok • Yakıtlı", varyasyon_en: "2 blocks • Fuel", aciklama: "Odun ve kömür yakıtıyla yanar, animasyonlu alev ve sıcak ışık verir.", aciklama_en: "Burns logs and coal with animated flames and warm light.", gorsel: "", ikon: "somine" },
   { ad: "Televizyon + Kumanda", ad_en: "TV + Remote", kategori: "Salon", varyasyon: "8 animasyonlu kanal", varyasyon_en: "8 animated channels", aciklama: "Büyük LCD ekran, 8 animasyonlu kanal, kumandayla uzaktan kanal değiştirme ve kapatma.", aciklama_en: "Large LCD screen with 8 animated channels and remote control.", gorsel: "", ikon: "televizyon" },
   { ad: "Müzik Çalar", ad_en: "Music Player", kategori: "Salon", varyasyon: "4 kanal", varyasyon_en: "4 channels", aciklama: "4 farklı tarzda kodla üretilen müzik ve animasyonlu ekolayzer göstergesi.", aciklama_en: "4 procedural music channels with an animated equalizer display.", gorsel: "", ikon: "muzik_calar" },
@@ -256,16 +259,24 @@ const ESYALAR = [
   { ad: "Mikrodalga", ad_en: "Microwave", kategori: "Mutfak", varyasyon: "Hızlı pişirme", varyasyon_en: "Fast cooking", aciklama: "Yemekleri hızlı ısıtır, açılır cam kapak, geri sayım animasyonu ve dönen yemek görünümü.", aciklama_en: "Quickly cooks food with opening glass door, countdown display, and spinning food.", gorsel: "", ikon: "mikrodalga" },
   { ad: "Kahve Makinesi ve Kahve Çeşitleri", ad_en: "Coffee Maker & Drinks", kategori: "Mutfak", varyasyon: "Sade / Sütlü • Hız", varyasyon_en: "Black / Latte • Speed", aciklama: "Kahve Çekirdeği, Bardak, Sade ve Sütlü Kahve; içildiğinde hız efekti verir ve bardağı geri döner.", aciklama_en: "Coffee Beans, Mug, Black & Milk Coffee; grants Speed boost and returns the empty mug.", gorsel: "", ikon: "kahve" },
   { ad: "Çöp Kutusu", ad_en: "Trash Can", kategori: "Mutfak", varyasyon: "27 slot • Pedallı", varyasyon_en: "27 slots • Pedal lid", aciklama: "Pedallı açılır metal kapak, içine bırakılan eşyaları 2 saniye sonra otomatik siler.", aciklama_en: "Pedal-opening metal lid; automatically deletes dropped items after 2 seconds.", gorsel: "", ikon: "cop" },
+  { ad: "Bulaşık Makinesi", ad_en: "Dishwasher", kategori: "Mutfak", varyasyon: "8 bulaşık • Fırlatmalı", varyasyon_en: "8 dishes • Auto-eject", aciklama: "Kapağı açılır, içine tabak, çatal, kaşık, bıçak, tencere ve tava konur; 10 sn yıkayıp temiz bulaşıkları önden fırlatır.", aciklama_en: "Opening door accepts plates, cutlery, pots & pans; washes for 10s with steam/water and ejects them cleanly.", gorsel: "", ikon: "bulasik" },
+  { ad: "Tabak, Çatal, Kaşık, Bıçak ve Tencereler", ad_en: "Plates, Cutlery & Cookware", kategori: "Mutfak", varyasyon: "7 çeşit • Masa/Tezgah", varyasyon_en: "7 items • Counter/Table", aciklama: "Üstüne eşya konulabilen porselen tabak, çatal-kaşık-bıçak takımı ve tezgaha oturan tencere, tava, düdüklü tencere.", aciklama_en: "Porcelain plate that holds items on top, fork/spoon/knife set, plus placeable pot, frying pan, and pressure cooker.", gorsel: "", ikon: "tabak_set" },
+  { ad: "Mikser ve Mangal", ad_en: "Stand Mixer & BBQ Grill", kategori: "Mutfak", varyasyon: "2 mutfak bloğu", varyasyon_en: "2 kitchen blocks", aciklama: "Kırmızı mutfak mikseri ve parlayan korlu ızgaralı bahçe mangalı.", aciklama_en: "Red kitchen stand mixer and glowing-ember charcoal BBQ grill.", gorsel: "", ikon: "mangal" },
 
   { ad: "Çift Kişilik Renkli Yataklar", ad_en: "Double Colored Beds", kategori: "Yatak Odası", varyasyon: "16 renk • 2×2", varyasyon_en: "16 colors • 2×2", aciklama: "16 renk çift kişilik yatak; gece uyuma, gece atlama ve yeniden doğma noktası belirleme.", aciklama_en: "16 colors 2×2 double beds with night sleep, night skip, and respawn point.", gorsel: "", ikon: "yatak" },
-  { ad: "Elbise Dolabı", ad_en: "Wardrobe", kategori: "Yatak Odası", varyasyon: "2 blok • 4 zırh yuvası", varyasyon_en: "2 blocks • 4 armor slots", aciklama: "2 blok boy, açılır çift kapak ve içeride görünür şekilde 4 parça zırh sergileme.", aciklama_en: "2-block tall double-door wardrobe that visibly displays stored armor inside.", gorsel: "", ikon: "elbise_dolabi" },
-  { ad: "Komodin", ad_en: "Dresser", kategori: "Yatak Odası", varyasyon: "27 slot", varyasyon_en: "27 slots", aciklama: "Açılır üst çekmeceli 27 slotluk depolama komodini.", aciklama_en: "27-slot storage dresser with an opening top drawer.", gorsel: "", ikon: "komodin" },
+  { ad: "Elbise Dolabı Çeşitleri", ad_en: "Wardrobe Variants", kategori: "Yatak Odası", varyasyon: "6 stil • 4 zırh yuvası", varyasyon_en: "6 styles • 4 armor slots", aciklama: "Klasik, Beyaz, Krem, Meşe, Koyu Ceviz ve Siyah 2 blokluk elbise dolapları; açılır çift kapak ve görünür zırh sergileme.", aciklama_en: "Classic, White, Cream, Oak, Dark Walnut & Black 2-block wardrobes with visible armor display.", gorsel: "", ikon: "elbise_dolabi" },
+  { ad: "Komodin Çeşitleri", ad_en: "Nightstand Variants", kategori: "Yatak Odası", varyasyon: "6 stil • 27 slot", varyasyon_en: "6 styles • 27 slots", aciklama: "Klasik, Beyaz, Krem, Meşe, Koyu Ceviz ve Siyah açılır çekmeceli 27 slotluk depolama komodinleri.", aciklama_en: "Classic, White, Cream, Oak, Dark Walnut & Black 27-slot storage nightstands.", gorsel: "", ikon: "komodin" },
+  { ad: "Aynalı Şifonyerler", ad_en: "Mirrored Dressers", kategori: "Yatak Odası", varyasyon: "5 stil • 2 blok • 27 slot", varyasyon_en: "5 styles • 2 blocks • 27 slots", aciklama: "Beyaz, Krem, Meşe, Koyu Ceviz ve Siyah 3 çekmeceli depolu şifonyer ve üstünde çerçeveli yatak odası aynası.", aciklama_en: "5 bedroom styles of 2-block 3-drawer storage dressers topped with a framed vanity mirror.", gorsel: "", ikon: "sifonyer" },
 
   { ad: "Banyo Seti", ad_en: "Bathroom Set", kategori: "Banyo", varyasyon: "4 parça", varyasyon_en: "4 pieces", aciklama: "Akan sulu Lavabo, açılır kapılı 3 blok Duş, oturulabilir ve eğilince sifonlu Klozet, doldurulabilir Küvet.", aciklama_en: "Running-water Sink, 3-block Shower with doors, sittable flushing Toilet, and fillable Bathtub.", gorsel: "", ikon: "banyo" },
-  { ad: "Çamaşır Makinesi ve Deterjan", ad_en: "Washing Machine & Detergent", kategori: "Banyo", varyasyon: "Animasyonlu davul", varyasyon_en: "Animated drum", aciklama: "Deterjanla çalışır, köpüklü dönen davul animasyonuyla boyalı deri zırhları temizler.", aciklama_en: "Uses detergent and an animated foamy drum to wash dye off leather armor.", gorsel: "", ikon: "camasir" },
+  { ad: "Çamaşır Makinesi ve Deterjan", ad_en: "Washing Machine & Detergent", kategori: "Banyo", varyasyon: "Animasyonlu davul + Kutu", varyasyon_en: "Animated drum + Box", aciklama: "Deterjanla çalışır, köpüklü dönen davul animasyonuyla boyalı deri zırhları temizler; dekoratif Deterjan Kutusu bloğu dahil.", aciklama_en: "Uses detergent and an animated foamy drum to wash leather armor; includes decorative Detergent Box block.", gorsel: "", ikon: "camasir" },
 
   { ad: "Bilgisayar", ad_en: "Computer", kategori: "Elektronik", varyasyon: "6 uygulama", varyasyon_en: "6 apps", aciklama: "Notlar, Konumlarım, Görevler, 16×16 Çizim, Güvenlik Kameraları ve Bilgi paneli.", aciklama_en: "Notes, Waypoints, Tasks, 16×16 Pixel Paint, Security Cameras, and Info apps.", gorsel: "", ikon: "bilgisayar" },
   { ad: "Bilgisayar Masası Ailesi", ad_en: "Computer Desk Family", kategori: "Elektronik", varyasyon: "5 çeşit • 8 ton", varyasyon_en: "5 types • 8 tones", aciklama: "Boş (4 yuvalı), Tek, Çift, 3'lü ve Köşe masalar; animasyonlu ekranlar, bilgisayar menüsü ve yazıcı kablo desteği.", aciklama_en: "Empty (4 slots), Single, Dual, Triple & Corner desks with animated screens, PC menu, and printer cables.", gorsel: "", ikon: "bmasa" },
+  { ad: "Monitör, Klavye, Fare ve PC Kasaları", ad_en: "Monitors, Peripherals & PC Cases", kategori: "Elektronik", varyasyon: "12 blok • RGB Flipbook", varyasyon_en: "12 blocks • RGB Flipbook", aciklama: "4 monitör, 3 klavye (RGB/mekanik), 2 fare ve 3 bilgisayar kasası (Normal, cam yanlı RGB fanlı, Mini); masa/tezgaha sıfır oturur.", aciklama_en: "4 monitors, 3 keyboards, 2 mice, and 3 PC cases (Tower, glass RGB fans, Mini) that sit flush on desks & counters.", gorsel: "", ikon: "pc_kasa" },
+  { ad: "Laptop Çeşitleri", ad_en: "Laptop Variants", kategori: "Elektronik", varyasyon: "3 model • Tam PC menü", varyasyon_en: "3 models • Full PC menu", aciklama: "Siyah, Gümüş ve RGB Oyuncu Laptopu; sağ tıkla animasyonlu ekranı ve tam bilgisayar menüsünü açar, yazıcıya bağlanır.", aciklama_en: "Black, Silver, and RGB Gaming Laptops with animated screens, full PC menu, and printer cable support.", gorsel: "", ikon: "laptop" },
+  { ad: "Robot Süpürge", ad_en: "Robot Vacuum", kategori: "Elektronik", varyasyon: "27 slot • Otomatik toplama", varyasyon_en: "27 slots • Auto-collect", aciklama: "Kapıları açmadan odada dolaşır, sadece yere düşen eşyaları toplar; sağ tıkla 27 slotluk envanterine erişilir.", aciklama_en: "Wanders rooms without opening doors, vacuums dropped floor items, and opens a 27-slot inventory on right-click.", gorsel: "", ikon: "robot_supurge" },
+  { ad: "Arcade Makinesi", ad_en: "Arcade Machine", kategori: "Elektronik", varyasyon: "Işıklı • Gerçek boyut", varyasyon_en: "Glowing • Life-size", aciklama: "Oyuncu boyunda retro arcade kabini; ışıklı üst tabela, piksel ekran, joystick ve renkli butonlar.", aciklama_en: "Standing life-size retro arcade cabinet with glowing marquee, pixel screen, joystick, and buttons.", gorsel: "", ikon: "arcade" },
   { ad: "Yazıcı, Kablo ve Basılmış Resim", ad_en: "Printer, Cable & Prints", kategori: "Elektronik", varyasyon: "Kablolu baskı", varyasyon_en: "Wired printing", aciklama: "Bilgisayar veya bilgisayar masasına kabloyla bağlanır, çizimleri basıp tabloya asılabilir eşya üretir.", aciklama_en: "Connects via cable to computers/desks and prints pixel art you can hang in frames.", gorsel: "", ikon: "yazici" },
   { ad: "Telefon", ad_en: "Smartphone", kategori: "Elektronik", varyasyon: "Akıllı Ev + Mesaj", varyasyon_en: "Smart Home + Chat", aciklama: "Akıllı Ev uzaktan kontrol paneli, köylü botlarla mesajlaşma, arama zili ve kamera uygulaması.", aciklama_en: "Smart Home remote control, villager bot messaging, ringtone calls, and camera app.", gorsel: "", ikon: "telefon" },
   { ad: "Elektrik Sistemi", ad_en: "Electrical System", kategori: "Elektronik", varyasyon: "Düğme + Kablo", varyasyon_en: "Switch + Wire", aciklama: "Duvar düğmesi ve elektrik kablosuyla 8 alıcıya (avize, lamba, pervane) kadar uzaktan kontrol.", aciklama_en: "Wall switch and electrical wire linking up to 8 receivers (lamps, chandeliers, fans).", gorsel: "", ikon: "elektrik" },
@@ -281,9 +292,12 @@ const ESYALAR = [
   { ad: "Akvaryum ve Balık Yemi", ad_en: "Aquarium & Fish Food", kategori: "Aydınlatma ve Dekor", varyasyon: "2 blok • Animasyonlu", varyasyon_en: "2 blocks • Animated", aciklama: "2 blok genişliğinde cam akvaryum, yüzen renkli balıklar ve balık yemiyle besleme.", aciklama_en: "2-block glass aquarium with animated swimming fish and feeding interaction.", gorsel: "", ikon: "akvaryum" },
   { ad: "Duvar Saati", ad_en: "Wall Clock", kategori: "Aydınlatma ve Dekor", varyasyon: "Canlı saat", varyasyon_en: "Live time", aciklama: "Oyun içi gerçek saati hareketli akrep ve yelkovanla gösterir.", aciklama_en: "Displays live in-game time with moving hour and minute hands.", gorsel: "", ikon: "duvar_saati" },
   { ad: "Tablo ve Modern Ev Tabloları", ad_en: "Frames & Modern Art", kategori: "Aydınlatma ve Dekor", varyasyon: "7 boyut • 3 çerçeve", varyasyon_en: "7 sizes • 3 frames", aciklama: "Basılmış resim asma çerçevesi ve 1×1'den 4×2'ye kadar 7 boyutta modern ev tabloları.", aciklama_en: "Custom print frames plus multi-block modern artworks in 7 sizes.", gorsel: "", ikon: "tablo" },
+  { ad: "Priz", ad_en: "Wall Outlet", kategori: "Aydınlatma ve Dekor", varyasyon: "Duvar dekoru", varyasyon_en: "Wall decor", aciklama: "Modern beyaz çift soketli duvar prizi bloğu.", aciklama_en: "Modern white double wall outlet block.", gorsel: "", ikon: "priz" },
 
   { ad: "Kilitlenebilir Kapılar", ad_en: "Lockable Doors", kategori: "Güvenlik", varyasyon: "6 çeşit • Kilit + Anahtar", varyasyon_en: "6 types • Lock + Key", aciklama: "Meşe, koyu ahşap, demir, camlı, ambar ve parmaklık kapı; renk kodlu kapı kilidi ve anahtarı.", aciklama_en: "6 door styles with color-coded door locks and matching personal keys.", gorsel: "", ikon: "kapi" },
   { ad: "Otomatik Kapı ve Kapı Zili", ad_en: "Automatic Door & Doorbell", kategori: "Güvenlik", varyasyon: "Sensörlü • Melodili", varyasyon_en: "Sensor • Chime", aciklama: "Oyuncu yaklaşınca otomatik açılan cam sürgülü kapı ve basıldığında melodi çalan duvar zili.", aciklama_en: "Motion-activated glass sliding door and musical wall doorbell.", gorsel: "", ikon: "otomatik_kapi" },
+  { ad: "Birleşen Açılır Pencereler", ad_en: "Connecting Openable Windows", kategori: "Güvenlik", varyasyon: "4 stil • Birleşen", varyasyon_en: "4 styles • Connecting", aciklama: "Beyaz, Meşe, Koyu ve Siyah pencereler; yan yana ve üst üste birleşir, sağ tıkla kanatları grup hâlinde açılıp kapanır.", aciklama_en: "White, Oak, Dark Oak & Black windows that merge horizontally/vertically and swing open together on right-click.", gorsel: "", ikon: "pencere" },
+  { ad: "Posta Kutusu", ad_en: "Mailbox", kategori: "Güvenlik", varyasyon: "4 yön • Bahçe", varyasyon_en: "4 directions • Yard", aciklama: "Kırmızı bayraklı klasik bahçe posta kutusu.", aciklama_en: "Classic yard mailbox with red flag.", gorsel: "", ikon: "posta_kutusu" },
   { ad: "Güvenlik Kamerası", ad_en: "Security Camera", kategori: "Güvenlik", varyasyon: "Duvar / Tavan • Alarm", varyasyon_en: "Wall / Ceiling • Alarm", aciklama: "Telefondan ve bilgisayardan canlı kamera izleme, radar ve hareket alarmı.", aciklama_en: "Live camera viewing from Phone or PC with radar and motion alerts.", gorsel: "", ikon: "kamera" },
   { ad: "Kasa, Kasa Kilidi ve Kasa Anahtarı", ad_en: "Steel Safe, Lock & Key", kategori: "Güvenlik", varyasyon: "27 slot • Korumalı", varyasyon_en: "27 slots • Protected", aciklama: "27 slotluk ağır çelik kasa; kendine özel kilit ve anahtar, kilitliyken kırılma, patlama ve yetkisiz erişime karşı tam koruma.", aciklama_en: "27-slot heavy steel safe with dedicated lock & key; break, explosion, and access protected when locked.", gorsel: "", ikon: "kasa" }
 ];
@@ -303,6 +317,23 @@ const ONE_CIKANLAR = [
 // Sürüm Notları
 // ============================================================
 const SURUM_NOTLARI = [
+  {
+    surum: "v1.2.0",
+    tarih: "Robot Süpürge, Bulaşık Makinesi, Laptop, Pencereler ve Bahçe Paketi",
+    tarih_en: "Robot Vacuum, Dishwasher, Laptops, Windows & Garden Pack",
+    maddeler: [
+      "Elektronik & Bilgisayar: 3 Bilgisayar Kasası (Normal, cam yanlı RGB fanlı, Mini), 3 tam bilgisayar menülü Laptop (Siyah, Gümüş, RGB Oyuncu), 4 Monitör, 3 Klavye, 2 Fare, oyuncu boyunda Arcade Makinesi ve yerdeki eşyaları toplayıp kapı açmayan 27 slotluk Robot Süpürge eklendi.",
+      "Mutfak yenilikleri: Açılır kapaklı ve yıkama bitince bulaşıkları önden fırlatan Bulaşık Makinesi, üstüne eşya konulabilen Tabak, Çatal/Kaşık/Bıçak takımı, Tencere/Tava/Düdüklü Tencere, Mikser ve parlayan korlu Mangal eklendi.",
+      "Yapı & Yatak Odası: 4 yönden birleşen açılıp kapanabilir Pencereler (Beyaz, Meşe, Koyu, Siyah), 5 yeni stil Komodin, 5 yeni stil Elbise Dolabı ve 5 stil 2 blokluk depolu Aynalı Şifonyer eklendi.",
+      "Bahçe & Dekor: Birleşen ve zıplama efekti veren Tramplen, gerçek boyutlu Hamak, Ahşap Şezlong, tenteli Salıncak, büyük Bahçe Şemsiyesi, duvar Piyanosu, Posta Kutusu, Priz ve Deterjan Kutusu eklendi."
+    ],
+    maddeler_en: [
+      "Electronics & PC: 3 PC Cases (Tower, glass RGB fans, Mini), 3 full-menu Laptops (Black, Silver, RGB Gaming), 4 Monitors, 3 Keyboards, 2 Mice, life-size Arcade Machine, and a 27-slot Robot Vacuum that collects floor items without opening doors.",
+      "Kitchen additions: Opening Dishwasher that washes and ejects dishes out the front, item-holding Porcelain Plate, Fork/Spoon/Knife set, Pot/Frying Pan/Pressure Cooker, Stand Mixer, and glowing BBQ Grill.",
+      "Building & Bedroom: 4-way connecting openable Windows (4 styles), 5 new Nightstand styles, 5 new Wardrobe styles, and 5 styles of 2-block storage Mirrored Dressers.",
+      "Garden & Decor: Connecting bouncy Trampoline with Jump Boost, life-size Hammock, Wooden Lounger, Canopy Swing, large Garden Umbrella, Upright Piano, Mailbox, Wall Outlet, and Detergent Box."
+    ]
+  },
   {
     surum: "v1.1.0",
     tarih: "Büyük İçerik ve Kararlılık Güncellemesi",
@@ -926,7 +957,121 @@ function getPlaceholderSvg(tip) {
       <rect x="44" y="32" width="20" height="2" fill="#e2e8f0"/>
       <rect x="33" y="29" width="10" height="11" fill="#eab308"/>
       <rect x="35" y="31" width="6" height="7" fill="#dc2626"/>
-      <rect x="35" y="25" width="6" height="4" fill="none" stroke="#fde047" stroke-width="2"/>`
+      <rect x="35" y="25" width="6" height="4" fill="none" stroke="#fde047" stroke-width="2"/>`,
+
+    pc_kasa: `
+      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
+      <rect x="16" y="16" width="22" height="32" fill="#1e293b"/>
+      <rect x="18" y="18" width="18" height="28" fill="#0f172a"/>
+      <circle cx="27" cy="25" r="5" fill="#ec4899"/>
+      <circle cx="27" cy="38" r="5" fill="#22d3ee"/>
+      <rect x="44" y="20" width="34" height="22" fill="#334155"/>
+      <rect x="46" y="22" width="30" height="18" fill="#38bdf8"/>
+      <rect x="57" y="42" width="8" height="6" fill="#94a3b8"/>`,
+
+    laptop: `
+      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
+      <rect x="24" y="16" width="48" height="28" fill="#334155"/>
+      <rect x="27" y="19" width="42" height="22" fill="#38bdf8"/>
+      <polygon points="18,48 24,44 72,44 78,48" fill="#475569"/>
+      <rect x="30" y="45" width="36" height="2" fill="#ec4899"/>`,
+
+    robot_supurge: `
+      <rect x="0" y="46" width="96" height="18" fill="#1b2433"/>
+      <ellipse cx="48" cy="44" rx="22" ry="8" fill="#1e293b"/>
+      <ellipse cx="48" cy="42" rx="18" ry="6" fill="#475569"/>
+      <circle cx="48" cy="40" r="5" fill="#0f172a"/>
+      <circle cx="48" cy="40" r="2.5" fill="#22d3ee"/>
+      <rect x="16" y="46" width="5" height="5" fill="#facc15"/>
+      <rect x="74" y="47" width="5" height="5" fill="#38bdf8"/>`,
+
+    tramplen: `
+      <rect x="0" y="48" width="96" height="16" fill="#14291d"/>
+      <rect x="18" y="38" width="4" height="12" fill="#94a3b8"/>
+      <rect x="74" y="38" width="4" height="12" fill="#94a3b8"/>
+      <rect x="16" y="34" width="64" height="6" fill="#2563eb"/>
+      <rect x="24" y="34" width="48" height="4" fill="#1e293b"/>
+      <path d="M48 28 L48 12 M42 18 L48 12 L54 18" stroke="#4ade80" stroke-width="2.5" fill="none"/>`,
+
+    pencere: `
+      <rect x="0" y="0" width="96" height="64" fill="#292524"/>
+      <rect x="22" y="10" width="52" height="44" fill="#f1f5f9"/>
+      <rect x="26" y="14" width="44" height="36" fill="#38bdf8" fill-opacity="0.55"/>
+      <rect x="47" y="14" width="2" height="36" fill="#e2e8f0"/>
+      <rect x="20" y="52" width="56" height="4" fill="#e2e8f0"/>`,
+
+    bulasik: `
+      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
+      <rect x="26" y="14" width="44" height="36" fill="#cbd5e1"/>
+      <rect x="28" y="16" width="40" height="7" fill="#334155"/>
+      <rect x="58" y="18" width="6" height="3" fill="#22d3ee"/>
+      <rect x="34" y="26" width="28" height="3" fill="#64748b"/>
+      <rect x="30" y="31" width="36" height="17" fill="#94a3b8"/>`,
+
+    tabak_set: `
+      <rect x="0" y="46" width="96" height="18" fill="#1b2433"/>
+      <ellipse cx="44" cy="42" rx="18" ry="6" fill="#f8fafc"/>
+      <ellipse cx="44" cy="41" rx="13" ry="4" fill="#cbd5e1"/>
+      <rect x="68" y="24" width="16" height="20" fill="#94a3b8"/>
+      <rect x="66" y="22" width="20" height="3" fill="#e2e8f0"/>
+      <rect x="16" y="28" width="3" height="18" fill="#cbd5e1"/>`,
+
+    mangal: `
+      <rect x="0" y="48" width="96" height="16" fill="#14291d"/>
+      <rect x="30" y="36" width="4" height="14" fill="#334155"/>
+      <rect x="62" y="36" width="4" height="14" fill="#334155"/>
+      <rect x="26" y="24" width="44" height="14" fill="#1e293b"/>
+      <rect x="28" y="20" width="40" height="4" fill="#f97316"/>
+      <rect x="26" y="12" width="44" height="8" fill="#dc2626"/>`,
+
+    sifonyer: `
+      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
+      <rect x="32" y="6" width="32" height="22" fill="#e2e8f0"/>
+      <rect x="35" y="9" width="26" height="16" fill="#7dd3fc"/>
+      <rect x="24" y="28" width="48" height="22" fill="#f1f5f9"/>
+      <rect x="28" y="31" width="40" height="5" fill="#cbd5e1"/>
+      <rect x="28" y="38" width="40" height="5" fill="#cbd5e1"/>
+      <rect x="28" y="45" width="40" height="4" fill="#cbd5e1"/>`,
+
+    bahce_set: `
+      <rect x="0" y="48" width="96" height="16" fill="#14291d"/>
+      <rect x="46" y="22" width="4" height="28" fill="#92400e"/>
+      <polygon points="16,26 48,10 80,26" fill="#dc2626"/>
+      <polygon points="28,26 48,14 68,26" fill="#f8fafc"/>`,
+
+    piyano: `
+      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
+      <rect x="20" y="14" width="56" height="36" fill="#1e293b"/>
+      <rect x="24" y="30" width="48" height="6" fill="#f8fafc"/>
+      <rect x="28" y="30" width="3" height="4" fill="#0f172a"/>
+      <rect x="35" y="30" width="3" height="4" fill="#0f172a"/>
+      <rect x="45" y="30" width="3" height="4" fill="#0f172a"/>
+      <rect x="52" y="30" width="3" height="4" fill="#0f172a"/>
+      <rect x="62" y="30" width="3" height="4" fill="#0f172a"/>
+      <rect x="44" y="46" width="8" height="3" fill="#eab308"/>`,
+
+    arcade: `
+      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
+      <rect x="30" y="8" width="36" height="42" fill="#2563eb"/>
+      <rect x="33" y="10" width="30" height="6" fill="#facc15"/>
+      <rect x="34" y="18" width="28" height="14" fill="#0f172a"/>
+      <rect x="38" y="21" width="6" height="4" fill="#ef4444"/>
+      <rect x="50" y="21" width="6" height="4" fill="#22c55e"/>
+      <rect x="28" y="33" width="40" height="4" fill="#1e293b"/>`,
+
+    priz: `
+      <rect x="0" y="0" width="96" height="64" fill="#334155"/>
+      <rect x="32" y="14" width="32" height="36" fill="#f8fafc"/>
+      <circle cx="42" cy="25" r="2.5" fill="#1e293b"/>
+      <circle cx="54" cy="25" r="2.5" fill="#1e293b"/>
+      <circle cx="42" cy="39" r="2.5" fill="#1e293b"/>
+      <circle cx="54" cy="39" r="2.5" fill="#1e293b"/>`,
+
+    posta_kutusu: `
+      <rect x="0" y="48" width="96" height="16" fill="#14291d"/>
+      <rect x="45" y="28" width="6" height="22" fill="#92400e"/>
+      <rect x="30" y="16" width="36" height="14" rx="4" fill="#2563eb"/>
+      <rect x="66" y="12" width="4" height="12" fill="#ef4444"/>`
   };
 
   const body = scenes[tip] || scenes.ev_esyalari;
