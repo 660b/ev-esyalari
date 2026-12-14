@@ -9,6 +9,13 @@ const INDIRME_YOLU = `indir/${INDIRME_DOSYA_ADI}`;
 const INDIRME_ZIP_ADI = `EvEsyalari_v${SURUM}.zip`;
 const INDIRME_ZIP_YOLU = `indir/${INDIRME_ZIP_ADI}`;
 
+const BOSS_SURUM = "1.2.1";
+const BOSS_DOSYA_BOYUTU = "0.52 MB";
+const BOSS_INDIRME_DOSYA_ADI = `Boss_v${BOSS_SURUM}.mcaddon`;
+const BOSS_INDIRME_YOLU = `indir/${BOSS_INDIRME_DOSYA_ADI}`;
+const BOSS_INDIRME_ZIP_ADI = `Boss_v${BOSS_SURUM}.zip`;
+const BOSS_INDIRME_ZIP_YOLU = `indir/${BOSS_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -90,6 +97,26 @@ const UI_TEXT = {
     faq_heading: "Sık Sorulan Sorular",
     faq_sub: "Uyumluluk, bilinen sınırlar ve kullanım hakkında merak edilenler.",
     footer_ev_brand: "SRYC — Ev Eşyaları Add-On",
+    footer_boss_brand: "SRYC — Boss Add-On",
+    title_boss: "Boss Add-On — SRYC",
+    nav_bosses: "Bosslar",
+    addon_boss_name: "Boss",
+    boss_title: "Boss Add-On",
+    boss_desc: "Minecraft Bedrock dünyalarına özel 3D modellenmiş, farklı saldırı şekillerine sahip tehlikeli bosslar ekleyen eklenti! Her bossun üstte kendi can barı görünür ve oyuncuyu gördüğünde yalnızca o bossa özel korkunç boss müziği çalmaya başlar.",
+    boss_hero_badge: `${OYUN_SURUMU} • v${BOSS_SURUM} • Windows & Mobil • Ücretsiz`,
+    boss_btn_download: `Ücretsiz İndir .mcaddon (v${BOSS_SURUM})`,
+    boss_btn_download_zip: `ZIP İndir (v${BOSS_SURUM})`,
+    boss_downloading: `${BOSS_INDIRME_DOSYA_ADI} indiriliyor...`,
+    boss_downloading_zip: `${BOSS_INDIRME_ZIP_ADI} indiriliyor...`,
+    boss_cta_list: "Tüm Bossları İncele",
+    boss_featured_sub: "Boss eklentisinin temel savaş ve atmosfer özellikleri.",
+    boss_catalog_heading: "Boss Kataloğu",
+    boss_catalog_sub: "Eklentideki tüm bosslar, can değerleri, özel saldırıları ve müzikleri.",
+    boss_badge_all: (n) => `${n} Boss`,
+    boss_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${BOSS_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
+    boss_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Boss</em> paketini etkinleştir. Resource Pack otomatik bağlanır.",
+    boss_step_4_title: "Bossları Çağır ve Savaş",
+    boss_step_4_desc: "Yaratıcı envanterdeki çağırma yumurtalarını kullan veya <code>/summon boss:mutant_steve</code>, <code>/summon boss:ciglik</code>, <code>/summon boss:korkunc_palyaco</code> komutlarıyla bossları çağır.",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -163,6 +190,26 @@ const UI_TEXT = {
     faq_heading: "Frequently Asked Questions",
     faq_sub: "Compatibility, known limits, and usage details.",
     footer_ev_brand: "SRYC — Home Furniture Add-On",
+    footer_boss_brand: "SRYC — Boss Add-On",
+    title_boss: "Boss Add-On — SRYC",
+    nav_bosses: "Bosses",
+    addon_boss_name: "Boss",
+    boss_title: "Boss Add-On",
+    boss_desc: "Adds custom 3D-modeled bosses with unique attack patterns to Minecraft Bedrock! Every boss features a top boss health bar and plays its own unique scary boss music as soon as it spots you.",
+    boss_hero_badge: `${OYUN_SURUMU} • v${BOSS_SURUM} • Windows & Mobile • Free`,
+    boss_btn_download: `Free Download .mcaddon (v${BOSS_SURUM})`,
+    boss_btn_download_zip: `Download ZIP (v${BOSS_SURUM})`,
+    boss_downloading: `Downloading ${BOSS_INDIRME_DOSYA_ADI}...`,
+    boss_downloading_zip: `Downloading ${BOSS_INDIRME_ZIP_ADI}...`,
+    boss_cta_list: "Browse All Bosses",
+    boss_featured_sub: "Core combat and atmosphere features of the Boss Add-On.",
+    boss_catalog_heading: "Boss Catalog",
+    boss_catalog_sub: "All bosses in the pack, their health, special attacks, and music.",
+    boss_badge_all: (n) => `${n} Boss${n > 1 ? "es" : ""}`,
+    boss_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${BOSS_INDIRME_DOSYA_ADI}</code>.`,
+    boss_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Boss</em>. The Resource Pack links automatically.",
+    boss_step_4_title: "Summon & Fight Bosses",
+    boss_step_4_desc: "Use spawn eggs from the Creative Inventory or run <code>/summon boss:mutant_steve</code>, <code>/summon boss:ciglik</code>, or <code>/summon boss:korkunc_palyaco</code> to battle.",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -204,6 +251,21 @@ const EKLENTILER = [
     aciklama_en: "Interactive furniture, connecting sofas, rugs, curtains, counters & TV stands, computer desks, smart RGB lamps, steel safe, coffee maker, microwave, trash can, smartphone, security cameras, and bathroom set.",
     gorsel: "assets/ekran/ekran_salon.jpg",
     ikon: "ev_esyalari"
+  },
+  {
+    ad: "Boss",
+    ad_en: "Boss",
+    sayfa: "boss.html",
+    surum: `v${BOSS_SURUM}`,
+    surum_en: `v${BOSS_SURUM}`,
+    oyunSurumu: OYUN_SURUMU,
+    etiket: "Özel 3D Bosslar • Can Barı • Korkunç Müzikler",
+    etiket_en: "Custom 3D Bosses • Boss Bar • Scary Music",
+    durum: "yayinda",
+    aciklama: "Farklı saldırı şekillerine sahip özel 3D modellenmiş bosslar! Üstte boss can barı ve her boss oyuncuyu gördüğünde kendine özel korkunç boss müziği çalar.",
+    aciklama_en: "Custom 3D-modeled bosses with unique attack patterns, top boss health bars, and unique scary music that starts when each boss spots you.",
+    gorsel: "assets/ekran/boss_mutant_steve.png",
+    ikon: "boss"
   },
   {
     ad: "Yeni SRYC Eklentileri",
@@ -1241,7 +1303,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : t("title_ev");
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : t("title_ev"));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -1632,12 +1694,268 @@ function renderAll() {
     renderAddons();
     return;
   }
+  if (page === "boss") {
+    renderBossPage();
+    return;
+  }
   setupDownloadSection();
   renderFeatured();
   renderCategoryFilters();
   renderItems();
   renderChangelog();
   renderFaq();
+}
+
+const BOSS_ONE_CIKANLAR = [
+  {
+    ad: "Üstte Boss Can Barı",
+    ad_en: "Top Boss Health Bar",
+    aciklama: "Her bossun ekranın üstünde kendi adını ve anlık canını gösteren gerçek Minecraft boss barı bulunur.",
+    aciklama_en: "Every boss displays a real top-of-screen Minecraft boss health bar with its name and live HP.",
+    gorsel: "assets/ekran/boss_mutant_steve.png"
+  },
+  {
+    ad: "Her Bossa Özel Korkunç Müzik",
+    ad_en: "Unique Scary Boss Music",
+    aciklama: "Boss seni gördüğü anda yalnızca o bossa özel gerilimli/korkunç müzik çalmaya başlar; uzaklaştığında veya boss öldüğünde durur.",
+    aciklama_en: "Each boss triggers its own unique horror theme as soon as it spots you, stopping cleanly when defeated or escaped.",
+    gorsel: ""
+  },
+  {
+    ad: "Farklı Saldırı Şekilleri",
+    ad_en: "Unique Attack Patterns",
+    aciklama: "Her bossun kendine özgü savaş tarzı vardır: çoklu ok yaylımları, özel yetenekler ve yüksek tehlike.",
+    aciklama_en: "Each boss fights differently with signature ranged volleys, special attacks, and high-stakes combat.",
+    gorsel: ""
+  }
+];
+
+const BOSS_LISTESI = [
+  {
+    ad: "Mutant Steve",
+    ad_en: "Mutant Steve",
+    kategori: "Okçu Boss",
+    kategori_en: "Ranged Boss",
+    varyasyon: "2 Blok • 250 Can • Özel Müzik",
+    varyasyon_en: "2 Blocks Tall • 250 HP • Custom Music",
+    aciklama: "2 blok yüksekliğinde mutasyon geçirmiş dev Steve! Seri ok atışları ve 3'lü yelpaze ok yaylımıyla saldırır. Seni gördüğünde kendi korkunç boss müziği çalmaya başlar.",
+    aciklama_en: "A mutated 2-block-tall Steve armed with a dark mutant bow! Fires rapid arrow bursts and 3-arrow spread volleys, playing its own scary boss theme when it spots you.",
+    gorsel: "assets/ekran/boss_mutant_steve.png"
+  },
+  {
+    ad: "Çığlık",
+    ad_en: "Scream",
+    kategori: "Yakın Dövüş / Slasher",
+    kategori_en: "Melee / Slasher",
+    varyasyon: "2 Blok • 280 Can • Özel Müzik",
+    varyasyon_en: "2 Blocks Tall • 280 HP • Custom Music",
+    aciklama: "Siyah kapüşonlu pelerini, beyaz çığlık maskesi ve kanlı bıçağıyla hızla üstüne koşan 2 blokluk slasher boss! Kapıları açabilir, ani bıçaklı atılımlar yapar ve seni önden gördüğünde kendine özel korkunç kovalamaca müziği çalar.",
+    aciklama_en: "A 2-block-tall hooded slasher boss with an iconic white mask and bloody hunting knife! Sprints after you, opens doors, performs sudden slash dashes, and plays its own terrifying chase theme when it spots you.",
+    gorsel: "assets/ekran/boss_ciglik.png"
+  },
+  {
+    ad: "Korkunç Palyaço",
+    ad_en: "Scary Clown",
+    kategori: "Işınlanan Boss",
+    kategori_en: "Teleporting Boss",
+    varyasyon: "2 Blok • 300 Can • Özel Müzik",
+    varyasyon_en: "2 Blocks Tall • 300 HP • Custom Music",
+    aciklama: "Enderman özelliklerine sahip 2 blokluk korkunç palyaço! Gözüne bakmadığın sürece sakin dolaşır; gözüne baktığın an öfkelenir, lanetli sirk müziği başlar ve arkana ışınlanarak saldırır. Oklardan ışınlanarak kaçar.",
+    aciklama_en: "A 2-block-tall horror clown with Enderman mechanics! Calm until you look into its eyes—then it enrages, plays a cursed circus theme, dodges arrows, and teleports behind you to strike.",
+    gorsel: "assets/ekran/boss_korkunc_palyaco.png"
+  }
+];
+
+const BOSS_SURUM_NOTLARI = [
+  {
+    surum: "v1.2.0",
+    tarih: "3. Boss Eklendi",
+    tarih_en: "3rd Boss Added",
+    maddeler: [
+      "Üçüncü boss eklendi: Korkunç Palyaço (2 blok yükseklik, 300 can, Blockbench özel 3D model).",
+      "Enderman mekanikleri: gözüne bakınca öfkelenip saldırma, oklardan ışınlanarak kaçma ve savaşta oyuncunun arkasına ışınlanma.",
+      "Korkunç Palyaço'ya özel lanetli/bozuk sirk boss müziği eklendi.",
+      "Çığlık iyileştirildi: ekran titremesi güçlendirildi, bağımsız rastgele çığlık sesi ve takılmadan kesintisiz kovalama eklendi."
+    ],
+    maddeler_en: [
+      "Added third boss: Scary Clown (2 blocks tall, 300 HP, custom Blockbench 3D model).",
+      "Enderman mechanics: eye-contact aggro, projectile-dodge teleporting, and behind-player combat blinks.",
+      "Added unique cursed circus horror boss music for Scary Clown.",
+      "Improved Scream: stronger camera shake, independent random screams, and uninterrupted chasing."
+    ]
+  },
+  {
+    surum: "v1.1.0",
+    tarih: "Yeni Boss",
+    tarih_en: "New Boss",
+    maddeler: [
+      "İkinci boss eklendi: Çığlık (2 blok yükseklik, 280 can, siyah kapüşonlu pelerin, beyaz maske ve kanlı bıçak).",
+      "Çığlık için Blockbench özel 3D model, koşma/bıçak savurma animasyonları ve ani atılım saldırısı eklendi.",
+      "Çığlık'a özel slasher korku-kovalamaca müziği eklendi (16 blok önden görüş mesafesi).",
+      "Mutant Steve iyileştirildi: toplanamayan özel oklar, kapı açabilme, yürürken nişan alma ve sadece önden görme."
+    ],
+    maddeler_en: [
+      "Added second boss: Scream (2 blocks tall, 280 HP, black hooded cloak, white mask, and bloody knife).",
+      "Custom Blockbench 3D model, sprint/slash animations, and lunge dash attack for Scream.",
+      "Added unique slasher chase horror music for Scream (16-block front sight range).",
+      "Improved Mutant Steve: non-pickupable arrows, door opening, walking shots, and front-only line of sight."
+    ]
+  },
+  {
+    surum: "v1.0.0",
+    tarih: "İlk Sürüm",
+    tarih_en: "Initial Release",
+    maddeler: [
+      "İlk boss eklendi: Mutant Steve (2 blok yükseklik, 250 can, üstte boss can barı).",
+      "Mutant Steve için Blockbench özel 3D model, doku ve animasyonlar hazırlandı.",
+      "Seri ok saldırısı ve 3'lü özel ok yaylımı eklendi.",
+      "Oyuncuyu gördüğünde otomatik başlayan ve boss ölünce duran özel korkunç boss müziği eklendi."
+    ],
+    maddeler_en: [
+      "Added first boss: Mutant Steve (2 blocks tall, 250 HP, top boss bar).",
+      "Custom Blockbench 3D model, texture, and animations for Mutant Steve.",
+      "Added rapid arrow burst attacks and 3-arrow spread volleys.",
+      "Added unique scary boss music triggered on sight and stopped on defeat."
+    ]
+  }
+];
+
+const BOSS_SSS = [
+  {
+    soru: "Boss müziği ne zaman çalar?",
+    soru_en: "When does the boss music play?",
+    cevap: "Boss oyuncuyu görüş alanına aldığı anda o bossa özel korkunç müzik otomatik başlar. Boss öldüğünde veya menzilden uzaklaştığında müzik kendiliğinden durur.",
+    cevap_en: "The boss's unique scary track starts automatically as soon as the boss has line of sight on you, and stops when it is defeated or you escape."
+  },
+  {
+    soru: "Mutant Steve'i nasıl çağırabilirim?",
+    soru_en: "How do I summon Mutant Steve?",
+    cevap: "Yaratıcı envanterdeki 'Mutant Steve Çağır' yumurtasını kullanabilir veya sohbete /summon boss:mutant_steve yazabilirsin.",
+    cevap_en: "Use the 'Spawn Mutant Steve' egg from the Creative Inventory or run /summon boss:mutant_steve in chat."
+  }
+];
+
+let bossDownloadBound = false;
+function renderBossPage() {
+  const btn = document.getElementById("boss-download-btn");
+  const btnText = document.getElementById("boss-download-btn-text");
+  const zipBtn = document.getElementById("boss-download-zip-btn");
+  const zipBtnText = document.getElementById("boss-download-zip-btn-text");
+  const metaVersion = document.getElementById("boss-meta-version");
+  const metaSize = document.getElementById("boss-meta-size");
+  const metaGame = document.getElementById("boss-meta-game");
+  const heroBadge = document.getElementById("boss-hero-badge");
+  const note = document.getElementById("boss-download-note");
+
+  if (btn) {
+    btn.setAttribute("href", BOSS_INDIRME_YOLU);
+    btn.setAttribute("download", BOSS_INDIRME_DOSYA_ADI);
+  }
+  if (zipBtn) {
+    zipBtn.setAttribute("href", BOSS_INDIRME_ZIP_YOLU);
+    zipBtn.setAttribute("download", BOSS_INDIRME_ZIP_ADI);
+  }
+  if (!bossDownloadBound) {
+    bossDownloadBound = true;
+    if (btn) btn.addEventListener("click", () => { if (note) note.textContent = t("boss_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("boss_downloading_zip"); });
+  }
+  if (btnText) btnText.textContent = t("boss_btn_download");
+  if (zipBtnText) zipBtnText.textContent = t("boss_btn_download_zip");
+  if (metaVersion) metaVersion.textContent = `v${BOSS_SURUM}`;
+  if (metaSize) metaSize.textContent = BOSS_DOSYA_BOYUTU;
+  if (metaGame) metaGame.textContent = OYUN_SURUMU;
+  if (heroBadge) heroBadge.textContent = t("boss_hero_badge");
+
+  const featGrid = document.getElementById("boss-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = BOSS_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      const mediaHtml = item.gorsel
+        ? `<img src="${item.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
+        : `<div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div>`;
+      return `
+        <article class="featured-card">
+          <div class="featured-media">${mediaHtml}</div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const countBadge = document.getElementById("boss-count-badge");
+  if (countBadge) countBadge.textContent = t("boss_badge_all")(BOSS_LISTESI.length);
+
+  const itemsGrid = document.getElementById("boss-items-grid");
+  if (itemsGrid) {
+    itemsGrid.innerHTML = BOSS_LISTESI.map((b) => {
+      const ad = pickLang(b, "ad");
+      const kat = pickLang(b, "kategori");
+      const varyasyon = pickLang(b, "varyasyon");
+      const aciklama = pickLang(b, "aciklama");
+      const mediaHtml = b.gorsel
+        ? `<img src="${b.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
+        : `<div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div>`;
+      return `
+        <article class="item-card">
+          <div class="item-media">${mediaHtml}</div>
+          <div class="item-body">
+            <div class="item-meta-row">
+              <span class="item-cat-label">${kat}</span>
+              ${varyasyon ? `<span class="item-var-label">${varyasyon}</span>` : ""}
+            </div>
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const chList = document.getElementById("boss-changelog-list");
+  if (chList) {
+    chList.innerHTML = BOSS_SURUM_NOTLARI.map((kayit) => {
+      const tarih = pickLang(kayit, "tarih");
+      const maddeler = pickLang(kayit, "maddeler");
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${kayit.surum}</span>
+            <span class="changelog-date">${tarih}</span>
+          </div>
+          <ul class="changelog-items">
+            ${maddeler.map((m) => `<li>${m}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("boss-faq-list");
+  if (faqList) {
+    faqList.innerHTML = BOSS_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
 }
 
 document.addEventListener("DOMContentLoaded", () => {
