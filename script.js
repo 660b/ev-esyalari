@@ -2,7 +2,7 @@
 // SRYC - Sürüm ve İndirme Ayarları (Yeni sürümde burayı güncelleyin)
 // ============================================================
 const SURUM = "1.2.0";
-const DOSYA_BOYUTU = "981 KB";
+const DOSYA_BOYUTU = "1.01 MB";
 const OYUN_SURUMU = "Minecraft Bedrock 26.65";
 const INDIRME_DOSYA_ADI = `EvEsyalari_v${SURUM}.mcaddon`;
 const INDIRME_YOLU = `indir/${INDIRME_DOSYA_ADI}`;
@@ -26,7 +26,8 @@ const UI_TEXT = {
     nav_about: "Hakkında",
     nav_back: "← Eklentiler",
     nav_featured: "Öne Çıkanlar",
-    nav_items: "Eşyalar",
+    nav_gallery: "Galeri",
+    nav_items: "Katalog",
     nav_changelog: "Neler Yeni",
     nav_install: "Kurulum",
     nav_faq: "SSS",
@@ -67,13 +68,13 @@ const UI_TEXT = {
     ev_cta_back: "← Tüm Eklentiler",
     featured_heading: "Öne Çıkanlar",
     featured_sub: "Paketin en çok dikkat çeken etkileşimli sistemleri.",
-    items_heading: "Paketteki Eşyalar",
-    items_sub: "Kategori seçebilir veya arama yaparak paketteki tüm eşyaları inceleyebilirsiniz.",
+    items_heading: "Neler Var — Katalog",
+    items_sub: "Kategori seçebilir veya arama yaparak paketteki tüm eşya kataloğunu inceleyebilirsiniz.",
     search_item_ph: "Eşya veya özellik ara... (ör. kasa, tezgah, bilgisayar masası, akıllı lamba)",
     items_empty: "Aramanıza uygun eşya bulunamadı.",
     items_badge_all: (n) => `${n} Eşya Grubu`,
-    gallery_heading: "Oyun İçi Galeri",
-    gallery_sub: "Büyütmek için ekran görüntülerine tıklayın.",
+    gallery_heading: "Oyun İçi Görseller",
+    gallery_sub: "Ev Eşyaları Add-On'undan gerçek oyun içi görüntüler — büyütmek için tıklayın.",
     changelog_heading: "Neler Yeni?",
     changelog_sub: "Sürüm geçmişi ve pakete eklenen özellikler.",
     install_heading: "Nasıl Kurulur?",
@@ -98,7 +99,8 @@ const UI_TEXT = {
     nav_about: "About",
     nav_back: "← Add-Ons",
     nav_featured: "Highlights",
-    nav_items: "Items",
+    nav_gallery: "Gallery",
+    nav_items: "Catalog",
     nav_changelog: "What's New",
     nav_install: "Install",
     nav_faq: "FAQ",
@@ -139,13 +141,13 @@ const UI_TEXT = {
     ev_cta_back: "← All Add-Ons",
     featured_heading: "Highlights",
     featured_sub: "The most popular interactive systems in this pack.",
-    items_heading: "Items in This Pack",
-    items_sub: "Filter by category or search to explore every item in the add-on.",
+    items_heading: "What's Inside — Catalog",
+    items_sub: "Filter by category or search to explore the full item catalog.",
     search_item_ph: "Search items or features... (e.g. safe, counter, desk, smart lamp)",
     items_empty: "No items matched your search.",
     items_badge_all: (n) => `${n} Item Groups`,
-    gallery_heading: "In-Game Gallery",
-    gallery_sub: "Click any screenshot to enlarge.",
+    gallery_heading: "In-Game Screenshots",
+    gallery_sub: "Real in-game screenshots from Home Furniture Add-On — click any image to enlarge.",
     changelog_heading: "What's New?",
     changelog_sub: "Version history and added features.",
     install_heading: "How to Install?",
@@ -200,7 +202,7 @@ const EKLENTILER = [
     durum: "yayinda",
     aciklama: "Etkileşimli mobilyalar, birleşen koltuk-halı-perde-tezgah-TV ünitesi sistemleri, bilgisayar masaları, akıllı renkli lambalar, anahtarlı kasa, kahve makinesi, mikrodalga, çöp kutusu, akıllı telefon, güvenlik kamerası ve banyo seti.",
     aciklama_en: "Interactive furniture, connecting sofas, rugs, curtains, counters & TV stands, computer desks, smart RGB lamps, steel safe, coffee maker, microwave, trash can, smartphone, security cameras, and bathroom set.",
-    gorsel: "",
+    gorsel: "assets/ekran/ekran_salon.jpg",
     ikon: "ev_esyalari"
   },
   {
@@ -306,11 +308,11 @@ const ESYALAR = [
 // Öne Çıkanlar Şeridi
 // ============================================================
 const ONE_CIKANLAR = [
-  { ad: "Bilgisayar Masaları", ad_en: "Computer Desks", aciklama: "Tek, çift, 3'lü ve köşe setup; animasyonlu ekranlar ve tam bilgisayar menüsü.", aciklama_en: "Single, dual, triple & corner setups with animated screens and full PC menu.", gorsel: "", ikon: "bmasa" },
-  { ad: "Akıllı Renkli Lambalar", ad_en: "Smart RGB Lamps", aciklama: "16 farklı renkte parlayan akıllı ampul, abajur ve ayaklı lambaları telefondan yönet.", aciklama_en: "Control 16 glowing colors on smart bulbs, table lamps & floor lamps from your phone.", gorsel: "", ikon: "akilli_lamba" },
-  { ad: "Mutfak Tezgah & Cihazlar", ad_en: "Kitchen Counters & Appliances", aciklama: "Birleşen tezgahlar, ocak, lavabo, fırın, mikrodalga, kahve makinesi ve çöp kutusu.", aciklama_en: "Connecting counters, stove, sink, ovens, microwave, coffee maker & pedal trash can.", gorsel: "", ikon: "tezgah" },
-  { ad: "Çelik Kasa & Güvenlik", ad_en: "Steel Safe & Security", aciklama: "Özel anahtarlı çelik kasa, kilitli kapılar, otomatik kapı ve canlı güvenlik kamerası.", aciklama_en: "Key-locked steel safe, lockable doors, automatic door & live security cameras.", gorsel: "", ikon: "kasa" },
-  { ad: "Birleşen Salon Mobilyaları", ad_en: "Connecting Living Room Sets", aciklama: "16 renkli birleşen koltuk, halı, perde, ayna, TV ünitesi ve sehpa aileleri.", aciklama_en: "16-color connecting sofas, rugs, curtains, mirrors, TV stands & coffee tables.", gorsel: "", ikon: "koltuk_renkli" }
+  { ad: "Bilgisayar Masaları & PC Setleri", ad_en: "Computer Desks & PC Setups", aciklama: "Tek, çift, 3'lü ve köşe masalar; monitör, klavye, fare, PC kasaları ve tam bilgisayar menüsü.", aciklama_en: "Single, dual, triple & corner desks with monitors, peripherals, PC cases & full PC menu.", gorsel: "assets/ekran/ekran_bilgisayar.jpg", ikon: "bmasa" },
+  { ad: "Birleşen Salon Mobilyaları", ad_en: "Connecting Living Room Sets", aciklama: "16 renkli birleşen koltuk, L/U takımlar, cam sehpa, animasyonlu TV ve TV üniteleri.", aciklama_en: "16-color connecting sofas, L/U sets, glass coffee table, animated TV & TV stands.", gorsel: "assets/ekran/ekran_salon.jpg", ikon: "koltuk_renkli" },
+  { ad: "Mutfak Tezgah & Cihazlar", ad_en: "Kitchen Counters & Appliances", aciklama: "Birleşen tezgahlar, ankastre fırın, kahve makinesi, düdüklü tencere, bulaşık makinesi ve daha fazlası.", aciklama_en: "Connecting counters, built-in oven, coffee maker, pressure cooker, dishwasher & more.", gorsel: "assets/ekran/ekran_mutfak.jpg", ikon: "tezgah" },
+  { ad: "Kapılar, Pencereler & Güvenlik", ad_en: "Doors, Windows & Security", aciklama: "6 kilitlenebilir kapı, otomatik cam kapı, birleşen açılır pencereler ve anahtarlı çelik kasa.", aciklama_en: "6 lockable doors, automatic glass door, connecting openable windows & steel safe.", gorsel: "assets/ekran/ekran_kapilar.jpg", ikon: "kapi" },
+  { ad: "Aydınlatma, Halı & Modern Tablolar", ad_en: "Lighting, Rugs & Modern Art", aciklama: "Akıllı renkli lambalar, abajurlar, birleşen halılar, modern tablolar ve canlı duvar saati.", aciklama_en: "Smart RGB lamps, table lamps, connecting rugs, modern artworks & live wall clock.", gorsel: "assets/ekran/ekran_lamba_hali.jpg", ikon: "akilli_lamba" }
 ];
 
 // ============================================================
@@ -369,7 +371,15 @@ const SURUM_NOTLARI = [
 // ============================================================
 // Galeri (assets/ekran/ klasörüne görsel koyup dosya adlarını buraya ekleyin)
 // ============================================================
-const GALERI_GORSELLERI = [];
+const GALERI_GORSELLERI = [
+  { dosya: "ekran_salon.jpg", baslik: "Salon Takımı", aciklama: "Birleşen koltuklar, cam sehpa ve televizyon" },
+  { dosya: "ekran_bilgisayar.jpg", baslik: "Bilgisayar Kurulumu", aciklama: "Bilgisayar masası, monitör, klavye, fare ve PC kasası" },
+  { dosya: "ekran_mutfak.jpg", baslik: "Mutfak Seti", aciklama: "Kahve makinesi, düdüklü tencere ve birleşen tezgahlar" },
+  { dosya: "ekran_kapilar.jpg", baslik: "Kapılar ve Cam", aciklama: "Kilitlenebilir ahşap, parmaklık, demir ve cam kapılar" },
+  { dosya: "ekran_lamba_hali.jpg", baslik: "Aydınlatma ve Halı", aciklama: "Abajur, masa lambası ve birleşen yeşil halı" },
+  { dosya: "ekran_tablolar.jpg", baslik: "Modern Tablolar ve Saat", aciklama: "Çok parçalı modern tablolar ve canlı duvar saati" },
+  { dosya: "ekran_uniteler.jpg", baslik: "TV Ünitesi ve Sehpalar", aciklama: "8 farklı ahşap ve modern renk tonu" }
+];
 
 // ============================================================
 // Sık Sorulan Sorular (TR + EN)
@@ -428,7 +438,11 @@ function getPlaceholderSvg(tip) {
     akilli_lamba: "#ec4899", televizyon: "#38bdf8", bilgisayar: "#38bdf8", bmasa: "#22d3ee",
     akvaryum: "#0ea5e9", firin: "#f97316", tezgah_ocak: "#ef4444", mikrodalga: "#facc15",
     telefon: "#38bdf8", kamera: "#ef4444", kasa: "#eab308", otomatik_kapi: "#38bdf8",
-    ev_esyalari: "#3fb950", muzik_calar: "#22c55e", kahve: "#d97706", ayna: "#7dd3fc"
+    ev_esyalari: "#3fb950", muzik_calar: "#22c55e", kahve: "#d97706", ayna: "#7dd3fc",
+    pc_kasa: "#ec4899", laptop: "#38bdf8", robot_supurge: "#22d3ee", tramplen: "#3b82f6",
+    pencere: "#7dd3fc", bulasik: "#22d3ee", tabak_set: "#cbd5e1", mangal: "#f97316",
+    sifonyer: "#7dd3fc", bahce_set: "#ef4444", piyano: "#eab308", arcade: "#a855f7",
+    priz: "#94a3b8", posta_kutusu: "#3b82f6"
   };
   const glow = glowColors[tip] || "#3fb950";
 
@@ -960,131 +974,257 @@ function getPlaceholderSvg(tip) {
       <rect x="35" y="25" width="6" height="4" fill="none" stroke="#fde047" stroke-width="2"/>`,
 
     pc_kasa: `
-      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
-      <rect x="16" y="16" width="22" height="32" fill="#1e293b"/>
-      <rect x="18" y="18" width="18" height="28" fill="#0f172a"/>
-      <circle cx="27" cy="25" r="5" fill="#ec4899"/>
-      <circle cx="27" cy="38" r="5" fill="#22d3ee"/>
-      <rect x="44" y="20" width="34" height="22" fill="#334155"/>
-      <rect x="46" y="22" width="30" height="18" fill="#38bdf8"/>
-      <rect x="57" y="42" width="8" height="6" fill="#94a3b8"/>`,
+      <rect x="0" y="48" width="96" height="16" fill="#18202c"/>
+      <rect x="0" y="48" width="96" height="1.5" fill="#334155"/>
+      <ellipse cx="26" cy="50" rx="14" ry="2.5" fill="#000" fill-opacity="0.45"/>
+      <ellipse cx="62" cy="50" rx="22" ry="2.5" fill="#000" fill-opacity="0.45"/>
+      <rect x="13" y="13" width="24" height="36" rx="1.5" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <rect x="16" y="16" width="18" height="29" fill="#1e293b"/>
+      <rect x="16" y="16" width="18" height="2" fill="#ec4899"/>
+      <rect x="16" y="43" width="18" height="2" fill="#22d3ee"/>
+      <circle cx="25" cy="24" r="5" fill="#0f172a" stroke="#ec4899" stroke-width="1.6"/>
+      <circle cx="25" cy="24" r="1.8" fill="#f472b6"/>
+      <circle cx="25" cy="36" r="5" fill="#0f172a" stroke="#22d3ee" stroke-width="1.6"/>
+      <circle cx="25" cy="36" r="1.8" fill="#67e8f9"/>
+      <line x1="17" y1="18" x2="31" y2="42" stroke="#bae6fd" stroke-opacity="0.22" stroke-width="2"/>
+      <rect x="43" y="17" width="38" height="24" rx="1.5" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+      <rect x="45" y="19" width="34" height="20" fill="#0284c7"/>
+      <rect x="47" y="21" width="14" height="8" fill="#38bdf8" fill-opacity="0.7"/>
+      <rect x="63" y="21" width="14" height="14" fill="#0f172a" fill-opacity="0.5"/>
+      <rect x="65" y="23" width="10" height="2" fill="#4ade80"/>
+      <rect x="65" y="27" width="8" height="2" fill="#facc15"/>
+      <rect x="59" y="41" width="6" height="6" fill="#64748b"/>
+      <rect x="53" y="46" width="18" height="2.5" rx="1" fill="#94a3b8"/>
+      <rect x="45" y="50" width="22" height="3.5" rx="1" fill="#1e293b" stroke="#ec4899" stroke-width="0.7"/>
+      <rect x="70" y="50" width="6" height="3.5" rx="1.5" fill="#1e293b" stroke="#22d3ee" stroke-width="0.7"/>`,
 
     laptop: `
-      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
-      <rect x="24" y="16" width="48" height="28" fill="#334155"/>
-      <rect x="27" y="19" width="42" height="22" fill="#38bdf8"/>
-      <polygon points="18,48 24,44 72,44 78,48" fill="#475569"/>
-      <rect x="30" y="45" width="36" height="2" fill="#ec4899"/>`,
+      <rect x="0" y="48" width="96" height="16" fill="#18202c"/>
+      <rect x="0" y="48" width="96" height="1.5" fill="#334155"/>
+      <ellipse cx="48" cy="51" rx="30" ry="3" fill="#000" fill-opacity="0.5"/>
+      <rect x="22" y="13" width="52" height="31" rx="2" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/>
+      <rect x="25" y="16" width="46" height="25" fill="#0c4a6e"/>
+      <rect x="25" y="16" width="46" height="4" fill="#0284c7"/>
+      <circle cx="28" cy="18" r="1" fill="#ef4444"/>
+      <circle cx="31" cy="18" r="1" fill="#facc15"/>
+      <circle cx="34" cy="18" r="1" fill="#4ade80"/>
+      <rect x="28" y="23" width="18" height="14" rx="1" fill="#38bdf8" fill-opacity="0.35"/>
+      <rect x="49" y="23" width="19" height="6" rx="1" fill="#22d3ee" fill-opacity="0.5"/>
+      <rect x="49" y="31" width="19" height="6" rx="1" fill="#a855f7" fill-opacity="0.45"/>
+      <polygon points="15,49 22,44 74,44 81,49" fill="#475569" stroke="#94a3b8" stroke-width="0.8"/>
+      <rect x="15" y="49" width="66" height="2" rx="1" fill="#334155"/>
+      <rect x="26" y="45.5" width="44" height="2" rx="0.5" fill="#ec4899"/>
+      <rect x="38" y="45.5" width="20" height="2" fill="#22d3ee"/>`,
 
     robot_supurge: `
-      <rect x="0" y="46" width="96" height="18" fill="#1b2433"/>
-      <ellipse cx="48" cy="44" rx="22" ry="8" fill="#1e293b"/>
-      <ellipse cx="48" cy="42" rx="18" ry="6" fill="#475569"/>
-      <circle cx="48" cy="40" r="5" fill="#0f172a"/>
-      <circle cx="48" cy="40" r="2.5" fill="#22d3ee"/>
-      <rect x="16" y="46" width="5" height="5" fill="#facc15"/>
-      <rect x="74" y="47" width="5" height="5" fill="#38bdf8"/>`,
+      <rect x="0" y="44" width="96" height="20" fill="#1b2433"/>
+      <line x1="0" y1="44" x2="96" y2="44" stroke="#334155" stroke-width="1.5"/>
+      <line x1="24" y1="44" x2="12" y2="64" stroke="#253144" stroke-width="1"/>
+      <line x1="48" y1="44" x2="48" y2="64" stroke="#253144" stroke-width="1"/>
+      <line x1="72" y1="44" x2="84" y2="64" stroke="#253144" stroke-width="1"/>
+      <ellipse cx="48" cy="49" rx="26" ry="8" fill="#000" fill-opacity="0.45"/>
+      <line x1="24" y1="44" x2="17" y2="49" stroke="#94a3b8" stroke-width="1.5"/>
+      <line x1="72" y1="44" x2="79" y2="49" stroke="#94a3b8" stroke-width="1.5"/>
+      <ellipse cx="48" cy="44" rx="24" ry="9" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+      <ellipse cx="48" cy="41.5" rx="22" ry="7.5" fill="#1e293b"/>
+      <ellipse cx="48" cy="40.5" rx="18" ry="6" fill="#475569"/>
+      <ellipse cx="48" cy="40" rx="15" ry="4.8" fill="#1e293b"/>
+      <ellipse cx="48" cy="36.5" rx="6.5" ry="2.6" fill="#0f172a" stroke="#64748b" stroke-width="0.8"/>
+      <ellipse cx="48" cy="36" rx="4.2" ry="1.6" fill="#22d3ee"/>
+      <rect x="43" y="45" width="10" height="1.8" rx="0.9" fill="#38bdf8"/>
+      <rect x="11" y="51" width="6" height="6" rx="1" fill="#facc15" stroke="#ca8a04" stroke-width="0.8"/>
+      <rect x="78" y="50" width="6" height="6" rx="1" fill="#38bdf8" stroke="#0284c7" stroke-width="0.8"/>
+      <circle cx="24" cy="34" r="2.2" fill="#e2e8f0" fill-opacity="0.35"/>`,
 
     tramplen: `
-      <rect x="0" y="48" width="96" height="16" fill="#14291d"/>
-      <rect x="18" y="38" width="4" height="12" fill="#94a3b8"/>
-      <rect x="74" y="38" width="4" height="12" fill="#94a3b8"/>
-      <rect x="16" y="34" width="64" height="6" fill="#2563eb"/>
-      <rect x="24" y="34" width="48" height="4" fill="#1e293b"/>
-      <path d="M48 28 L48 12 M42 18 L48 12 L54 18" stroke="#4ade80" stroke-width="2.5" fill="none"/>`,
+      <rect x="0" y="46" width="96" height="18" fill="#132a1c"/>
+      <line x1="0" y1="46" x2="96" y2="46" stroke="#22543d" stroke-width="1.5"/>
+      <ellipse cx="48" cy="52" rx="34" ry="4.5" fill="#000" fill-opacity="0.4"/>
+      <rect x="16" y="40" width="3.5" height="12" fill="#94a3b8"/>
+      <rect x="35" y="42" width="3" height="10" fill="#64748b"/>
+      <rect x="58" y="42" width="3" height="10" fill="#64748b"/>
+      <rect x="76.5" y="40" width="3.5" height="12" fill="#94a3b8"/>
+      <rect x="14" y="34" width="68" height="7" rx="2.5" fill="#2563eb" stroke="#60a5fa" stroke-width="1"/>
+      <rect x="22" y="35" width="52" height="4.5" rx="1.5" fill="#0f172a"/>
+      <line x1="26" y1="37" x2="70" y2="37" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+      <path d="M48 29 L48 11 M41 18 L48 10 L55 18" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M36 27 L36 19 M60 27 L60 19" stroke="#86efac" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.7" fill="none"/>`,
 
     pencere: `
-      <rect x="0" y="0" width="96" height="64" fill="#292524"/>
-      <rect x="22" y="10" width="52" height="44" fill="#f1f5f9"/>
-      <rect x="26" y="14" width="44" height="36" fill="#38bdf8" fill-opacity="0.55"/>
-      <rect x="47" y="14" width="2" height="36" fill="#e2e8f0"/>
-      <rect x="20" y="52" width="56" height="4" fill="#e2e8f0"/>`,
+      <rect x="0" y="0" width="96" height="64" fill="#2b2420"/>
+      <rect x="0" y="0" width="96" height="64" fill="none" stroke="#3f3630" stroke-width="2"/>
+      <rect x="18" y="9" width="60" height="44" rx="1" fill="#0f172a"/>
+      <rect x="20" y="11" width="56" height="40" fill="#0284c7" fill-opacity="0.35"/>
+      <circle cx="62" cy="20" r="5" fill="#fde047" fill-opacity="0.85"/>
+      <polygon points="20,51 38,32 56,51" fill="#15803d" fill-opacity="0.65"/>
+      <polygon points="44,51 62,36 76,51" fill="#166534" fill-opacity="0.7"/>
+      <line x1="25" y1="13" x2="42" y2="48" stroke="#e0f2fe" stroke-opacity="0.35" stroke-width="3"/>
+      <rect x="18" y="9" width="60" height="44" fill="none" stroke="#f1f5f9" stroke-width="3"/>
+      <rect x="47" y="10" width="2.5" height="42" fill="#e2e8f0"/>
+      <rect x="51" y="29" width="2" height="6" rx="0.8" fill="#94a3b8"/>
+      <rect x="14" y="51" width="68" height="4.5" rx="1" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.7"/>`,
 
     bulasik: `
       <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
-      <rect x="26" y="14" width="44" height="36" fill="#cbd5e1"/>
-      <rect x="28" y="16" width="40" height="7" fill="#334155"/>
-      <rect x="58" y="18" width="6" height="3" fill="#22d3ee"/>
-      <rect x="34" y="26" width="28" height="3" fill="#64748b"/>
-      <rect x="30" y="31" width="36" height="17" fill="#94a3b8"/>`,
+      <line x1="0" y1="48" x2="96" y2="48" stroke="#334155" stroke-width="1.5"/>
+      <ellipse cx="48" cy="52" rx="25" ry="3" fill="#000" fill-opacity="0.45"/>
+      <rect x="25" y="11" width="46" height="40" rx="2" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+      <rect x="27" y="13" width="42" height="8" rx="1" fill="#1e293b"/>
+      <rect x="30" y="15" width="14" height="4" rx="0.8" fill="#0f172a"/>
+      <rect x="32" y="16" width="10" height="2" fill="#38bdf8"/>
+      <circle cx="51" cy="17" r="1.4" fill="#94a3b8"/>
+      <circle cx="56" cy="17" r="1.4" fill="#94a3b8"/>
+      <circle cx="63" cy="17" r="2" fill="#22d3ee"/>
+      <rect x="27" y="23" width="42" height="26" rx="1" fill="#94a3b8"/>
+      <rect x="34" y="25" width="28" height="3" rx="1.2" fill="#e2e8f0"/>
+      <line x1="29" y1="34" x2="67" y2="34" stroke="#cbd5e1" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="77" cy="22" r="2.2" fill="#38bdf8" fill-opacity="0.8"/>
+      <circle cx="81" cy="28" r="1.6" fill="#bae6fd" fill-opacity="0.7"/>
+      <circle cx="75" cy="31" r="1.4" fill="#38bdf8" fill-opacity="0.7"/>`,
 
     tabak_set: `
-      <rect x="0" y="46" width="96" height="18" fill="#1b2433"/>
-      <ellipse cx="44" cy="42" rx="18" ry="6" fill="#f8fafc"/>
-      <ellipse cx="44" cy="41" rx="13" ry="4" fill="#cbd5e1"/>
-      <rect x="68" y="24" width="16" height="20" fill="#94a3b8"/>
-      <rect x="66" y="22" width="20" height="3" fill="#e2e8f0"/>
-      <rect x="16" y="28" width="3" height="18" fill="#cbd5e1"/>`,
+      <rect x="0" y="45" width="96" height="19" fill="#231c17"/>
+      <line x1="0" y1="45" x2="96" y2="45" stroke="#44372d" stroke-width="1.5"/>
+      <ellipse cx="42" cy="48" rx="20" ry="5.5" fill="#000" fill-opacity="0.4"/>
+      <ellipse cx="42" cy="45" rx="19" ry="6" fill="#f8fafc" stroke="#93c5fd" stroke-width="1.2"/>
+      <ellipse cx="42" cy="44" rx="13" ry="3.8" fill="#e2e8f0"/>
+      <ellipse cx="42" cy="42" rx="6" ry="3" fill="#dc2626"/>
+      <rect x="13" y="34" width="2.5" height="16" rx="1" fill="#cbd5e1"/>
+      <rect x="12" y="31" width="4.5" height="4" fill="#e2e8f0"/>
+      <rect x="64" y="25" width="20" height="20" rx="2" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1"/>
+      <rect x="62" y="22" width="24" height="3.5" rx="1" fill="#e2e8f0"/>
+      <rect x="71" y="19" width="6" height="3" rx="1" fill="#1e293b"/>
+      <rect x="60" y="31" width="4" height="3" rx="1" fill="#1e293b"/>
+      <rect x="84" y="31" width="4" height="3" rx="1" fill="#1e293b"/>`,
 
     mangal: `
-      <rect x="0" y="48" width="96" height="16" fill="#14291d"/>
-      <rect x="30" y="36" width="4" height="14" fill="#334155"/>
-      <rect x="62" y="36" width="4" height="14" fill="#334155"/>
-      <rect x="26" y="24" width="44" height="14" fill="#1e293b"/>
-      <rect x="28" y="20" width="40" height="4" fill="#f97316"/>
-      <rect x="26" y="12" width="44" height="8" fill="#dc2626"/>`,
+      <rect x="0" y="48" width="96" height="16" fill="#132a1c"/>
+      <line x1="0" y1="48" x2="96" y2="48" stroke="#22543d" stroke-width="1.5"/>
+      <ellipse cx="48" cy="52" rx="26" ry="3" fill="#000" fill-opacity="0.45"/>
+      <rect x="29" y="37" width="3.5" height="14" fill="#475569"/>
+      <rect x="63.5" y="37" width="3.5" height="14" fill="#475569"/>
+      <rect x="31" y="44" width="34" height="2.5" fill="#334155"/>
+      <rect x="24" y="24" width="48" height="14" rx="2" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+      <rect x="27" y="21" width="42" height="4" rx="1" fill="#f97316"/>
+      <rect x="31" y="21" width="8" height="3" fill="#fde047"/>
+      <rect x="52" y="21" width="10" height="3" fill="#ef4444"/>
+      <line x1="26" y1="20" x2="70" y2="20" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4,2"/>
+      <rect x="24" y="11" width="48" height="8" rx="1.5" fill="#dc2626" stroke="#991b1b" stroke-width="1"/>
+      <circle cx="38" cy="7" r="2.2" fill="#cbd5e1" fill-opacity="0.45"/>
+      <circle cx="52" cy="5" r="2.8" fill="#e2e8f0" fill-opacity="0.35"/>`,
 
     sifonyer: `
-      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
-      <rect x="32" y="6" width="32" height="22" fill="#e2e8f0"/>
-      <rect x="35" y="9" width="26" height="16" fill="#7dd3fc"/>
-      <rect x="24" y="28" width="48" height="22" fill="#f1f5f9"/>
-      <rect x="28" y="31" width="40" height="5" fill="#cbd5e1"/>
-      <rect x="28" y="38" width="40" height="5" fill="#cbd5e1"/>
-      <rect x="28" y="45" width="40" height="4" fill="#cbd5e1"/>`,
+      <rect x="0" y="48" width="96" height="16" fill="#231c17"/>
+      <line x1="0" y1="48" x2="96" y2="48" stroke="#44372d" stroke-width="1.5"/>
+      <ellipse cx="48" cy="52" rx="28" ry="3" fill="#000" fill-opacity="0.45"/>
+      <rect x="31" y="5" width="34" height="24" rx="2" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+      <rect x="34" y="8" width="28" height="18" fill="#38bdf8" fill-opacity="0.65"/>
+      <line x1="37" y1="9" x2="48" y2="25" stroke="#f0f9ff" stroke-opacity="0.55" stroke-width="3"/>
+      <rect x="22" y="29" width="52" height="22" rx="1.5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/>
+      <rect x="20" y="28" width="56" height="3" rx="1" fill="#e2e8f0"/>
+      <rect x="26" y="33" width="44" height="4.5" rx="0.8" fill="#cbd5e1"/>
+      <rect x="44" y="34.5" width="8" height="1.5" fill="#eab308"/>
+      <rect x="26" y="39" width="44" height="4.5" rx="0.8" fill="#cbd5e1"/>
+      <rect x="44" y="40.5" width="8" height="1.5" fill="#eab308"/>
+      <rect x="26" y="45" width="44" height="4.5" rx="0.8" fill="#cbd5e1"/>
+      <rect x="44" y="46.5" width="8" height="1.5" fill="#eab308"/>`,
 
     bahce_set: `
-      <rect x="0" y="48" width="96" height="16" fill="#14291d"/>
-      <rect x="46" y="22" width="4" height="28" fill="#92400e"/>
-      <polygon points="16,26 48,10 80,26" fill="#dc2626"/>
-      <polygon points="28,26 48,14 68,26" fill="#f8fafc"/>`,
+      <rect x="0" y="47" width="96" height="17" fill="#132a1c"/>
+      <line x1="0" y1="47" x2="96" y2="47" stroke="#22543d" stroke-width="1.5"/>
+      <ellipse cx="48" cy="51" rx="26" ry="3.5" fill="#000" fill-opacity="0.4"/>
+      <rect x="41" y="46" width="14" height="4" rx="1" fill="#1e293b"/>
+      <rect x="46.5" y="20" width="3" height="27" fill="#a16207"/>
+      <polygon points="14,26 48,8 82,26" fill="#dc2626" stroke="#991b1b" stroke-width="1"/>
+      <polygon points="27,26 48,10 69,26" fill="#f8fafc"/>
+      <polygon points="40,26 48,12 56,26" fill="#dc2626"/>
+      <circle cx="48" cy="7.5" r="2" fill="#a16207"/>
+      <rect x="14" y="42" width="24" height="5" rx="1" fill="#b45309"/>
+      <rect x="16" y="39" width="18" height="3" rx="1" fill="#f8fafc"/>`,
 
     piyano: `
-      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
-      <rect x="20" y="14" width="56" height="36" fill="#1e293b"/>
-      <rect x="24" y="30" width="48" height="6" fill="#f8fafc"/>
-      <rect x="28" y="30" width="3" height="4" fill="#0f172a"/>
-      <rect x="35" y="30" width="3" height="4" fill="#0f172a"/>
-      <rect x="45" y="30" width="3" height="4" fill="#0f172a"/>
-      <rect x="52" y="30" width="3" height="4" fill="#0f172a"/>
-      <rect x="62" y="30" width="3" height="4" fill="#0f172a"/>
-      <rect x="44" y="46" width="8" height="3" fill="#eab308"/>`,
+      <rect x="0" y="48" width="96" height="16" fill="#231c17"/>
+      <line x1="0" y1="48" x2="96" y2="48" stroke="#44372d" stroke-width="1.5"/>
+      <ellipse cx="48" cy="52" rx="30" ry="3" fill="#000" fill-opacity="0.5"/>
+      <rect x="18" y="10" width="60" height="40" rx="1.5" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+      <rect x="16" y="9" width="64" height="3" rx="1" fill="#1e293b"/>
+      <rect x="35" y="15" width="26" height="11" rx="1" fill="#f8fafc"/>
+      <line x1="38" y1="18" x2="58" y2="18" stroke="#94a3b8" stroke-width="1"/>
+      <line x1="38" y1="21" x2="58" y2="21" stroke="#94a3b8" stroke-width="1"/>
+      <rect x="20" y="29" width="56" height="7" fill="#f8fafc" stroke="#475569" stroke-width="0.8"/>
+      <rect x="24" y="29" width="3" height="4.5" fill="#0f172a"/>
+      <rect x="30" y="29" width="3" height="4.5" fill="#0f172a"/>
+      <rect x="40" y="29" width="3" height="4.5" fill="#0f172a"/>
+      <rect x="46" y="29" width="3" height="4.5" fill="#0f172a"/>
+      <rect x="52" y="29" width="3" height="4.5" fill="#0f172a"/>
+      <rect x="62" y="29" width="3" height="4.5" fill="#0f172a"/>
+      <rect x="68" y="29" width="3" height="4.5" fill="#0f172a"/>
+      <rect x="40" y="46" width="3" height="3.5" fill="#eab308"/>
+      <rect x="46.5" y="46" width="3" height="3.5" fill="#eab308"/>
+      <rect x="53" y="46" width="3" height="3.5" fill="#eab308"/>`,
 
     arcade: `
-      <rect x="0" y="48" width="96" height="16" fill="#1b2433"/>
-      <rect x="30" y="8" width="36" height="42" fill="#2563eb"/>
-      <rect x="33" y="10" width="30" height="6" fill="#facc15"/>
-      <rect x="34" y="18" width="28" height="14" fill="#0f172a"/>
-      <rect x="38" y="21" width="6" height="4" fill="#ef4444"/>
-      <rect x="50" y="21" width="6" height="4" fill="#22c55e"/>
-      <rect x="28" y="33" width="40" height="4" fill="#1e293b"/>`,
+      <rect x="0" y="48" width="96" height="16" fill="#141326"/>
+      <line x1="0" y1="48" x2="96" y2="48" stroke="#312e81" stroke-width="1.5"/>
+      <ellipse cx="48" cy="52" rx="22" ry="3" fill="#000" fill-opacity="0.5"/>
+      <rect x="29" y="6" width="38" height="45" rx="2" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1"/>
+      <rect x="31" y="8" width="34" height="7" rx="1" fill="#3b0764" stroke="#facc15" stroke-width="1"/>
+      <rect x="35" y="10" width="26" height="3" rx="0.8" fill="#ec4899"/>
+      <rect x="32" y="17" width="32" height="16" rx="1.5" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <rect x="36" y="20" width="6" height="4" fill="#ef4444"/>
+      <rect x="45" y="20" width="6" height="4" fill="#22c55e"/>
+      <rect x="54" y="20" width="6" height="4" fill="#facc15"/>
+      <polygon points="48,27 44,31 52,31" fill="#38bdf8"/>
+      <rect x="27" y="34" width="42" height="4.5" rx="1" fill="#0f172a"/>
+      <circle cx="36" cy="34" r="2.2" fill="#ef4444"/>
+      <circle cx="52" cy="36" r="1.4" fill="#facc15"/>
+      <circle cx="57" cy="36" r="1.4" fill="#22c55e"/>
+      <circle cx="62" cy="36" r="1.4" fill="#38bdf8"/>
+      <rect x="40" y="41" width="16" height="8" rx="1" fill="#0f172a" stroke="#475569" stroke-width="0.8"/>`,
 
     priz: `
-      <rect x="0" y="0" width="96" height="64" fill="#334155"/>
-      <rect x="32" y="14" width="32" height="36" fill="#f8fafc"/>
-      <circle cx="42" cy="25" r="2.5" fill="#1e293b"/>
-      <circle cx="54" cy="25" r="2.5" fill="#1e293b"/>
-      <circle cx="42" cy="39" r="2.5" fill="#1e293b"/>
-      <circle cx="54" cy="39" r="2.5" fill="#1e293b"/>`,
+      <rect x="0" y="0" width="96" height="64" fill="#2d333b"/>
+      <rect x="29" y="11" width="38" height="42" rx="4" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+      <rect x="32" y="14" width="32" height="36" rx="2.5" fill="#f8fafc"/>
+      <circle cx="48" cy="24" r="7" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="44.5" cy="24" r="1.8" fill="#1e293b"/>
+      <circle cx="51.5" cy="24" r="1.8" fill="#1e293b"/>
+      <circle cx="48" cy="40" r="7" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="44.5" cy="40" r="1.8" fill="#1e293b"/>
+      <circle cx="51.5" cy="40" r="1.8" fill="#1e293b"/>`,
 
     posta_kutusu: `
-      <rect x="0" y="48" width="96" height="16" fill="#14291d"/>
-      <rect x="45" y="28" width="6" height="22" fill="#92400e"/>
-      <rect x="30" y="16" width="36" height="14" rx="4" fill="#2563eb"/>
-      <rect x="66" y="12" width="4" height="12" fill="#ef4444"/>`
+      <rect x="0" y="48" width="96" height="16" fill="#132a1c"/>
+      <line x1="0" y1="48" x2="96" y2="48" stroke="#22543d" stroke-width="1.5"/>
+      <ellipse cx="48" cy="52" rx="16" ry="2.5" fill="#000" fill-opacity="0.4"/>
+      <rect x="44" y="29" width="8" height="22" fill="#92400e" stroke="#78350f" stroke-width="0.8"/>
+      <rect x="28" y="15" width="40" height="16" rx="5" fill="#2563eb" stroke="#60a5fa" stroke-width="1"/>
+      <rect x="28" y="18" width="12" height="12" rx="2" fill="#cbd5e1"/>
+      <rect x="68" y="10" width="3" height="14" fill="#ef4444"/>
+      <rect x="68" y="10" width="8" height="5" rx="1" fill="#ef4444"/>`
   };
 
   const body = scenes[tip] || scenes.ev_esyalari;
   return `<svg class="scene-svg" viewBox="0 0 96 64" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <defs>
-      <radialGradient id="g-${tip}" cx="50%" cy="45%" r="60%">
-        <stop offset="0%" stop-color="${glow}" stop-opacity="0.18"/>
-        <stop offset="100%" stop-color="#181512" stop-opacity="0"/>
+      <linearGradient id="bg-${tip}" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#1e1b18"/>
+        <stop offset="100%" stop-color="#11100e"/>
+      </linearGradient>
+      <radialGradient id="g-${tip}" cx="50%" cy="40%" r="62%">
+        <stop offset="0%" stop-color="${glow}" stop-opacity="0.28"/>
+        <stop offset="65%" stop-color="${glow}" stop-opacity="0.06"/>
+        <stop offset="100%" stop-color="#11100e" stop-opacity="0"/>
       </radialGradient>
+      <linearGradient id="sheen-${tip}" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+        <stop offset="45%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
     </defs>
-    <rect width="96" height="64" fill="#181512"/>
+    <rect width="96" height="64" fill="url(#bg-${tip})"/>
     <rect width="96" height="64" fill="url(#g-${tip})"/>
     ${body}
+    <rect width="96" height="64" fill="url(#sheen-${tip})"/>
   </svg>`;
 }
 

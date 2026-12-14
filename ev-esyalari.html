@@ -30,7 +30,8 @@
       <nav class="nav-links" aria-label="Eklenti Menüsü">
         <a href="index.html#eklentiler" class="nav-back" data-i18n="nav_back">← Eklentiler</a>
         <a href="#one-cikanlar" data-i18n="nav_featured">Öne Çıkanlar</a>
-        <a href="#esyalar" data-i18n="nav_items">Eşyalar</a>
+        <a href="#galeri" data-i18n="nav_gallery">Galeri</a>
+        <a href="#esyalar" data-i18n="nav_items">Katalog</a>
         <a href="#surum-notlari" data-i18n="nav_changelog">Neler Yeni</a>
         <a href="#kurulum" data-i18n="nav_install">Kurulum</a>
         <a href="#sss" data-i18n="nav_faq">SSS</a>
@@ -72,7 +73,7 @@
           </a>
           <div class="download-meta" id="download-meta" aria-label="Paket Bilgileri">
             <span class="meta-pill" id="meta-version">v1.2.0</span>
-            <span class="meta-pill" id="meta-size">981 KB</span>
+            <span class="meta-pill" id="meta-size">1.01 MB</span>
             <span class="meta-pill meta-pill-game" id="meta-game">Minecraft Bedrock 26.65</span>
             <span class="meta-pill" data-i18n="meta_platforms">Windows &amp; Mobil</span>
           </div>
@@ -96,11 +97,23 @@
       </div>
     </section>
 
-    <section class="section" id="esyalar">
+    <section class="section" id="galeri">
       <div class="container">
         <div class="section-head">
-          <h2><span data-i18n="items_heading">Paketteki Eşyalar</span> <span id="items-count-badge" class="count-badge"></span></h2>
-          <p data-i18n="items_sub">Kategori seçebilir veya arama yaparak paketteki tüm eşyaları inceleyebilirsiniz.</p>
+          <h2 data-i18n="gallery_heading">Oyun İçi Görseller</h2>
+          <p data-i18n="gallery_sub">Ev Eşyaları Add-On'undan gerçek oyun içi görüntüler — büyütmek için tıklayın.</p>
+        </div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <div class="ad-slot ad-slot-mid" data-ad-slot="mid" aria-hidden="true"></div>
+
+    <section class="section section-alt" id="esyalar">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-i18n="items_heading">Neler Var — Katalog</span> <span id="items-count-badge" class="count-badge"></span></h2>
+          <p data-i18n="items_sub">Kategori seçebilir veya arama yaparak paketteki tüm eşya kataloğunu inceleyebilirsiniz.</p>
         </div>
 
         <div class="items-controls">
@@ -119,18 +132,6 @@
 
         <div id="items-grid" class="items-grid"></div>
         <p id="items-empty" class="items-empty" data-i18n="items_empty" hidden>Aramanıza uygun eşya bulunamadı.</p>
-      </div>
-    </section>
-
-    <div class="ad-slot ad-slot-mid" data-ad-slot="mid" aria-hidden="true"></div>
-
-    <section class="section section-alt" id="galeri" hidden>
-      <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="gallery_heading">Oyun İçi Galeri</h2>
-          <p data-i18n="gallery_sub">Büyütmek için ekran görüntülerine tıklayın.</p>
-        </div>
-        <div id="gallery-grid" class="gallery-grid"></div>
       </div>
     </section>
 
