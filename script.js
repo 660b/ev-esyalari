@@ -1,8 +1,8 @@
 // ============================================================
 // SRYC - Sürüm ve İndirme Ayarları (Yeni sürümde burayı güncelleyin)
 // ============================================================
-const SURUM = "1.3.0";
-const DOSYA_BOYUTU = "1.54 MB";
+const SURUM = "1.3.1";
+const DOSYA_BOYUTU = "1.59 MB";
 const OYUN_SURUMU = "Minecraft Bedrock 26.65";
 const INDIRME_DOSYA_ADI = `EvEsyalari_v${SURUM}.mcaddon`;
 const INDIRME_YOLU = `indir/${INDIRME_DOSYA_ADI}`;
@@ -341,6 +341,9 @@ const ESYALAR = [
   { ad: "Elbise Dolabı Çeşitleri", ad_en: "Wardrobe Variants", kategori: "Yatak Odası", varyasyon: "6 stil • 4 zırh yuvası", varyasyon_en: "6 styles • 4 armor slots", aciklama: "Klasik, Beyaz, Krem, Meşe, Koyu Ceviz ve Siyah 2 blokluk elbise dolapları; açılır çift kapak ve görünür zırh sergileme.", aciklama_en: "Classic, White, Cream, Oak, Dark Walnut & Black 2-block wardrobes with visible armor display.", gorsel: "", ikon: "elbise_dolabi" },
   { ad: "Komodin Çeşitleri", ad_en: "Nightstand Variants", kategori: "Yatak Odası", varyasyon: "6 stil • 27 slot", varyasyon_en: "6 styles • 27 slots", aciklama: "Klasik, Beyaz, Krem, Meşe, Koyu Ceviz ve Siyah açılır çekmeceli 27 slotluk depolama komodinleri.", aciklama_en: "Classic, White, Cream, Oak, Dark Walnut & Black 27-slot storage nightstands.", gorsel: "", ikon: "komodin" },
   { ad: "Aynalı Şifonyerler", ad_en: "Mirrored Dressers", kategori: "Yatak Odası", varyasyon: "5 stil • 2 blok • 27 slot", varyasyon_en: "5 styles • 2 blocks • 27 slots", aciklama: "Beyaz, Krem, Meşe, Koyu Ceviz ve Siyah 3 çekmeceli depolu şifonyer ve üstünde çerçeveli yatak odası aynası.", aciklama_en: "5 bedroom styles of 2-block 3-drawer storage dressers topped with a framed vanity mirror.", gorsel: "", ikon: "sifonyer" },
+  { ad: "Ranza Çeşitleri (2 Katlı Yatak)", ad_en: "Bunk Beds", kategori: "Yatak Odası", varyasyon: "3 stil • 2×2 blok", varyasyon_en: "3 styles • 2×2 blocks", aciklama: "Beyaz, Meşe ve Koyu Ceviz 2 katlı ranza; yan merdiven, üst güvenlik korkuluğu, doğma noktası ve gece uyuma desteği.", aciklama_en: "White, Oak & Dark Wood 2-tier bunk beds with side ladder, safety rails, spawn point, and night sleep.", gorsel: "", ikon: "yatak" },
+  { ad: "Oyuncu Koltuğu Çeşitleri", ad_en: "Gaming Chairs", kategori: "Yatak Odası", varyasyon: "5 renk • Oturulabilir + Dönen", varyasyon_en: "5 colors • Sittable + Swivel", aciklama: "Kırmızı, Mavi, Yeşil, Pembe ve Mor yarış tarzı oyuncu koltukları; sağ tıkla oturulur, eğilerek sağ tıkla 90° döndürülür.", aciklama_en: "5 racing-style gaming chairs; right-click to sit and Shift+right-click to spin 90°.", gorsel: "", ikon: "sandalye" },
+  { ad: "Peluş Oyuncaklar", ad_en: "Plushie Toys", kategori: "Yatak Odası", varyasyon: "4 sevimli model", varyasyon_en: "4 cute models", aciklama: "Peluş Ayıcık, Peluş Kedi, Peluş Creeper ve Peluş Tavşan; sağ tıklayınca sevimli ses ve kalp parçacığı çıkarır.", aciklama_en: "Teddy Bear, Cat, Creeper, and Bunny plushies that squeak and emit hearts on right-click.", gorsel: "", ikon: "bitki" },
 
   { ad: "Banyo Seti", ad_en: "Bathroom Set", kategori: "Banyo", varyasyon: "4 parça", varyasyon_en: "4 pieces", aciklama: "Akan sulu Lavabo, açılır kapılı 3 blok Duş, oturulabilir ve eğilince sifonlu Klozet, doldurulabilir Küvet.", aciklama_en: "Running-water Sink, 3-block Shower with doors, sittable flushing Toilet, and fillable Bathtub.", gorsel: "", ikon: "banyo" },
   { ad: "Çamaşır Makinesi ve Deterjan", ad_en: "Washing Machine & Detergent", kategori: "Banyo", varyasyon: "Animasyonlu davul + Kutu", varyasyon_en: "Animated drum + Box", aciklama: "Deterjanla çalışır, köpüklü dönen davul animasyonuyla boyalı deri zırhları temizler; dekoratif Deterjan Kutusu bloğu dahil.", aciklama_en: "Uses detergent and an animated foamy drum to wash leather armor; includes decorative Detergent Box block.", gorsel: "", ikon: "camasir" },
@@ -361,6 +364,7 @@ const ESYALAR = [
   { ad: "Avize ve Tavan Pervanesi", ad_en: "Chandelier & Ceiling Fan", kategori: "Aydınlatma ve Dekor", varyasyon: "Tavan • Düğmeli", varyasyon_en: "Ceiling • Switch", aciklama: "6 kollu parlak avize ve dönen kanatlı tavan pervanesi; düğmeye bağlanarak çalışır.", aciklama_en: "6-arm glowing chandelier and spinning ceiling fan controlled by wall switches.", gorsel: "", ikon: "avize" },
   { ad: "Yeni Lamba Ailesi", ad_en: "Designer Lamp Family", kategori: "Aydınlatma ve Dekor", varyasyon: "38 model", varyasyon_en: "38 models", aciklama: "4 avize (küre, kristal, sarkıt, halka), 24 abajur (klasik/modern/başucu), 8 ayaklı lamba, kemer lamba ve bahçe direği.", aciklama_en: "4 chandeliers, 24 table lamps, 8 floor lamps, arch lamp, and garden post — all switch-compatible.", gorsel: "", ikon: "lamba_aile" },
   { ad: "Akıllı Renkli Lambalar", ad_en: "Smart RGB Lamps", kategori: "Aydınlatma ve Dekor", varyasyon: "3 model • 16 renk", varyasyon_en: "3 models • 16 colors", aciklama: "Akıllı Ampul, Akıllı Abajur ve Akıllı Ayaklı Lamba; 16 parlak renk, telefon, düğme ve elle renk değiştirme.", aciklama_en: "Smart Bulb, Table Lamp & Floor Lamp with 16 glowing colors via phone, switch, or tap.", gorsel: "", ikon: "akilli_lamba" },
+  { ad: "LED Şerit Işık", ad_en: "Neon LED Strip Light", kategori: "Aydınlatma ve Dekor", varyasyon: "16 neon renk • 4 yön birleşen", varyasyon_en: "16 neon colors • 4-way connecting", aciklama: "Duvar, tavan ve zeminde 4 yöne otomatik birleşen 16 renkli neon LED şerit; sağ tıkla aç/kapat, eğilerek sağ tıkla renk seç.", aciklama_en: "4-way connecting 16-color neon LED strip for walls & ceilings; right-click to toggle, Shift+right-click to pick color.", gorsel: "", ikon: "akilli_lamba" },
   { ad: "Renkli Birleşen Halı", ad_en: "Connecting Colored Rugs", kategori: "Aydınlatma ve Dekor", varyasyon: "16 renk • Birleşen", varyasyon_en: "16 colors • Connecting", aciklama: "16 renk, yan yana konduğunda kenar bordürlerini otomatik birleştiren ince halı.", aciklama_en: "16 colors of thin rugs that seamlessly merge borders when placed together.", gorsel: "", ikon: "hali" },
   { ad: "Renkli Birleşen Perde", ad_en: "Connecting Colored Curtains", kategori: "Aydınlatma ve Dekor", varyasyon: "16 renk • Açılır", varyasyon_en: "16 colors • Opening", aciklama: "16 renk, duvara asılır, yan yana birleşir ve sağ tıkla grup hâlinde açılıp kapanır.", aciklama_en: "16 colors of wall-mounted curtains that connect and open/close as a group.", gorsel: "", ikon: "perde" },
   { ad: "Birleşen Ayna", ad_en: "Connecting Mirror", kategori: "Aydınlatma ve Dekor", varyasyon: "Duvar • Birleşen", varyasyon_en: "Wall • Connecting", aciklama: "Duvara asılır; yan yana ve üst üste konduğunda çerçevesi otomatik birleşerek büyük ayna olur.", aciklama_en: "Wall mirror that merges horizontally and vertically into large framed mirrors.", gorsel: "", ikon: "ayna" },
@@ -375,6 +379,7 @@ const ESYALAR = [
 
   { ad: "Kilitlenebilir Kapılar", ad_en: "Lockable Doors", kategori: "Güvenlik", varyasyon: "6 çeşit • Kilit + Anahtar", varyasyon_en: "6 types • Lock + Key", aciklama: "Meşe, koyu ahşap, demir, camlı, ambar ve parmaklık kapı; renk kodlu kapı kilidi ve anahtarı.", aciklama_en: "6 door styles with color-coded door locks and matching personal keys.", gorsel: "", ikon: "kapi" },
   { ad: "Otomatik Kapı ve Kapı Zili", ad_en: "Automatic Door & Doorbell", kategori: "Güvenlik", varyasyon: "Sensörlü • Melodili", varyasyon_en: "Sensor • Chime", aciklama: "Oyuncu yaklaşınca otomatik açılan cam sürgülü kapı ve basıldığında melodi çalan duvar zili.", aciklama_en: "Motion-activated glass sliding door and musical wall doorbell.", gorsel: "", ikon: "otomatik_kapi" },
+  { ad: "Otomatik Garaj Kapısı", ad_en: "Automatic Garage Door", kategori: "Güvenlik", varyasyon: "Birleşen • Düğme & Telefon", varyasyon_en: "Connecting • Switch & Phone", aciklama: "Yan yana ve üst üste birleşen, üst sırada buzlu camlı, satır satır yukarı açılan modern garaj kapısı; duvar düğmesi ve telefonla uyumlu.", aciklama_en: "Connecting sectional roll-up garage door with frosted top windows, smooth row-by-row animation, wall switch & Smartphone support.", gorsel: "", ikon: "otomatik_kapi" },
   { ad: "Birleşen Açılır Pencereler", ad_en: "Connecting Openable Windows", kategori: "Güvenlik", varyasyon: "4 stil • Birleşen", varyasyon_en: "4 styles • Connecting", aciklama: "Beyaz, Meşe, Koyu ve Siyah pencereler; yan yana ve üst üste birleşir, sağ tıkla kanatları grup hâlinde açılıp kapanır.", aciklama_en: "White, Oak, Dark Oak & Black windows that merge horizontally/vertically and swing open together on right-click.", gorsel: "", ikon: "pencere" },
   { ad: "Şifreli Akıllı Kapı (Keypad)", ad_en: "PIN Keypad Smart Door", kategori: "Güvenlik", varyasyon: "4 haneli PIN • Korumalı", varyasyon_en: "4-digit PIN • Protected", aciklama: "Anahtar yerine 4 haneli PIN koduyla açılan modern kapı; şifreyi paylaşarak arkadaşlarına giriş izni verebilirsin.", aciklama_en: "Modern smart door unlocked with a 4-digit PIN code—share the PIN with friends for access.", gorsel: "", ikon: "kapi" },
   { ad: "Çalışan Posta Kutusu", ad_en: "Working Mailbox", kategori: "Güvenlik", varyasyon: "Eşya & Not • Kırmızı bayrak", varyasyon_en: "Items & Notes • Red flag", aciklama: "Arkadaşların sen yokken eşya veya not bırakabilir; yeni posta geldiğinde kırmızı bayrak otomatik yukarı kalkar.", aciklama_en: "Friends can leave items or notes while you're away; the red flag automatically raises when new mail arrives.", gorsel: "", ikon: "posta_kutusu" },
@@ -398,6 +403,21 @@ const ONE_CIKANLAR = [
 // Sürüm Notları
 // ============================================================
 const SURUM_NOTLARI = [
+  {
+    surum: "v1.3.1",
+    tarih: "Otomatik Garaj Kapısı, Çocuk/Genç Odası Seti ve Birleşme Düzeltmeleri",
+    tarih_en: "Automatic Garage Door, Kids/Teen Room Set & Merging Fixes",
+    maddeler: [
+      "Otomatik Garaj Kapısı: Yan yana ve üst üste birleşen, üst sırada buzlu cam pencereli, satır satır yukarı açılıp kapanan modern garaj kapısı eklendi (duvar düğmesi + elektrik kablosu ve Akıllı Telefon ile tam uyumlu).",
+      "Çocuk / Genç Odası Seti: 3 stil 2 katlı Ranza (Beyaz, Meşe, Koyu Ceviz), 5 renk oturulabilir ve eğilince 90° dönen Oyuncu Koltuğu, duvar ve tavanda 4 yöne birleşen 16 renkli Neon LED Şerit Işık ve 4 sevimli Peluş Oyuncak (Ayıcık, Kedi, Creeper, Tavşan) eklendi.",
+      "Düzeltmeler: Garaj kapısı, cam/demir korkuluklar, mutfak üst dolapları ve LED şeritlerdeki X-ekseni ters birleşme sorunu giderildi."
+    ],
+    maddeler_en: [
+      "Automatic Garage Door: Added connecting sectional roll-up garage door with frosted top windows and row-by-row motor animation (fully compatible with Wall Switch + Cable and Smartphone).",
+      "Kids / Teen Room Set: Added 3 styles of 2-tier Bunk Beds, 5 sittable & 90°-swiveling Gaming Chairs, 4-way wall/ceiling connecting 16-color Neon LED Strip Light, and 4 interactive Plushie Toys.",
+      "Fixes: Fixed mirrored X-axis merging on garage doors, glass/iron railings, upper kitchen cabinets, and LED strips."
+    ]
+  },
   {
     surum: "v1.3.0",
     tarih: "Akıllı Ev, Boya Fırçası, Tost & Sebil, Mangal, Havuz, Evcil Hayvan ve Temizlik Paketi",
