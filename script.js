@@ -9,8 +9,8 @@ const INDIRME_YOLU = `indir/${INDIRME_DOSYA_ADI}`;
 const INDIRME_ZIP_ADI = `EvEsyalari_v${SURUM}.zip`;
 const INDIRME_ZIP_YOLU = `indir/${INDIRME_ZIP_ADI}`;
 
-const BOSS_SURUM = "1.2.1";
-const BOSS_DOSYA_BOYUTU = "0.52 MB";
+const BOSS_SURUM = "1.9.10";
+const BOSS_DOSYA_BOYUTU = "1.94 MB";
 const BOSS_INDIRME_DOSYA_ADI = `Boss_v${BOSS_SURUM}.mcaddon`;
 const BOSS_INDIRME_YOLU = `indir/${BOSS_INDIRME_DOSYA_ADI}`;
 const BOSS_INDIRME_ZIP_ADI = `Boss_v${BOSS_SURUM}.zip`;
@@ -120,7 +120,7 @@ const UI_TEXT = {
     boss_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${BOSS_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
     boss_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Boss</em> paketini etkinleştir. Resource Pack otomatik bağlanır.",
     boss_step_4_title: "Bossları Çağır ve Savaş",
-    boss_step_4_desc: "Yaratıcı envanterdeki çağırma yumurtalarını kullan veya <code>/summon boss:mutant_steve</code>, <code>/summon boss:ciglik</code>, <code>/summon boss:korkunc_palyaco</code> komutlarıyla bossları çağır.",
+    boss_step_4_desc: "Yaratıcı envanterdeki çağırma yumurtalarını kullan veya <code>/summon boss:mutant_steve</code>, <code>/summon boss:ciglik</code>, <code>/summon boss:korkunc_palyaco</code>, <code>/summon boss:uc_basli_yilan</code>, <code>/summon boss:kukla_bebek</code>, <code>/summon boss:korku_zombi</code>, <code>/summon boss:tavsan_deli</code>, <code>/summon boss:katil_koylu</code>, <code>/summon boss:korkuluk</code> komutlarıyla bossları çağır.",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -217,7 +217,7 @@ const UI_TEXT = {
     boss_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${BOSS_INDIRME_DOSYA_ADI}</code>.`,
     boss_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Boss</em>. The Resource Pack links automatically.",
     boss_step_4_title: "Summon & Fight Bosses",
-    boss_step_4_desc: "Use spawn eggs from the Creative Inventory or run <code>/summon boss:mutant_steve</code>, <code>/summon boss:ciglik</code>, or <code>/summon boss:korkunc_palyaco</code> to battle.",
+    boss_step_4_desc: "Use spawn eggs from the Creative Inventory or run <code>/summon boss:mutant_steve</code>, <code>/summon boss:ciglik</code>, <code>/summon boss:korkunc_palyaco</code>, <code>/summon boss:uc_basli_yilan</code>, <code>/summon boss:kukla_bebek</code>, <code>/summon boss:korku_zombi</code>, <code>/summon boss:tavsan_deli</code>, <code>/summon boss:katil_koylu</code>, or <code>/summon boss:korkuluk</code> to battle.",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -272,7 +272,7 @@ const EKLENTILER = [
     durum: "yayinda",
     aciklama: "Farklı saldırı şekillerine sahip özel 3D modellenmiş bosslar! Üstte boss can barı ve her boss oyuncuyu gördüğünde kendine özel korkunç boss müziği çalar.",
     aciklama_en: "Custom 3D-modeled bosses with unique attack patterns, top boss health bars, and unique scary music that starts when each boss spots you.",
-    gorsel: "assets/ekran/boss_mutant_steve.png",
+    gorsel: "assets/ekran/boss_mutant_steve.jpg",
     ikon: "boss"
   },
   {
@@ -1766,7 +1766,7 @@ const BOSS_ONE_CIKANLAR = [
     ad_en: "Top Boss Health Bar",
     aciklama: "Her bossun ekranın üstünde kendi adını ve anlık canını gösteren gerçek Minecraft boss barı bulunur.",
     aciklama_en: "Every boss displays a real top-of-screen Minecraft boss health bar with its name and live HP.",
-    gorsel: "assets/ekran/boss_mutant_steve.png"
+    gorsel: "assets/ekran/boss_mutant_steve.jpg"
   },
   {
     ad: "Her Bossa Özel Korkunç Müzik",
@@ -1794,7 +1794,7 @@ const BOSS_LISTESI = [
     varyasyon_en: "2 Blocks Tall • 250 HP • Custom Music",
     aciklama: "2 blok yüksekliğinde mutasyon geçirmiş dev Steve! Seri ok atışları ve 3'lü yelpaze ok yaylımıyla saldırır. Seni gördüğünde kendi korkunç boss müziği çalmaya başlar.",
     aciklama_en: "A mutated 2-block-tall Steve armed with a dark mutant bow! Fires rapid arrow bursts and 3-arrow spread volleys, playing its own scary boss theme when it spots you.",
-    gorsel: "assets/ekran/boss_mutant_steve.png"
+    gorsel: "assets/ekran/boss_mutant_steve.jpg"
   },
   {
     ad: "Çığlık",
@@ -1805,7 +1805,7 @@ const BOSS_LISTESI = [
     varyasyon_en: "2 Blocks Tall • 280 HP • Custom Music",
     aciklama: "Siyah kapüşonlu pelerini, beyaz çığlık maskesi ve kanlı bıçağıyla hızla üstüne koşan 2 blokluk slasher boss! Kapıları açabilir, ani bıçaklı atılımlar yapar ve seni önden gördüğünde kendine özel korkunç kovalamaca müziği çalar.",
     aciklama_en: "A 2-block-tall hooded slasher boss with an iconic white mask and bloody hunting knife! Sprints after you, opens doors, performs sudden slash dashes, and plays its own terrifying chase theme when it spots you.",
-    gorsel: "assets/ekran/boss_ciglik.png"
+    gorsel: "assets/ekran/boss_ciglik.jpg"
   },
   {
     ad: "Korkunç Palyaço",
@@ -1816,11 +1816,188 @@ const BOSS_LISTESI = [
     varyasyon_en: "2 Blocks Tall • 300 HP • Custom Music",
     aciklama: "Enderman özelliklerine sahip 2 blokluk korkunç palyaço! Gözüne bakmadığın sürece sakin dolaşır; gözüne baktığın an öfkelenir, lanetli sirk müziği başlar ve arkana ışınlanarak saldırır. Oklardan ışınlanarak kaçar.",
     aciklama_en: "A 2-block-tall horror clown with Enderman mechanics! Calm until you look into its eyes—then it enrages, plays a cursed circus theme, dodges arrows, and teleports behind you to strike.",
-    gorsel: "assets/ekran/boss_korkunc_palyaco.png"
+    gorsel: "assets/ekran/boss_korkunc_palyaco.jpg"
+  },
+  {
+    ad: "Üç Başlı Yılan",
+    ad_en: "Three-Headed Snake",
+    kategori: "Zehirli Sürüngen Boss",
+    kategori_en: "Venomous Serpent Boss",
+    varyasyon: "1×4 Blok • 320 Can • Özel Müzik",
+    varyasyon_en: "1×4 Blocks • 320 HP • Custom Music",
+    aciklama: "1 blok yüksekliğinde, 4 blok uzunluğunda 3 başlı dev zehirli yılan! Tek blokluk (1×1) deliklerden sürünerek geçebilir, S şeklinde kıvrılma animasyonuyla hareket eder ve Cadı gibi patlayıcı zehir fırlatır.",
+    aciklama_en: "A 1-block-tall, 4-block-long three-headed venomous serpent! Slithers through single-block (1×1) gaps with an articulated S-wave animation and hurls witch-style splash poison.",
+    gorsel: "assets/ekran/boss_uc_basli_yilan.jpg"
+  },
+  {
+    ad: "Kukla Bebek",
+    ad_en: "Possessed Doll",
+    kategori: "Hızlı Slasher Boss",
+    kategori_en: "Fast Slasher Boss",
+    varyasyon: "1 Blok • 260 Can • Çok Hızlı",
+    varyasyon_en: "1 Block Tall • 260 HP • Super Fast",
+    aciklama: "1 blok boyunda, elinde büyük kanlı kasap bıçağıyla normalden çok daha hızlı koşan lanetli kukla bebek! Kapıları açabilir, ürpertici kıkırdama sesleri çıkarır ve lanetli ninni müziğiyle üstüne atılır.",
+    aciklama_en: "A 1-block-tall possessed doll wielding a bloody butcher cleaver that sprints far faster than normal! Opens doors, giggles eerily, and rushes you to a haunted lullaby boss theme.",
+    gorsel: "assets/ekran/boss_kukla_bebek.jpg"
+  },
+  {
+    ad: "Korku Zombisi",
+    ad_en: "Horror Zombie",
+    kategori: "Tek Atan Jumpscare Boss",
+    kategori_en: "One-Shot Jumpscare Boss",
+    varyasyon: "2 Blok • 300 Can • 3D Jumpscare",
+    varyasyon_en: "2 Blocks Tall • 300 HP • 3D Jumpscare",
+    aciklama: "Korku filmlerinden fırlamış gibi Kukla Bebek hızında üstüne koşan, kapıları açabilen ve tek vuruşta öldüren vahşi zombi! Yakalandığında kameranın tam önünde gerçek 3D Jumpscare, şiddetli sarsıntı ve korku çığlığı patlar.",
+    aciklama_en: "A rabid movie-style horror zombie that sprints at Possessed Doll speed, opens doors, and kills in one hit! Triggers a real 3D Jumpscare right in front of your camera with violent screen shake and scream.",
+    gorsel: "assets/ekran/boss_korku_zombi.jpg"
+  },
+  {
+    ad: "Tavşan Deli",
+    ad_en: "Mad Bunny",
+    kategori: "Zıplayan Pogo Boss",
+    kategori_en: "Pogo-Hopping Boss",
+    varyasyon: "Zıplama Çubuğu • 290 Can • Özel Müzik",
+    varyasyon_en: "Pogo Stick • 290 HP • Custom Music",
+    aciklama: "Kirli tavşan kostümü ve ayaklarının altındaki zıplama çubuğuyla (pogo stick) her yere BOING! BOING! zıplayarak giden deli boss! Düşme hasarı almaz, kapıları açabilir ve çılgın panayır müziğiyle zıplayarak üstüne atılır.",
+    aciklama_en: "A manic boss in a stained bunny suit riding a pogo stick who hops everywhere with BOING! sounds! Immune to fall damage, opens doors, and bounces relentlessly at you to a twisted polka boss theme.",
+    gorsel: "assets/ekran/boss_tavsan_deli.jpg"
+  },
+  {
+    ad: "Katil Köylü",
+    ad_en: "Killer Villager",
+    kategori: "Gizli Sürünen Boss",
+    kategori_en: "Disguised Crawling Boss",
+    varyasyon: "1×1 Sürünme • 280 Can • Özel Müzik",
+    varyasyon_en: "1×1 Crawl • 280 HP • Custom Music",
+    aciklama: "Dış görünüşü normal köylü gibi durup sakin yaşayan ama saldırı moduna geçince iki elini havaya kaldırıp Zombi boss hızında üstüne koşan katil köylü! Kapıları açabilir ve 1 blokluk (1×1) yerlerde yüzüstü sürünerek geçebilir.",
+    aciklama_en: "Looks and lives like a regular villager until it enters attack mode—raising both arms high and sprinting at Horror Zombie speed! Opens doors and crawls through 1-block (1×1) tunnels.",
+    gorsel: "assets/ekran/boss_katil_koylu.jpg"
+  },
+  {
+    ad: "Korkuluk",
+    ad_en: "Scarecrow",
+    kategori: "Bakınca Donan Boss",
+    kategori_en: "Weeping Angel Boss",
+    varyasyon: "Bakınca Donar • 300 Can • Özel Müzik",
+    varyasyon_en: "Freezes on Gaze • 300 HP • Custom Music",
+    aciklama: "Yüzüne baktığın sürece heykel gibi donup kalan, gözünü çevirdiğin veya arkanı döndüğün an ışık hızıyla üstüne saldıran lanetli tarla korkuluğu! Uğuldayan rüzgâr ve gıcırdayan tahta korku müziği çalar.",
+    aciklama_en: "A cursed field scarecrow that freezes like a statue while you look at it, and lunges at lightning speed the instant you look away! Plays howling wind and creaking wood horror music.",
+    gorsel: "assets/ekran/boss_korkuluk.jpg"
   }
 ];
 
 const BOSS_SURUM_NOTLARI = [
+  {
+    surum: "v1.9.0",
+    tarih: "9. Boss Eklendi",
+    tarih_en: "9th Boss Added",
+    maddeler: [
+      "Dokuzuncu boss eklendi: Korkuluk (Weeping Angel / SCP-173 mekaniği, 300 can).",
+      "Oyuncu baktığı sürece heykel gibi donma, gözünü çevirdiği an ışık hızıyla (0.62) saldırma ve kapı açabilme eklendi.",
+      "Korkuluk'a özel uğuldayan rüzgâr + gıcırdayan tahta korku müziği ve tahta gıcırtı ses efekti eklendi."
+    ],
+    maddeler_en: [
+      "Added ninth boss: Scarecrow (Weeping Angel / SCP-173 mechanic, 300 HP).",
+      "Freezes like a statue while observed, sprints at lightning speed (0.62) when you look away, and opens doors.",
+      "Added unique howling wind + creaking wood horror boss music and wood creak SFX."
+    ]
+  },
+  {
+    surum: "v1.8.0",
+    tarih: "8. Boss Eklendi",
+    tarih_en: "8th Boss Added",
+    maddeler: [
+      "Sekizinci boss eklendi: Katil Köylü (normal köylü görünümü, 280 can, kapı açabilme).",
+      "Saldırı modunda elleri havaya kalkıp Zombi boss hızında (0.35) koşma animasyonu eklendi.",
+      "1 blokluk (1×1) tünellerde otomatik yatay sürünme algılaması ve sürünme animasyonu eklendi.",
+      "Katil Köylü'ye özel lanetli köy çanlı korku boss müziği eklendi."
+    ],
+    maddeler_en: [
+      "Added eighth boss: Killer Villager (normal villager disguise, 280 HP, opens doors).",
+      "Raises both arms high and sprints at Horror Zombie speed (0.35) when attacking.",
+      "Automatic 1-block (1×1) ceiling detection with horizontal crawling animation.",
+      "Added unique haunted village bell horror boss music for Killer Villager."
+    ]
+  },
+  {
+    surum: "v1.7.0",
+    tarih: "7. Boss Eklendi",
+    tarih_en: "7th Boss Added",
+    maddeler: [
+      "Yedinci boss eklendi: Tavşan Deli (tavşan kostümlü, zıplama çubuklu, 290 can).",
+      "Hem dolaşırken hem saldırırken tamamen zıplayarak hareket etme (movement.skip + pogo zıplama fiziği + yaylı BOING sesi + kulak sallanma animasyonu).",
+      "Tavşan Deli'ye özel çılgın zıplamalı deli panayır boss müziği eklendi."
+    ],
+    maddeler_en: [
+      "Added seventh boss: Mad Bunny (creepy bunny suit with pogo stick, 290 HP).",
+      "Hops everywhere both while roaming and attacking (movement.skip + pogo bounce physics + BOING SFX + floppy ear animations).",
+      "Added unique manic bouncy polka horror boss music for Mad Bunny."
+    ]
+  },
+  {
+    surum: "v1.6.0",
+    tarih: "6. Boss Eklendi",
+    tarih_en: "6th Boss Added",
+    maddeler: [
+      "Altıncı boss eklendi: Korku Zombisi (2 blok yükseklik, 300 can, tek atan saldırı, Kukla Bebek hızında koşu).",
+      "Kameranın tam önüne kilitlenen gerçek 3D Zombi Jumpscare modeli, şiddetli ekran sarsıntısı ve jumpscare çığlığı eklendi.",
+      "Kapı açabilme, açık çeneli film zombisi koşma/saldırı animasyonları ve panik kovalamaca boss müziği eklendi."
+    ],
+    maddeler_en: [
+      "Added sixth boss: Horror Zombie (2 blocks tall, 300 HP, one-shot attack, super-fast sprint).",
+      "Added real 3D Zombie Jumpscare locked in front of your camera with violent shake and scream SFX.",
+      "Added door opening, rabid movie-zombie animations, and panic chase boss music."
+    ]
+  },
+  {
+    surum: "v1.5.0",
+    tarih: "Büyük Optimizasyon & Hata Düzeltmeleri",
+    tarih_en: "Major Optimization & Bug Fixes",
+    maddeler: [
+      "Tüm 5 boss için Sakin/Saldırı (calm/angry) durum sistemi eklendi: artık arkası veya yanı dönükken kesinlikle görmüyorlar.",
+      "Saldırı sırasında tüm bossların yüzü doğrudan oyuncuya dönüyor (setRotation + yüksek öncelikli look_at_target).",
+      "Tüm boss müzikleri 44100 Hz standart OGG ve 2D UI kategorisine geçirildi — artık tüm bosslarda kesintisiz ve yüksek netlikte çalıyor.",
+      "Modellerdeki box_uv boyutları düzeltildi, Üç Başlı Yılan'a gerçek zehir sıçrama alanı ve kafa takibi eklendi, script performansı optimize edildi."
+    ],
+    maddeler_en: [
+      "Added calm/angry state machine across all 5 bosses: bosses strictly only spot players directly in front of them.",
+      "Fixed boss facing during attacks with direct rotation lock and high-priority look_at_target.",
+      "Re-encoded all boss music to standard 44100 Hz OGG in 2D UI category for guaranteed clear playback.",
+      "Fixed model box_uv integer dimensions, added true splash poison AoE to Three-Headed Snake, and optimized script performance."
+    ]
+  },
+  {
+    surum: "v1.4.0",
+    tarih: "5. Boss Eklendi",
+    tarih_en: "5th Boss Added",
+    maddeler: [
+      "Beşinci boss eklendi: Kukla Bebek (1 blok yükseklik, 260 can, elinde kanlı kasap bıçağı).",
+      "Normalden çok daha hızlı koşma hızı (0.44), kapı açabilme, hızlı koşu ve kasap bıçağı savurma animasyonları eklendi.",
+      "Kukla Bebek'e özel lanetli müzik kutusu / ninni boss müziği ve ürpertici kıkırdama ses efekti eklendi."
+    ],
+    maddeler_en: [
+      "Added fifth boss: Possessed Doll (1 block tall, 260 HP, bloody butcher cleaver).",
+      "Super fast sprinting speed (0.44), door opening, rapid run and cleaver chop animations.",
+      "Added unique haunted lullaby music box theme and eerie doll giggle SFX."
+    ]
+  },
+  {
+    surum: "v1.3.0",
+    tarih: "4. Boss Eklendi",
+    tarih_en: "4th Boss Added",
+    maddeler: [
+      "Dördüncü boss eklendi: Üç Başlı Yılan (1 blok yükseklik, 4 blok uzunluk, 320 can).",
+      "Tek blokluk (1×1) boşluklardan geçebilme özelliği ve eklemli S şeklinde sürünme animasyonu eklendi.",
+      "Cadı'nın zehir iksiri gibi tekli ve 3 baştan çoklu patlayıcı zehir fırlatma saldırısı eklendi.",
+      "Üç Başlı Yılan'a özel çıngıraklı-tıslamalı korkunç boss müziği ve tıslama ses efekti eklendi."
+    ],
+    maddeler_en: [
+      "Added fourth boss: Three-Headed Snake (1 block tall, 4 blocks long, 320 HP).",
+      "Can slither through single-block (1×1) gaps with an articulated S-wave slithering animation.",
+      "Added witch-style single and triple-head splash poison attacks.",
+      "Added unique rattlesnake/serpent horror boss music and viper hiss SFX."
+    ]
+  },
   {
     surum: "v1.2.0",
     tarih: "3. Boss Eklendi",
