@@ -16,6 +16,13 @@ const BOSS_INDIRME_YOLU = `indir/${BOSS_INDIRME_DOSYA_ADI}`;
 const BOSS_INDIRME_ZIP_ADI = `Boss_v${BOSS_SURUM}.zip`;
 const BOSS_INDIRME_ZIP_YOLU = `indir/${BOSS_INDIRME_ZIP_ADI}`;
 
+const VEHICLES_SURUM = "1.7.2";
+const VEHICLES_DOSYA_BOYUTU = "0.40 MB";
+const VEHICLES_INDIRME_DOSYA_ADI = `Vehicles_v${VEHICLES_SURUM}.mcaddon`;
+const VEHICLES_INDIRME_YOLU = `indir/${VEHICLES_INDIRME_DOSYA_ADI}`;
+const VEHICLES_INDIRME_ZIP_ADI = `Vehicles_v${VEHICLES_SURUM}.zip`;
+const VEHICLES_INDIRME_ZIP_YOLU = `indir/${VEHICLES_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -48,7 +55,7 @@ const UI_TEXT = {
     home_cta_about: "SRYC Hakkında",
     addons_heading: "Eklentiler",
     addons_sub: "İncelemek ve indirmek istediğin eklenti kartına tıkla.",
-    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, mobilya)",
+    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles)",
     addons_empty: "Aramanıza uygun eklenti bulunamadı.",
     addons_live_badge: (n) => `${n} Yayında`,
     addon_open_cta: "Eklenti Sayfasına Git & İndir →",
@@ -122,6 +129,28 @@ const UI_TEXT = {
     boss_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Boss</em> paketini etkinleştir. Resource Pack otomatik bağlanır.",
     boss_step_4_title: "Bossları Çağır ve Savaş",
     boss_step_4_desc: "Yaratıcı envanterdeki çağırma yumurtalarını kullan veya <code>/summon boss:mutant_steve</code>, <code>/summon boss:ciglik</code>, <code>/summon boss:korkunc_palyaco</code>, <code>/summon boss:uc_basli_yilan</code>, <code>/summon boss:kukla_bebek</code>, <code>/summon boss:korku_zombi</code>, <code>/summon boss:tavsan_deli</code>, <code>/summon boss:katil_koylu</code>, <code>/summon boss:korkuluk</code> komutlarıyla bossları çağır.",
+    footer_veh_brand: "SRYC — Vehicles Add-On",
+    title_vehicles: "Vehicles Add-On — SRYC",
+    nav_vehicles: "Araçlar",
+    addon_vehicles_name: "Vehicles",
+    veh_title: "Vehicles Add-On",
+    veh_desc: "Minecraft Bedrock dünyalarına mekanik parça sökme-takma, benzin istasyonu, 8 renk boya spreyi ve özel plaka sistemiyle donatılmış kara, deniz, hava ve raylı araçlar ekleyen kapsamlı araç eklentisi! Sedan, cabrio, 4×4 arazi aracı, formula, tank, motosiklet, bisiklet, scooter, planör, tren, teleferik ve güvertesinde gezilebilen yolcu gemisi tek pakette.",
+    veh_hero_badge: `${OYUN_SURUMU} • v${VEHICLES_SURUM} • Windows & Mobil • Ücretsiz`,
+    veh_btn_download: `Ücretsiz İndir .mcaddon (v${VEHICLES_SURUM})`,
+    veh_btn_download_zip: `ZIP İndir (v${VEHICLES_SURUM})`,
+    veh_downloading: `${VEHICLES_INDIRME_DOSYA_ADI} indiriliyor...`,
+    veh_downloading_zip: `${VEHICLES_INDIRME_ZIP_ADI} indiriliyor...`,
+    veh_cta_list: "Tüm Araçları İncele",
+    veh_featured_sub: "Vehicles eklentisinin mekanik, yakıt ve sürüş sistemleri.",
+    veh_catalog_heading: "Araç ve Sistem Kataloğu",
+    veh_catalog_sub: "Kategori seçebilir veya arama yaparak eklentideki tüm araçları ve mekanik sistemleri inceleyebilirsin.",
+    veh_search_ph: "Araç veya sistem ara... (ör. gemi, tank, tren, cabrio)",
+    veh_empty: "Aramanıza uygun araç veya sistem bulunamadı.",
+    veh_badge_all: (n) => `${n} Araç & Sistem`,
+    veh_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${VEHICLES_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
+    veh_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Vehicles v2</em> paketini etkinleştir. Resource Pack otomatik bağlanır.",
+    veh_step_4_title: "Araçları Yerleştir ve Sür",
+    veh_step_4_desc: "Yaratıcı envanterden araç yerleştirme eşyalarını al, aracına sağ tıkla ve verilen özel anahtarla motoru çalıştırıp sürüşe başla.",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -146,7 +175,7 @@ const UI_TEXT = {
     home_cta_about: "About SRYC",
     addons_heading: "Add-Ons",
     addons_sub: "Click any add-on card to open its page and download.",
-    search_addon_ph: "Search add-ons... (e.g. Home Furniture, decor)",
+    search_addon_ph: "Search add-ons... (e.g. Home Furniture, Boss, Vehicles)",
     addons_empty: "No add-ons matched your search.",
     addons_live_badge: (n) => `${n} Live`,
     addon_open_cta: "Open Add-On Page & Download →",
@@ -220,6 +249,28 @@ const UI_TEXT = {
     boss_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Boss</em>. The Resource Pack links automatically.",
     boss_step_4_title: "Summon & Fight Bosses",
     boss_step_4_desc: "Use spawn eggs from the Creative Inventory or run <code>/summon boss:mutant_steve</code>, <code>/summon boss:ciglik</code>, <code>/summon boss:korkunc_palyaco</code>, <code>/summon boss:uc_basli_yilan</code>, <code>/summon boss:kukla_bebek</code>, <code>/summon boss:korku_zombi</code>, <code>/summon boss:tavsan_deli</code>, <code>/summon boss:katil_koylu</code>, or <code>/summon boss:korkuluk</code> to battle.",
+    footer_veh_brand: "SRYC — Vehicles Add-On",
+    title_vehicles: "Vehicles Add-On — SRYC",
+    nav_vehicles: "Vehicles",
+    addon_vehicles_name: "Vehicles",
+    veh_title: "Vehicles Add-On",
+    veh_desc: "A comprehensive vehicle add-on for Minecraft Bedrock featuring removable mechanical parts, working fuel pumps, 8 spray paint colors, and custom license plates! Includes sedan, cabrio with sunroof, 4×4 off-roader, formula car, tank, motorcycle, bicycle, scooter, glider, train, cable car, and a walkable passenger ship.",
+    veh_hero_badge: `${OYUN_SURUMU} • v${VEHICLES_SURUM} • Windows & Mobile • Free`,
+    veh_btn_download: `Free Download .mcaddon (v${VEHICLES_SURUM})`,
+    veh_btn_download_zip: `Download ZIP (v${VEHICLES_SURUM})`,
+    veh_downloading: `Downloading ${VEHICLES_INDIRME_DOSYA_ADI}...`,
+    veh_downloading_zip: `Downloading ${VEHICLES_INDIRME_ZIP_ADI}...`,
+    veh_cta_list: "Browse All Vehicles",
+    veh_featured_sub: "Core mechanical, fueling, and driving systems in Vehicles Add-On.",
+    veh_catalog_heading: "Vehicles & Systems Catalog",
+    veh_catalog_sub: "Filter by category or search to explore all vehicles and mechanical systems in the pack.",
+    veh_search_ph: "Search vehicles or systems... (e.g. ship, tank, train, cabrio)",
+    veh_empty: "No vehicles or systems matched your search.",
+    veh_badge_all: (n) => `${n} Vehicles & Systems`,
+    veh_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${VEHICLES_INDIRME_DOSYA_ADI}</code>.`,
+    veh_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Vehicles v2</em>. The Resource Pack links automatically.",
+    veh_step_4_title: "Spawn & Drive Vehicles",
+    veh_step_4_desc: "Grab vehicle spawners from the Creative Inventory, place your vehicle, and use the matching car key to start the engine and drive.",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -276,6 +327,21 @@ const EKLENTILER = [
     aciklama_en: "Custom 3D-modeled bosses with unique attack patterns, top boss health bars, and unique scary music that starts when each boss spots you.",
     gorsel: "assets/ekran/boss_mutant_steve.jpg",
     ikon: "boss"
+  },
+  {
+    ad: "Vehicles",
+    ad_en: "Vehicles",
+    sayfa: "vehicles.html",
+    surum: `v${VEHICLES_SURUM}`,
+    surum_en: `v${VEHICLES_SURUM}`,
+    oyunSurumu: OYUN_SURUMU,
+    etiket: "14 Araç & Sistem • Mekanik Sök-Tak • 8 Renk",
+    etiket_en: "14 Vehicles & Systems • Mechanic Parts • 8 Colors",
+    durum: "yayinda",
+    aciklama: "Motor, tekerlek ve koltuğu sökülüp takılabilen kara, deniz, hava ve raylı araçlar! Benzin istasyonu, 8 renk boya, özel plaka ve güvertesinde gezilebilen yolcu gemisi.",
+    aciklama_en: "Land, sea, air, and rail vehicles with removable engines, wheels, and seats! Includes working fuel stations, 8 spray paint colors, custom plates, and a walkable ship.",
+    gorsel: "",
+    ikon: "vehicles"
   },
   {
     ad: "Yeni SRYC Eklentileri",
@@ -560,7 +626,11 @@ function getPlaceholderSvg(tip) {
     pc_kasa: "#ec4899", laptop: "#38bdf8", robot_supurge: "#22d3ee", tramplen: "#3b82f6",
     pencere: "#7dd3fc", bulasik: "#22d3ee", tabak_set: "#cbd5e1", mangal: "#f97316",
     sifonyer: "#7dd3fc", bahce_set: "#ef4444", piyano: "#eab308", arcade: "#a855f7",
-    priz: "#94a3b8", posta_kutusu: "#3b82f6"
+    priz: "#94a3b8", posta_kutusu: "#3b82f6",
+    vehicles: "#e06d3b", veh_sedan: "#ef4444", veh_cabrio: "#f97316", veh_offroad: "#22c55e",
+    veh_formula: "#38bdf8", veh_tank: "#84cc16", veh_moto: "#f43f5e", veh_bike: "#10b981",
+    veh_scooter: "#06b6d4", veh_ship: "#0ea5e9", veh_glider: "#a855f7", veh_train: "#eab308",
+    veh_cable: "#f59e0b", veh_fuel: "#ef4444", veh_tools: "#94a3b8"
   };
   const glow = glowColors[tip] || "#3fb950";
 
@@ -1319,7 +1389,155 @@ function getPlaceholderSvg(tip) {
       <rect x="28" y="15" width="40" height="16" rx="5" fill="#2563eb" stroke="#60a5fa" stroke-width="1"/>
       <rect x="28" y="18" width="12" height="12" rx="2" fill="#cbd5e1"/>
       <rect x="68" y="10" width="3" height="14" fill="#ef4444"/>
-      <rect x="68" y="10" width="8" height="5" rx="1" fill="#ef4444"/>`
+      <rect x="68" y="10" width="8" height="5" rx="1" fill="#ef4444"/>`,
+
+    vehicles: `
+      <rect x="0" y="48" width="96" height="16" fill="#18202c"/>
+      <rect x="0" y="48" width="96" height="2" fill="#334155"/>
+      <rect x="14" y="30" width="68" height="14" rx="2" fill="#dc2626"/>
+      <polygon points="28,30 36,19 62,19 72,30" fill="#b91c1c"/>
+      <polygon points="32,29 37,21 50,21 50,29" fill="#bae6fd" opacity="0.85"/>
+      <polygon points="52,21 60,21 68,29 52,29" fill="#bae6fd" opacity="0.85"/>
+      <rect x="12" y="34" width="4" height="5" fill="#fde047"/>
+      <rect x="80" y="34" width="3" height="5" fill="#f97316"/>
+      <circle cx="28" cy="45" r="7" fill="#0f172a"/><circle cx="28" cy="45" r="3.5" fill="#94a3b8"/>
+      <circle cx="68" cy="45" r="7" fill="#0f172a"/><circle cx="68" cy="45" r="3.5" fill="#94a3b8"/>`,
+
+    veh_sedan: `
+      <rect x="0" y="48" width="96" height="16" fill="#18202c"/>
+      <rect x="15" y="31" width="66" height="13" rx="2" fill="#b91c1c"/>
+      <polygon points="28,31 36,20 62,20 71,31" fill="#991b1b"/>
+      <rect x="36" y="22" width="12" height="8" fill="#7dd3fc"/>
+      <rect x="51" y="22" width="12" height="8" fill="#7dd3fc"/>
+      <rect x="14" y="35" width="4" height="4" fill="#fef08a"/>
+      <circle cx="29" cy="45" r="6.5" fill="#0f172a"/><circle cx="29" cy="45" r="3" fill="#cbd5e1"/>
+      <circle cx="67" cy="45" r="6.5" fill="#0f172a"/><circle cx="67" cy="45" r="3" fill="#cbd5e1"/>`,
+
+    veh_cabrio: `
+      <rect x="0" y="48" width="96" height="16" fill="#18202c"/>
+      <rect x="14" y="32" width="68" height="12" rx="2" fill="#ea580c"/>
+      <polygon points="29,32 37,20 62,20 70,32" fill="#c2410c"/>
+      <rect x="39" y="18" width="18" height="2.5" fill="#38bdf8"/>
+      <rect x="37" y="22" width="11" height="8" fill="#bae6fd"/>
+      <rect x="51" y="22" width="11" height="8" fill="#bae6fd"/>
+      <rect x="70" y="29" width="10" height="3" fill="#0f172a"/>
+      <circle cx="28" cy="45" r="6.5" fill="#0f172a"/><circle cx="28" cy="45" r="3" fill="#e2e8f0"/>
+      <circle cx="68" cy="45" r="6.5" fill="#0f172a"/><circle cx="68" cy="45" r="3" fill="#e2e8f0"/>`,
+
+    veh_offroad: `
+      <rect x="0" y="50" width="96" height="14" fill="#132a1c"/>
+      <rect x="14" y="26" width="66" height="15" rx="2" fill="#15803d"/>
+      <rect x="26" y="16" width="38" height="11" fill="#166534"/>
+      <rect x="29" y="18" width="13" height="7" fill="#7dd3fc"/>
+      <rect x="45" y="18" width="15" height="7" fill="#7dd3fc"/>
+      <rect x="28" y="13" width="34" height="3" fill="#334155"/>
+      <rect x="78" y="28" width="5" height="10" fill="#0f172a"/>
+      <circle cx="28" cy="44" r="8.5" fill="#0f172a"/><circle cx="28" cy="44" r="4" fill="#64748b"/>
+      <circle cx="68" cy="44" r="8.5" fill="#0f172a"/><circle cx="68" cy="44" r="4" fill="#64748b"/>`,
+
+    veh_formula: `
+      <rect x="0" y="48" width="96" height="16" fill="#18202c"/>
+      <rect x="14" y="39" width="12" height="4" fill="#0284c7"/>
+      <polygon points="22,36 68,30 74,40 22,42" fill="#0ea5e9"/>
+      <rect x="42" y="28" width="14" height="5" fill="#0f172a"/>
+      <rect x="74" y="26" width="8" height="12" fill="#0369a1"/>
+      <circle cx="28" cy="42" r="6.5" fill="#0f172a"/><circle cx="28" cy="42" r="3" fill="#e2e8f0"/>
+      <circle cx="69" cy="41" r="7.5" fill="#0f172a"/><circle cx="69" cy="41" r="3.5" fill="#e2e8f0"/>`,
+
+    veh_tank: `
+      <rect x="0" y="50" width="96" height="14" fill="#132a1c"/>
+      <rect x="16" y="36" width="64" height="13" rx="5" fill="#1e293b"/>
+      <circle cx="24" cy="43" r="4" fill="#475569"/><circle cx="36" cy="43" r="4" fill="#475569"/>
+      <circle cx="48" cy="43" r="4" fill="#475569"/><circle cx="60" cy="43" r="4" fill="#475569"/>
+      <circle cx="72" cy="43" r="4" fill="#475569"/>
+      <polygon points="20,28 74,28 78,36 16,36" fill="#3f6212"/>
+      <rect x="30" y="18" width="32" height="11" rx="2" fill="#4d7c0f"/>
+      <rect x="60" y="21" width="26" height="4" fill="#365314"/>`,
+
+    veh_moto: `
+      <rect x="0" y="48" width="96" height="16" fill="#18202c"/>
+      <circle cx="26" cy="43" r="7.5" fill="#0f172a"/><circle cx="26" cy="43" r="3.5" fill="#cbd5e1"/>
+      <circle cx="70" cy="43" r="7.5" fill="#0f172a"/><circle cx="70" cy="43" r="3.5" fill="#cbd5e1"/>
+      <polygon points="26,42 42,27 64,28 70,42 56,42 40,34" fill="#e11d48"/>
+      <rect x="32" y="26" width="16" height="4" fill="#1e293b"/>
+      <rect x="60" y="20" width="4" height="10" fill="#94a3b8"/>
+      <rect x="64" y="24" width="6" height="4" fill="#fef08a"/>`,
+
+    veh_bike: `
+      <rect x="0" y="49" width="96" height="15" fill="#18202c"/>
+      <circle cx="28" cy="42" r="8" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+      <circle cx="68" cy="42" r="8" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+      <polyline points="28,42 44,28 62,28 46,42 28,42" fill="none" stroke="#10b981" stroke-width="3"/>
+      <line x1="62" y1="24" x2="68" y2="42" stroke="#10b981" stroke-width="3"/>
+      <rect x="40" y="24" width="8" height="3" fill="#1e293b"/>
+      <rect x="59" y="22" width="7" height="2.5" fill="#94a3b8"/>`,
+
+    veh_scooter: `
+      <rect x="0" y="49" width="96" height="15" fill="#18202c"/>
+      <circle cx="30" cy="45" r="4.5" fill="#0f172a"/><circle cx="30" cy="45" r="2" fill="#94a3b8"/>
+      <circle cx="66" cy="45" r="4.5" fill="#0f172a"/><circle cx="66" cy="45" r="2" fill="#94a3b8"/>
+      <rect x="30" y="42" width="36" height="4" fill="#06b6d4"/>
+      <line x1="64" y1="44" x2="58" y2="18" stroke="#cbd5e1" stroke-width="3"/>
+      <rect x="52" y="16" width="12" height="3" fill="#0f172a"/>
+      <rect x="61" y="20" width="4" height="3" fill="#fef08a"/>`,
+
+    veh_ship: `
+      <rect x="0" y="44" width="96" height="20" fill="#0369a1"/>
+      <rect x="0" y="44" width="96" height="3" fill="#38bdf8"/>
+      <polygon points="10,36 86,36 78,47 16,47" fill="#dc2626"/>
+      <rect x="18" y="32" width="60" height="5" fill="#f8fafc"/>
+      <rect x="26" y="21" width="42" height="11" fill="#e2e8f0"/>
+      <rect x="30" y="24" width="8" height="5" fill="#0ea5e9"/>
+      <rect x="42" y="24" width="8" height="5" fill="#0ea5e9"/>
+      <rect x="54" y="24" width="8" height="5" fill="#0ea5e9"/>
+      <rect x="46" y="11" width="8" height="10" fill="#1e293b"/>
+      <rect x="46" y="13" width="8" height="2.5" fill="#ef4444"/>`,
+
+    veh_glider: `
+      <rect x="0" y="0" width="96" height="64" fill="#0f172a"/>
+      <polygon points="8,30 88,30 76,35 20,35" fill="#a855f7"/>
+      <rect x="38" y="25" width="20" height="12" rx="4" fill="#f8fafc"/>
+      <rect x="42" y="26" width="12" height="6" fill="#38bdf8"/>
+      <rect x="46" y="12" width="4" height="15" fill="#cbd5e1"/>
+      <rect x="40" y="12" width="16" height="3" fill="#9333ea"/>`,
+
+    veh_train: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="0" y="48" width="96" height="3" fill="#64748b"/>
+      <rect x="12" y="20" width="70" height="26" rx="3" fill="#ca8a04"/>
+      <rect x="12" y="34" width="70" height="4" fill="#f8fafc"/>
+      <rect x="18" y="24" width="12" height="8" fill="#7dd3fc"/>
+      <rect x="34" y="24" width="12" height="8" fill="#7dd3fc"/>
+      <rect x="50" y="24" width="12" height="8" fill="#7dd3fc"/>
+      <rect x="68" y="22" width="10" height="10" fill="#bae6fd"/>
+      <circle cx="24" cy="46" r="4.5" fill="#0f172a"/><circle cx="38" cy="46" r="4.5" fill="#0f172a"/>
+      <circle cx="58" cy="46" r="4.5" fill="#0f172a"/><circle cx="72" cy="46" r="4.5" fill="#0f172a"/>`,
+
+    veh_cable: `
+      <line x1="0" y1="16" x2="96" y2="10" stroke="#94a3b8" stroke-width="2.5"/>
+      <rect x="45" y="13" width="6" height="11" fill="#475569"/>
+      <rect x="28" y="24" width="40" height="28" rx="3" fill="#d97706"/>
+      <rect x="32" y="28" width="14" height="12" fill="#bae6fd"/>
+      <rect x="50" y="28" width="14" height="12" fill="#bae6fd"/>
+      <rect x="28" y="43" width="40" height="4" fill="#f59e0b"/>`,
+
+    veh_fuel: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="32" y="12" width="32" height="40" rx="2" fill="#dc2626"/>
+      <rect x="36" y="16" width="24" height="14" fill="#0f172a"/>
+      <rect x="39" y="19" width="18" height="4" fill="#22c55e"/>
+      <path d="M64,22 Q76,26 70,42" fill="none" stroke="#1e293b" stroke-width="3.5"/>
+      <rect x="16" y="34" width="12" height="18" rx="2" fill="#b91c1c"/>
+      <rect x="18" y="31" width="4" height="4" fill="#facc15"/>`,
+
+    veh_tools: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="20" y="16" width="8" height="30" rx="2" fill="#94a3b8"/>
+      <circle cx="24" cy="16" r="7" fill="#cbd5e1"/><circle cx="24" cy="16" r="3" fill="#18202c"/>
+      <rect x="44" y="14" width="6" height="20" fill="#cbd5e1"/>
+      <rect x="42" y="32" width="10" height="15" rx="2" fill="#e06d3b"/>
+      <rect x="64" y="20" width="14" height="26" rx="2" fill="#38bdf8"/>
+      <rect x="68" y="15" width="6" height="5" fill="#e2e8f0"/>`
   };
 
   const body = scenes[tip] || scenes.ev_esyalari;
@@ -1359,7 +1577,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : t("title_ev"));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : t("title_ev")));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -1371,6 +1589,8 @@ function applyStaticTranslations() {
   if (addonSearch) addonSearch.placeholder = t("search_addon_ph");
   const itemSearch = document.getElementById("item-search");
   if (itemSearch) itemSearch.placeholder = t("search_item_ph");
+  const vehSearch = document.getElementById("veh-search");
+  if (vehSearch) vehSearch.placeholder = t("veh_search_ph");
 
   document.querySelectorAll(".lang-toggle .lang-opt").forEach((el) => {
     el.classList.toggle("active", el.dataset.lang === aktifDil);
@@ -1752,6 +1972,10 @@ function renderAll() {
   }
   if (page === "boss") {
     renderBossPage();
+    return;
+  }
+  if (page === "vehicles") {
+    renderVehiclesPage();
     return;
   }
   setupDownloadSection();
@@ -2199,9 +2423,440 @@ document.addEventListener("DOMContentLoaded", () => {
     renderAll();
     return;
   }
+  if (page === "vehicles") {
+    setupVehicleSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
 
   setupSearch();
   renderGallery();
   setupLightbox();
   renderAll();
 });
+
+// ============================================================
+// Vehicles Sayfası (Kategori + Arama + Öne Çıkanlar + Sürüm Notları + SSS)
+// ============================================================
+const VEHICLES_KATEGORILER = [
+  "Tümü",
+  "Kara Araçları",
+  "Deniz & Hava",
+  "Ray & Kablo",
+  "Yakıt & Mekanik"
+];
+
+const VEHICLES_KATEGORI_ADLARI = {
+  "Tümü": { tr: "Tümü", en: "All" },
+  "Kara Araçları": { tr: "Kara Araçları", en: "Land Vehicles" },
+  "Deniz & Hava": { tr: "Deniz & Hava", en: "Sea & Air" },
+  "Ray & Kablo": { tr: "Ray & Kablo", en: "Rail & Cable" },
+  "Yakıt & Mekanik": { tr: "Yakıt & Mekanik", en: "Fuel & Mechanics" }
+};
+
+function vehKatAdi(kat) {
+  return VEHICLES_KATEGORI_ADLARI[kat]?.[aktifDil] ?? kat;
+}
+
+const VEHICLES_ONE_CIKANLAR = [
+  {
+    ad: "Mekanik Parça Sökme & Takma",
+    ad_en: "Removable Mechanical Parts",
+    aciklama: "Kriko ile aracı kaldırıp İngiliz anahtarıyla tekerleri, lokma takımıyla motoru, tornavidayla koltukları ve plakayı söküp tekrar takabilirsin.",
+    aciklama_en: "Lift cars with the jack, remove wheels with a wrench, pull engines with a socket set, and swap seats or plates with a screwdriver.",
+    gorsel: "",
+    ikon: "veh_tools"
+  },
+  {
+    ad: "Benzin İstasyonu & 8 Renk Boya",
+    ad_en: "Fuel Stations & 8 Paint Colors",
+    aciklama: "Benzin istasyonu kurup Jerry Can ile yakıt doldur, hortumla aracına yakıt aktar. 8 farklı sprey boyayla aracının rengini istediğin zaman değiştir.",
+    aciklama_en: "Place a fuel pump, fill it with Jerry Cans, refuel via nozzle, and repaint your vehicles anytime with 8 spray paint colors.",
+    gorsel: "",
+    ikon: "veh_fuel"
+  },
+  {
+    ad: "Kara, Deniz, Hava ve Raylı Sistem",
+    ad_en: "Land, Sea, Air & Rail Fleet",
+    aciklama: "Arabalar, tank, formula, motosiklet, bisiklet, scooter, uçabilen planör, tren vagonları, teleferik ve güvertesinde yürünüp gezilebilen yolcu gemisi.",
+    aciklama_en: "Cars, tank, formula racer, motorcycle, bicycle, scooter, flyable glider, linked train cars, cable car, and a walkable passenger ship.",
+    gorsel: "",
+    ikon: "vehicles"
+  }
+];
+
+const VEHICLES_LISTESI = [
+  {
+    ad: "Spor Sedan",
+    ad_en: "Sport Sedan",
+    kategori: "Kara Araçları",
+    varyasyon: "4 Koltuk • Bagaj • 8 Renk",
+    varyasyon_en: "4 Seats • Trunk • 8 Colors",
+    aciklama: "4 açılır kapı, açılır kaput ve bagaj deposu, çalışan hız/yakıt kadranları, farlar, özel anahtar, plaka ve sökülebilir tekerlek/koltuk/motor.",
+    aciklama_en: "4 opening doors, hood and working trunk storage, live dashboard gauges, headlights, unique car key, custom plate, and removable wheels/seats/engine.",
+    ikon: "veh_sedan"
+  },
+  {
+    ad: "Üstü Açılabilen Sedan (Sunroof)",
+    ad_en: "Sunroof Sedan (Cabrio)",
+    kategori: "Kara Araçları",
+    varyasyon: "Açılır Sunroof • 4 Koltuk • 8 Renk",
+    varyasyon_en: "Opening Sunroof • 4 Seats • 8 Colors",
+    aciklama: "Tavanına tıklayarak açılıp kapanabilen sunroof camı, tam 3D iç kabin, bagaj deposu, spor arka spoyler ve tüm mekanik parça sök-tak desteği.",
+    aciklama_en: "Interactive opening sunroof glass, detailed 3D interior, trunk storage, sport rear lip spoiler, and full mechanical part disassembly.",
+    ikon: "veh_cabrio"
+  },
+  {
+    ad: "Arazi Aracı 4×4 (Off-Road)",
+    ad_en: "4×4 Off-Road SUV",
+    kategori: "Kara Araçları",
+    varyasyon: "Yüksek Süspansiyon • Tavan Sepeti • 8 Renk",
+    varyasyon_en: "High Clearance • Roof Rack • 8 Colors",
+    aciklama: "Engebeli arazilere uyumlu yüksek şasi, tavan sepeti, arka yedek lastik, açılır bagaj deposu, farlar ve tam sökülebilir mekanik parçalar.",
+    aciklama_en: "High-clearance 4×4 chassis built for rough terrain with roof rack, rear spare wheel, opening trunk storage, headlights, and removable parts.",
+    ikon: "veh_offroad"
+  },
+  {
+    ad: "Formula Aracı",
+    ad_en: "Formula Race Car",
+    kategori: "Kara Araçları",
+    varyasyon: "Yüksek Hız • Tek Koltuk • 8 Renk",
+    varyasyon_en: "High Speed • Single Seat • 8 Colors",
+    aciklama: "Eklentideki en hızlı kara aracı! Özel anahtarla çalışan yüksek devirli motor, açılıp kapanan gece farları ve 8 yarış rengi.",
+    aciklama_en: "The fastest land vehicle in the pack! Key-started high-rev engine, toggleable lights, and 8 racing liveries.",
+    ikon: "veh_formula"
+  },
+  {
+    ad: "Tank",
+    ad_en: "Battle Tank",
+    kategori: "Kara Araçları",
+    varyasyon: "350 Can • Top Atışı • Ağır Zırh",
+    varyasyon_en: "350 HP • Cannon Fire • Heavy Armor",
+    aciklama: "Sağ tıkla patlayıcı top mermisi ateşleyen zırhlı tank! Taret dönüşü, palet animasyonu ve yüksek dayanıklılık sunar.",
+    aciklama_en: "Armored tank that fires explosive cannon shells on right-click! Features rotating turret, track animation, and 350 HP armor.",
+    ikon: "veh_tank"
+  },
+  {
+    ad: "Spor Motosiklet",
+    ad_en: "Sport Motorcycle",
+    kategori: "Kara Araçları",
+    varyasyon: "2 Koltuk • Yan Çanta • 8 Renk",
+    varyasyon_en: "2 Seats • Saddle Storage • 8 Colors",
+    aciklama: "Virajlarda yatma animasyonu, çalışan hız göstergesi, motosiklet çantası, korna ve sökülebilir tekerlek/motor sistemi.",
+    aciklama_en: "Leans into turns with live speedometer, saddlebag storage, horn, and removable wheels and motorcycle engine.",
+    ikon: "veh_moto"
+  },
+  {
+    ad: "Bisiklet",
+    ad_en: "Bicycle",
+    kategori: "Kara Araçları",
+    varyasyon: "Yakıt Gerektirmez • Zil • 8 Renk",
+    varyasyon_en: "No Fuel Needed • Bell • 8 Colors",
+    aciklama: "Yakıtsız çalışan, pedal ve zincir animasyonlu, sol tıkta zil çalan, bisiklet tekeri sökülüp takılabilen şehir bisikleti.",
+    aciklama_en: "Fuel-free city bicycle with animated pedals, handlebar bell on attack, headlights, and removable bike wheels.",
+    ikon: "veh_bike"
+  },
+  {
+    ad: "Scooter",
+    ad_en: "Kick / Electric Scooter",
+    kategori: "Kara Araçları",
+    varyasyon: "Hafif • Kilit & Far • 8 Renk",
+    varyasyon_en: "Compact • Lock & Light • 8 Colors",
+    aciklama: "Şehir içi hızlı ulaşım için hafif scooter; bisiklet kilidiyle bloklara sabitlenebilir ve gece farıyla yolu aydınlatır.",
+    aciklama_en: "Agile urban scooter that can be locked to blocks with the bike lock and features a working front headlight.",
+    ikon: "veh_scooter"
+  },
+  {
+    ad: "Yolcu Gemisi",
+    ad_en: "Passenger Ship",
+    kategori: "Deniz & Hava",
+    varyasyon: "12 Koltuk • Gezilebilir Güverte • Korna",
+    varyasyon_en: "12 Seats • Walkable Deck • Horn",
+    aciklama: "Sudayken güvertesinde serbestçe yürüyebileceğin 12 koltuklu dev yolcu gemisi! Kaptan köşkü kapısı, yolcu odası, açılır motor kapağı, dümen, baca dumanı ve gemi düdüğü.",
+    aciklama_en: "12-seat passenger ship with a solid walkable deck on water! Includes bridge and passenger doors, engine hatch, removable helm & engine, funnel smoke, and horn.",
+    ikon: "veh_ship"
+  },
+  {
+    ad: "Spor Planör",
+    ad_en: "Sport Glider",
+    kategori: "Deniz & Hava",
+    varyasyon: "Gerçek Uçuş • Pervane Motoru • 8 Renk",
+    varyasyon_en: "True Flight • Prop Engine • 8 Colors",
+    aciklama: "Kanatları, iniş tekerlekleri ve yardımcı pervane motoru sökülüp takılabilen uçabilir planör! Piste hızlanıp gökyüzüne süzül.",
+    aciklama_en: "Flyable glider with removable wings, landing wheels, and prop engine! Build speed and soar across your world.",
+    ikon: "veh_glider"
+  },
+  {
+    ad: "Hızlı Tren & Vagonlar",
+    ad_en: "High-Speed Train & Cars",
+    kategori: "Ray & Kablo",
+    varyasyon: "Lokomotif + Yolcu + Yük Vagonu",
+    varyasyon_en: "Loco + Passenger + Cargo",
+    aciklama: "Minecraft rayları üzerinde giden hızlı tren lokomotifi, yolcu vagonu ve yük vagonu. Vagon bağlantı kayışıyla birden fazla vagonu birbirine bağla!",
+    aciklama_en: "High-speed locomotive, passenger car, and cargo car running on Minecraft rails. Link multiple cars together with the train coupler!",
+    ikon: "veh_train"
+  },
+  {
+    ad: "Teleferik Sistemi",
+    ad_en: "Cable Car System",
+    kategori: "Ray & Kablo",
+    varyasyon: "Kablo Hattı • Otomatik Gidiş-Dönüş",
+    varyasyon_en: "Cable Line • Auto Shuttle",
+    aciklama: "Teleferik kablosuyla iki nokta arasına havadan hat çek, teleferik kabinini as ve sağ tıkla otomatik yolculuğu başlat.",
+    aciklama_en: "String aerial cable wire between two blocks, mount the cable car cabin, and toggle automated travel with right-click.",
+    ikon: "veh_cable"
+  },
+  {
+    ad: "Benzin İstasyonu & Yakıt",
+    ad_en: "Fuel Pump & Refueling",
+    kategori: "Yakıt & Mekanik",
+    varyasyon: "200 L Depo • Benzin Bidonu • Hortum",
+    varyasyon_en: "200 L Tank • Jerry Can • Nozzle",
+    aciklama: "Benzin istasyonu pompasını kur, Benzin Bidonu (Jerry Can) ile 200 L depoyu doldur ve Benzin Hortumu ile tüm yakıtlı araçlara yakıt aktar.",
+    aciklama_en: "Place the fuel pump block, fill its 200 L tank with Jerry Cans, and connect the fuel nozzle to refuel any motorized vehicle.",
+    ikon: "veh_fuel"
+  },
+  {
+    ad: "Mekanik Aletler, Boya & Plaka",
+    ad_en: "Mechanic Tools, Paint & Plates",
+    kategori: "Yakıt & Mekanik",
+    varyasyon: "Kriko • Anahtarlar • 8 Sprey • Plaka",
+    varyasyon_en: "Jack • Wrenches • 8 Sprays • Plate",
+    aciklama: "Kriko, İngiliz Anahtarı, Lokma Takımı, Tornavida, 8 renk boya spreyi ve araçlara özel yazı yazılabilen Araba Plakası.",
+    aciklama_en: "Car jack, wrench, socket set, screwdriver, 8 spray paint colors, and customizable license plates.",
+    ikon: "veh_tools"
+  }
+];
+
+const VEHICLES_SURUM_NOTLARI = [
+  {
+    surum: "v1.7.2",
+    tarih: "Güncel Sürüm",
+    tarih_en: "Latest Release",
+    maddeler: [
+      "Yolcu Gemisi su üzerinde durma ve güverte yürüyüşü sağlamlaştırıldı (tam çarpışma bloğu + otomatik bütünlük koruması + hareketli platform güçlendirmesi).",
+      "Üstü Açılabilen Sedan (Cabrio) modeli yenilendi: tüm sütun/cam açıları hizalandı, saydam camlar ayrı geometriye taşındı, koltuk/motor/jant UV dokuları düzeltildi.",
+      "14 araç ve sistem tek pakette: Spor Sedan, Cabrio, 4×4 Off-Road, Formula, Tank, Motosiklet, Bisiklet, Scooter, Yolcu Gemisi, Planör, Tren, Teleferik ve Benzin İstasyonu."
+    ],
+    maddeler_en: [
+      "Hardened Passenger Ship walkable deck on water with full-block collision, integrity checks, and thicker moving pads.",
+      "Overhauled Sunroof Sedan (Cabrio) 3D model: aligned all A/B/C pillars and door windows, separated translucent glass geometry, and fixed interior/wheel/engine UV textures.",
+      "14 vehicles & systems in one pack: Sedan, Cabrio, 4×4 Off-Road, Formula, Tank, Motorcycle, Bicycle, Scooter, Ship, Glider, Train, Cable Car, and Fuel Station."
+    ]
+  }
+];
+
+const VEHICLES_SSS = [
+  {
+    soru: "Aracın motoru nasıl çalıştırılır?",
+    soru_en: "How do I start a vehicle's engine?",
+    cevap: "Aracı yerleştirdiğinde envanterine o araca özel kodlu bir Araba Anahtarı verilir. Sürücü koltuğuna (gemide Kaptan Koltuğuna) oturup elinde anahtar varken sağ tıklayarak motoru çalıştırabilir veya durdurabilirsin.",
+    cevap_en: "Spawning a vehicle gives you a uniquely coded Car Key. Sit in the driver (or captain) seat and right-click with the key to start or stop the engine."
+  },
+  {
+    soru: "Aracıma nasıl yakıt doldururum?",
+    soru_en: "How do I refuel my vehicle?",
+    cevap: "Benzin İstasyonu Pompasını yere koy, eline Benzin Bidonu (Jerry Can) alıp pompaya sağ tıklayarak istasyon deposunu doldur. Ardından eline Benzin Hortumu alıp aracının yakıt kapağına (veya gövdesine) sağ tıkla.",
+    cevap_en: "Place a Fuel Pump block, right-click it with a Jerry Can to fill the station tank, then right-click your vehicle's fuel cap with the Fuel Nozzle."
+  },
+  {
+    soru: "Parçaları nasıl söker ve aracımı nasıl tamir ederim?",
+    soru_en: "How do I remove parts or repair my vehicle?",
+    cevap: "Tekerlekleri sökmek için önce Kriko ile aracı kaldırıp İngiliz Anahtarı kullan; koltuk ve plaka için Tornavida, motor için kaputu açıp Lokma Takımı kullan. Aracı tamir etmek için eğilip (Sneak) İngiliz Anahtarı ile sağ tıkla.",
+    cevap_en: "Use the Jack and Wrench for wheels, Screwdriver for seats and plates, and Socket Set under the open hood for the engine. Sneak + right-click with the Wrench to repair HP."
+  },
+  {
+    soru: "Aracımın rengini ve plakasını değiştirebilir miyim?",
+    soru_en: "Can I repaint my vehicle or customize its plate?",
+    cevap: "Evet! 8 renk boya spreyinden biriyle araca sağ tıklayarak rengini değiştirebilir, Araba Plakası eşyasıyla araca kendi metnini yazabilirsin.",
+    cevap_en: "Yes! Right-click your vehicle with any of the 8 spray paint cans to repaint it, or use the License Plate item to set custom plate text."
+  },
+  {
+    soru: "Yolcu Gemisi karada gider mi?",
+    soru_en: "Does the Passenger Ship move on land?",
+    cevap: "Hayır, Yolcu Gemisi yalnızca suda hareket eder. Ancak hem sudayken hem karadayken güvertesinde yürüyebilir, kapıları ve motor kapağını açıp kapatabilir, 12 koltuğundan birine oturabilirsin.",
+    cevap_en: "No, the ship only sails on water. However, you can walk across the deck, open doors and engine hatches, and sit in all 12 seats on both water and land."
+  }
+];
+
+let vehKategori = "Tümü";
+let vehArama = "";
+let vehDownloadBound = false;
+
+function renderVehicleCategoryFilters() {
+  const wrap = document.getElementById("veh-category-filters");
+  if (!wrap) return;
+  wrap.innerHTML = VEHICLES_KATEGORILER.map((kat) => {
+    const count = kat === "Tümü" ? VEHICLES_LISTESI.length : VEHICLES_LISTESI.filter((v) => v.kategori === kat).length;
+    const activeClass = kat === vehKategori ? " active" : "";
+    return `
+      <button type="button" class="filter-btn${activeClass}" data-veh-cat="${kat}" role="tab" aria-selected="${kat === vehKategori}">
+        <span>${vehKatAdi(kat)}</span>
+        <span class="filter-count">(${count})</span>
+      </button>
+    `;
+  }).join("");
+
+  wrap.querySelectorAll(".filter-btn").forEach((b) => {
+    b.addEventListener("click", () => {
+      vehKategori = b.dataset.vehCat;
+      renderVehicleCategoryFilters();
+      renderVehicleItems();
+    });
+  });
+}
+
+function renderVehicleItems() {
+  const grid = document.getElementById("veh-items-grid");
+  const empty = document.getElementById("veh-items-empty");
+  const badge = document.getElementById("veh-count-badge");
+  if (!grid) return;
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const q = vehArama.trim().toLocaleLowerCase(locale);
+  const filtered = VEHICLES_LISTESI.filter((v) => {
+    const catOk = vehKategori === "Tümü" || v.kategori === vehKategori;
+    if (!catOk) return false;
+    if (!q) return true;
+    const hay = `${v.ad} ${v.ad_en || ""} ${v.kategori} ${vehKatAdi(v.kategori)} ${v.varyasyon || ""} ${v.varyasyon_en || ""} ${v.aciklama} ${v.aciklama_en || ""}`.toLocaleLowerCase(locale);
+    return hay.includes(q);
+  });
+
+  if (badge) {
+    badge.textContent = vehKategori === "Tümü" && !q
+      ? t("veh_badge_all")(VEHICLES_LISTESI.length)
+      : `${filtered.length} / ${VEHICLES_LISTESI.length}`;
+  }
+
+  if (filtered.length === 0) {
+    grid.innerHTML = "";
+    if (empty) empty.hidden = false;
+    return;
+  }
+
+  if (empty) empty.hidden = true;
+  grid.innerHTML = filtered.map((v) => {
+    const ad = pickLang(v, "ad");
+    const varyasyon = pickLang(v, "varyasyon");
+    const aciklama = pickLang(v, "aciklama");
+    return `
+      <article class="item-card">
+        <div class="item-media"><div class="item-placeholder">${getPlaceholderSvg(v.ikon)}</div></div>
+        <div class="item-body">
+          <div class="item-meta-row">
+            <span class="item-cat-label">${vehKatAdi(v.kategori)}</span>
+            ${varyasyon ? `<span class="item-var-label">${varyasyon}</span>` : ""}
+          </div>
+          <h3>${ad}</h3>
+          <p>${aciklama}</p>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function setupVehicleSearch() {
+  const input = document.getElementById("veh-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    vehArama = input.value;
+    renderVehicleItems();
+  });
+}
+
+function renderVehiclesPage() {
+  const btn = document.getElementById("veh-download-btn");
+  const btnText = document.getElementById("veh-download-btn-text");
+  const zipBtn = document.getElementById("veh-download-zip-btn");
+  const zipBtnText = document.getElementById("veh-download-zip-btn-text");
+  const metaVersion = document.getElementById("veh-meta-version");
+  const metaSize = document.getElementById("veh-meta-size");
+  const metaGame = document.getElementById("veh-meta-game");
+  const heroBadge = document.getElementById("veh-hero-badge");
+  const note = document.getElementById("veh-download-note");
+
+  if (btn) {
+    btn.setAttribute("href", VEHICLES_INDIRME_YOLU);
+    btn.setAttribute("download", VEHICLES_INDIRME_DOSYA_ADI);
+  }
+  if (zipBtn) {
+    zipBtn.setAttribute("href", VEHICLES_INDIRME_ZIP_YOLU);
+    zipBtn.setAttribute("download", VEHICLES_INDIRME_ZIP_ADI);
+  }
+  if (!vehDownloadBound) {
+    vehDownloadBound = true;
+    if (btn) btn.addEventListener("click", () => { if (note) note.textContent = t("veh_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("veh_downloading_zip"); });
+  }
+  if (btnText) btnText.textContent = t("veh_btn_download");
+  if (zipBtnText) zipBtnText.textContent = t("veh_btn_download_zip");
+  if (metaVersion) metaVersion.textContent = `v${VEHICLES_SURUM}`;
+  if (metaSize) metaSize.textContent = VEHICLES_DOSYA_BOYUTU;
+  if (metaGame) metaGame.textContent = OYUN_SURUMU;
+  if (heroBadge) heroBadge.textContent = t("veh_hero_badge");
+
+  const featGrid = document.getElementById("veh-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = VEHICLES_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      const mediaHtml = item.gorsel
+        ? `<img src="${item.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
+        : `<div class="item-placeholder">${getPlaceholderSvg(item.ikon)}</div>`;
+      return `
+        <article class="featured-card">
+          <div class="featured-media">${mediaHtml}</div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  renderVehicleCategoryFilters();
+  renderVehicleItems();
+
+  const chList = document.getElementById("veh-changelog-list");
+  if (chList) {
+    chList.innerHTML = VEHICLES_SURUM_NOTLARI.map((kayit) => {
+      const tarih = pickLang(kayit, "tarih");
+      const maddeler = pickLang(kayit, "maddeler");
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${kayit.surum}</span>
+            <span class="changelog-date">${tarih}</span>
+          </div>
+          <ul class="changelog-items">
+            ${maddeler.map((m) => `<li>${m}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("veh-faq-list");
+  if (faqList) {
+    faqList.innerHTML = VEHICLES_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
