@@ -1,4 +1,4 @@
-// ============================================================
+﻿// ============================================================
 // SRYC - Sürüm ve İndirme Ayarları (Yeni sürümde burayı güncelleyin)
 // ============================================================
 const SURUM = "1.3.1";
@@ -16,7 +16,7 @@ const BOSS_INDIRME_YOLU = `indir/${BOSS_INDIRME_DOSYA_ADI}`;
 const BOSS_INDIRME_ZIP_ADI = `Boss_v${BOSS_SURUM}.zip`;
 const BOSS_INDIRME_ZIP_YOLU = `indir/${BOSS_INDIRME_ZIP_ADI}`;
 
-const VEHICLES_SURUM = "1.8.0";
+const VEHICLES_SURUM = "3.0.0";
 const VEHICLES_DOSYA_BOYUTU = "0.42 MB";
 const VEHICLES_INDIRME_DOSYA_ADI = `Vehicles_v${VEHICLES_SURUM}.mcaddon`;
 const VEHICLES_INDIRME_YOLU = `indir/${VEHICLES_INDIRME_DOSYA_ADI}`;
@@ -148,7 +148,7 @@ const UI_TEXT = {
     veh_empty: "Aramanıza uygun araç veya sistem bulunamadı.",
     veh_badge_all: (n) => `${n} Araç & Sistem`,
     veh_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${VEHICLES_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
-    veh_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Vehicles v2</em> paketini etkinleştir. Resource Pack otomatik bağlanır.",
+    veh_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Vehicles v3</em> paketini etkinleştir. Resource Pack otomatik bağlanır.",
     veh_step_4_title: "Araçları Yerleştir ve Sür",
     veh_step_4_desc: "Yaratıcı envanterden araç yerleştirme eşyalarını al, aracına sağ tıkla ve verilen özel anahtarla motoru çalıştırıp sürüşe başla.",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
@@ -268,7 +268,7 @@ const UI_TEXT = {
     veh_empty: "No vehicles or systems matched your search.",
     veh_badge_all: (n) => `${n} Vehicles & Systems`,
     veh_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${VEHICLES_INDIRME_DOSYA_ADI}</code>.`,
-    veh_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Vehicles v2</em>. The Resource Pack links automatically.",
+    veh_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Vehicles v3</em>. The Resource Pack links automatically.",
     veh_step_4_title: "Spawn & Drive Vehicles",
     veh_step_4_desc: "Grab vehicle spawners from the Creative Inventory, place your vehicle, and use the matching car key to start the engine and drive.",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
@@ -2656,9 +2656,26 @@ const VEHICLES_LISTESI = [
 
 const VEHICLES_SURUM_NOTLARI = [
   {
-    surum: "v1.8.0",
+    surum: "v3.0.0",
     tarih: "Güncel Sürüm",
     tarih_en: "Latest Release",
+    maddeler: [
+      "Far ışık bloklarının arkada kalma hatası kesin olarak düzeltildi: çakışan ışıklar artık takipte tutuluyor, chunk yüklenmediğinde silinemeyen bloklar bekleme kuyruğuna alınıp sonra temizleniyor.",
+      "Eski sürümlerden dünyada kalmış ışık bloklarını silmek için yeni komut eklendi: /scriptevent veh:clear_lights (isteğe bağlı yarıçap, örn. /scriptevent veh:clear_lights 48).",
+      "Uzaklaşınca araçların gökyüzüne yükselmesi düzeltildi: yüklenmemiş chunk'ta fizik durdurulur ve park halindeki araç artık katı blok sütununda yukarı tırmanmaz.",
+      "ÖNEMLİ: Dünyalar paketin bir kopyasını kendi içinde saklar. Düzeltmelerin etkili olması için yeni paketi içe aktarıp dünya ayarlarında Vehicles paketini yeniden etkinleştirin (eski sürümü kaldırıp v3.0.0'\u0131 ekleyin)."
+    ],
+    maddeler_en: [
+      "Fully fixed headlight light blocks lingering behind vehicles: overlapping lights stay tracked, and blocks that can't be removed in unloaded chunks are queued and cleaned later.",
+      "Added a command to remove leftover light blocks from older versions: /scriptevent veh:clear_lights (optional radius, e.g. /scriptevent veh:clear_lights 48).",
+      "Fixed vehicles rising into the sky when you walk away: physics pause in unloaded chunks and parked vehicles no longer climb through solid block columns.",
+      "IMPORTANT: Worlds store their own copy of the pack. To apply the fixes, import the new pack and re-enable Vehicles in your world settings (remove the old version and add v3.0.0)."
+    ]
+  },
+  {
+    surum: "v1.8.0",
+    tarih: "Önceki Sürüm",
+    tarih_en: "Previous Release",
     maddeler: [
       "Yeni araç tamamlandı: Helikopter! Dikey kalkış, havada asılı kalma (Hover), otorotasyon inişi, sökülebilir rotor kanatları, iniş kızağı ve motor eklendi.",
       "Helikopter kokpit kapısı açılma yönü düzeltildi; saydam camlar ayrı geometriye taşındı, havada duran/ters açılı parçalar temizlendi.",
@@ -2674,8 +2691,8 @@ const VEHICLES_SURUM_NOTLARI = [
   },
   {
     surum: "v1.7.2",
-    tarih: "Önceki Sürüm",
-    tarih_en: "Previous Release",
+    tarih: "Eski Sürüm",
+    tarih_en: "Older Release",
     maddeler: [
       "Yolcu Gemisi su üzerinde durma ve güverte yürüyüşü sağlamlaştırıldı (tam çarpışma bloğu + otomatik bütünlük koruması + hareketli platform güçlendirmesi).",
       "Üstü Açılabilen Sedan (Cabrio) modeli yenilendi: tüm sütun/cam açıları hizalandı, saydam camlar ayrı geometriye taşındı, koltuk/motor/jant UV dokuları düzeltildi.",
