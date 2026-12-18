@@ -16,8 +16,8 @@ const BOSS_INDIRME_YOLU = `indir/${BOSS_INDIRME_DOSYA_ADI}`;
 const BOSS_INDIRME_ZIP_ADI = `Boss_v${BOSS_SURUM}.zip`;
 const BOSS_INDIRME_ZIP_YOLU = `indir/${BOSS_INDIRME_ZIP_ADI}`;
 
-const VEHICLES_SURUM = "1.7.2";
-const VEHICLES_DOSYA_BOYUTU = "0.40 MB";
+const VEHICLES_SURUM = "1.8.0";
+const VEHICLES_DOSYA_BOYUTU = "0.42 MB";
 const VEHICLES_INDIRME_DOSYA_ADI = `Vehicles_v${VEHICLES_SURUM}.mcaddon`;
 const VEHICLES_INDIRME_YOLU = `indir/${VEHICLES_INDIRME_DOSYA_ADI}`;
 const VEHICLES_INDIRME_ZIP_ADI = `Vehicles_v${VEHICLES_SURUM}.zip`;
@@ -134,7 +134,7 @@ const UI_TEXT = {
     nav_vehicles: "Araçlar",
     addon_vehicles_name: "Vehicles",
     veh_title: "Vehicles Add-On",
-    veh_desc: "Minecraft Bedrock dünyalarına mekanik parça sökme-takma, benzin istasyonu, 8 renk boya spreyi ve özel plaka sistemiyle donatılmış kara, deniz, hava ve raylı araçlar ekleyen kapsamlı araç eklentisi! Sedan, cabrio, 4×4 arazi aracı, formula, tank, motosiklet, bisiklet, scooter, planör, tren, teleferik ve güvertesinde gezilebilen yolcu gemisi tek pakette.",
+    veh_desc: "Minecraft Bedrock dünyalarına mekanik parça sökme-takma, benzin istasyonu, 8 renk boya spreyi ve özel plaka sistemiyle donatılmış kara, deniz, hava ve raylı araçlar ekleyen kapsamlı araç eklentisi! Sedan, cabrio, 4×4 arazi aracı, formula, tank, motosiklet, bisiklet, scooter, planör, helikopter, tren, teleferik ve güvertesinde gezilebilen yolcu gemisi tek pakette.",
     veh_hero_badge: `${OYUN_SURUMU} • v${VEHICLES_SURUM} • Windows & Mobil • Ücretsiz`,
     veh_btn_download: `Ücretsiz İndir .mcaddon (v${VEHICLES_SURUM})`,
     veh_btn_download_zip: `ZIP İndir (v${VEHICLES_SURUM})`,
@@ -144,7 +144,7 @@ const UI_TEXT = {
     veh_featured_sub: "Vehicles eklentisinin mekanik, yakıt ve sürüş sistemleri.",
     veh_catalog_heading: "Araç ve Sistem Kataloğu",
     veh_catalog_sub: "Kategori seçebilir veya arama yaparak eklentideki tüm araçları ve mekanik sistemleri inceleyebilirsin.",
-    veh_search_ph: "Araç veya sistem ara... (ör. gemi, tank, tren, cabrio)",
+    veh_search_ph: "Araç veya sistem ara... (ör. helikopter, gemi, tank, cabrio)",
     veh_empty: "Aramanıza uygun araç veya sistem bulunamadı.",
     veh_badge_all: (n) => `${n} Araç & Sistem`,
     veh_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${VEHICLES_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
@@ -254,7 +254,7 @@ const UI_TEXT = {
     nav_vehicles: "Vehicles",
     addon_vehicles_name: "Vehicles",
     veh_title: "Vehicles Add-On",
-    veh_desc: "A comprehensive vehicle add-on for Minecraft Bedrock featuring removable mechanical parts, working fuel pumps, 8 spray paint colors, and custom license plates! Includes sedan, cabrio with sunroof, 4×4 off-roader, formula car, tank, motorcycle, bicycle, scooter, glider, train, cable car, and a walkable passenger ship.",
+    veh_desc: "A comprehensive vehicle add-on for Minecraft Bedrock featuring removable mechanical parts, working fuel pumps, 8 spray paint colors, and custom license plates! Includes sedan, cabrio with sunroof, 4×4 off-roader, formula car, tank, motorcycle, bicycle, scooter, glider, helicopter, train, cable car, and a walkable passenger ship.",
     veh_hero_badge: `${OYUN_SURUMU} • v${VEHICLES_SURUM} • Windows & Mobile • Free`,
     veh_btn_download: `Free Download .mcaddon (v${VEHICLES_SURUM})`,
     veh_btn_download_zip: `Download ZIP (v${VEHICLES_SURUM})`,
@@ -264,7 +264,7 @@ const UI_TEXT = {
     veh_featured_sub: "Core mechanical, fueling, and driving systems in Vehicles Add-On.",
     veh_catalog_heading: "Vehicles & Systems Catalog",
     veh_catalog_sub: "Filter by category or search to explore all vehicles and mechanical systems in the pack.",
-    veh_search_ph: "Search vehicles or systems... (e.g. ship, tank, train, cabrio)",
+    veh_search_ph: "Search vehicles or systems... (e.g. helicopter, ship, tank, cabrio)",
     veh_empty: "No vehicles or systems matched your search.",
     veh_badge_all: (n) => `${n} Vehicles & Systems`,
     veh_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${VEHICLES_INDIRME_DOSYA_ADI}</code>.`,
@@ -335,11 +335,11 @@ const EKLENTILER = [
     surum: `v${VEHICLES_SURUM}`,
     surum_en: `v${VEHICLES_SURUM}`,
     oyunSurumu: OYUN_SURUMU,
-    etiket: "14 Araç & Sistem • Mekanik Sök-Tak • 8 Renk",
-    etiket_en: "14 Vehicles & Systems • Mechanic Parts • 8 Colors",
+    etiket: "15 Araç & Sistem • Mekanik Sök-Tak • 8 Renk",
+    etiket_en: "15 Vehicles & Systems • Mechanic Parts • 8 Colors",
     durum: "yayinda",
-    aciklama: "Motor, tekerlek ve koltuğu sökülüp takılabilen kara, deniz, hava ve raylı araçlar! Benzin istasyonu, 8 renk boya, özel plaka ve güvertesinde gezilebilen yolcu gemisi.",
-    aciklama_en: "Land, sea, air, and rail vehicles with removable engines, wheels, and seats! Includes working fuel stations, 8 spray paint colors, custom plates, and a walkable ship.",
+    aciklama: "Motor, tekerlek ve koltuğu sökülüp takılabilen kara, deniz, hava ve raylı araçlar! Helikopter, planör, benzin istasyonu, 8 renk boya, özel plaka ve güvertesinde gezilebilen yolcu gemisi.",
+    aciklama_en: "Land, sea, air, and rail vehicles with removable engines, wheels, and seats! Includes helicopter, glider, fuel stations, 8 spray paint colors, custom plates, and a walkable ship.",
     gorsel: "",
     ikon: "vehicles"
   },
@@ -629,7 +629,7 @@ function getPlaceholderSvg(tip) {
     priz: "#94a3b8", posta_kutusu: "#3b82f6",
     vehicles: "#e06d3b", veh_sedan: "#ef4444", veh_cabrio: "#f97316", veh_offroad: "#22c55e",
     veh_formula: "#38bdf8", veh_tank: "#84cc16", veh_moto: "#f43f5e", veh_bike: "#10b981",
-    veh_scooter: "#06b6d4", veh_ship: "#0ea5e9", veh_glider: "#a855f7", veh_train: "#eab308",
+    veh_scooter: "#06b6d4", veh_ship: "#0ea5e9", veh_glider: "#a855f7", veh_helicopter: "#38bdf8", veh_train: "#eab308",
     veh_cable: "#f59e0b", veh_fuel: "#ef4444", veh_tools: "#94a3b8"
   };
   const glow = glowColors[tip] || "#3fb950";
@@ -1500,6 +1500,21 @@ function getPlaceholderSvg(tip) {
       <rect x="42" y="26" width="12" height="6" fill="#38bdf8"/>
       <rect x="46" y="12" width="4" height="15" fill="#cbd5e1"/>
       <rect x="40" y="12" width="16" height="3" fill="#9333ea"/>`,
+
+    veh_helicopter: `
+      <rect x="0" y="0" width="96" height="64" fill="#0f172a"/>
+      <rect x="10" y="12" width="76" height="3" fill="#94a3b8"/>
+      <rect x="45" y="15" width="6" height="7" fill="#cbd5e1"/>
+      <rect x="34" y="20" width="26" height="5" rx="2" fill="#475569"/>
+      <rect x="26" y="24" width="38" height="17" rx="5" fill="#e2e8f0"/>
+      <polygon points="26,27 40,27 40,36 24,36" fill="#7dd3fc"/>
+      <rect x="26" y="37" width="38" height="2.5" fill="#f97316"/>
+      <rect x="62" y="29" width="22" height="5" fill="#cbd5e1"/>
+      <rect x="80" y="21" width="5" height="13" fill="#e2e8f0"/>
+      <circle cx="82.5" cy="27" r="5" fill="none" stroke="#facc15" stroke-width="1.5"/>
+      <line x1="28" y1="45" x2="62" y2="45" stroke="#94a3b8" stroke-width="2.5"/>
+      <line x1="36" y1="41" x2="36" y2="45" stroke="#64748b" stroke-width="2"/>
+      <line x1="54" y1="41" x2="54" y2="45" stroke="#64748b" stroke-width="2"/>`,
 
     veh_train: `
       <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
@@ -2479,8 +2494,8 @@ const VEHICLES_ONE_CIKANLAR = [
   {
     ad: "Kara, Deniz, Hava ve Raylı Sistem",
     ad_en: "Land, Sea, Air & Rail Fleet",
-    aciklama: "Arabalar, tank, formula, motosiklet, bisiklet, scooter, uçabilen planör, tren vagonları, teleferik ve güvertesinde yürünüp gezilebilen yolcu gemisi.",
-    aciklama_en: "Cars, tank, formula racer, motorcycle, bicycle, scooter, flyable glider, linked train cars, cable car, and a walkable passenger ship.",
+    aciklama: "Arabalar, tank, formula, motosiklet, bisiklet, scooter, uçabilen planör, helikopter, tren vagonları, teleferik ve güvertesinde yürünüp gezilebilen yolcu gemisi.",
+    aciklama_en: "Cars, tank, formula racer, motorcycle, bicycle, scooter, flyable glider, helicopter, linked train cars, cable car, and a walkable passenger ship.",
     gorsel: "",
     ikon: "vehicles"
   }
@@ -2588,6 +2603,16 @@ const VEHICLES_LISTESI = [
     ikon: "veh_glider"
   },
   {
+    ad: "Helikopter",
+    ad_en: "Helicopter",
+    kategori: "Deniz & Hava",
+    varyasyon: "Dikey Kalkış & Hover • Rotor Sök-Tak • 8 Renk",
+    varyasyon_en: "Vertical Takeoff & Hover • Removable Rotors • 8 Colors",
+    aciklama: "Motoru ve her iki rotor kanadıyla dikey kalkış yapıp havada asılı kalabilen (Hover) tam donanımlı helikopter! Rotor kanatları, iniş kızağı ve motoru sökülüp takılabilir.",
+    aciklama_en: "Full-featured helicopter with vertical takeoff and mid-air hover! Includes removable rotor blades, landing skids, turbine engine, opening cockpit door, and 8 paint colors.",
+    ikon: "veh_helicopter"
+  },
+  {
     ad: "Hızlı Tren & Vagonlar",
     ad_en: "High-Speed Train & Cars",
     kategori: "Ray & Kablo",
@@ -2631,9 +2656,26 @@ const VEHICLES_LISTESI = [
 
 const VEHICLES_SURUM_NOTLARI = [
   {
-    surum: "v1.7.2",
+    surum: "v1.8.0",
     tarih: "Güncel Sürüm",
     tarih_en: "Latest Release",
+    maddeler: [
+      "Yeni araç tamamlandı: Helikopter! Dikey kalkış, havada asılı kalma (Hover), otorotasyon inişi, sökülebilir rotor kanatları, iniş kızağı ve motor eklendi.",
+      "Helikopter kokpit kapısı açılma yönü düzeltildi; saydam camlar ayrı geometriye taşındı, havada duran/ters açılı parçalar temizlendi.",
+      "Dinamik far ışık bloklarının aracın arkasında takılı kalması hatası giderildi (chunk yüklenmediğinde bile bekleyen temizlik kuyruğuyla tam silinir).",
+      "Uzaklaşınca chunk yüklenmediğinde araçların gökyüzüne yükselmesi (veya aşağı düşmesi) hatası tüm kara ve hava araçlarında düzeltildi."
+    ],
+    maddeler_en: [
+      "Completed new Helicopter vehicle: vertical takeoff, mid-air hover, autorotation descent, removable rotor blades, skids, and engine.",
+      "Fixed Helicopter cockpit door opening direction, separated translucent glass geometry, and fixed floating/misaligned 3D parts.",
+      "Fixed dynamic headlight light blocks lingering behind vehicles with overlap tracking and deferred unloaded-chunk cleanup.",
+      "Fixed vehicles floating into the sky (or falling at chunk borders) when walking far away across all land and air managers."
+    ]
+  },
+  {
+    surum: "v1.7.2",
+    tarih: "Önceki Sürüm",
+    tarih_en: "Previous Release",
     maddeler: [
       "Yolcu Gemisi su üzerinde durma ve güverte yürüyüşü sağlamlaştırıldı (tam çarpışma bloğu + otomatik bütünlük koruması + hareketli platform güçlendirmesi).",
       "Üstü Açılabilen Sedan (Cabrio) modeli yenilendi: tüm sütun/cam açıları hizalandı, saydam camlar ayrı geometriye taşındı, koltuk/motor/jant UV dokuları düzeltildi.",
