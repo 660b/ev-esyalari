@@ -16,8 +16,8 @@ const BOSS_INDIRME_YOLU = `indir/${BOSS_INDIRME_DOSYA_ADI}`;
 const BOSS_INDIRME_ZIP_ADI = `Boss_v${BOSS_SURUM}.zip`;
 const BOSS_INDIRME_ZIP_YOLU = `indir/${BOSS_INDIRME_ZIP_ADI}`;
 
-const VEHICLES_SURUM = "3.0.0";
-const VEHICLES_DOSYA_BOYUTU = "0.42 MB";
+const VEHICLES_SURUM = "3.2.0";
+const VEHICLES_DOSYA_BOYUTU = "0.61 MB";
 const VEHICLES_INDIRME_DOSYA_ADI = `Vehicles_v${VEHICLES_SURUM}.mcaddon`;
 const VEHICLES_INDIRME_YOLU = `indir/${VEHICLES_INDIRME_DOSYA_ADI}`;
 const VEHICLES_INDIRME_ZIP_ADI = `Vehicles_v${VEHICLES_SURUM}.zip`;
@@ -134,7 +134,7 @@ const UI_TEXT = {
     nav_vehicles: "Araçlar",
     addon_vehicles_name: "Vehicles",
     veh_title: "Vehicles Add-On",
-    veh_desc: "Minecraft Bedrock dünyalarına mekanik parça sökme-takma, benzin istasyonu, 8 renk boya spreyi ve özel plaka sistemiyle donatılmış kara, deniz, hava ve raylı araçlar ekleyen kapsamlı araç eklentisi! Sedan, cabrio, 4×4 arazi aracı, formula, tank, motosiklet, bisiklet, scooter, planör, helikopter, tren, teleferik ve güvertesinde gezilebilen yolcu gemisi tek pakette.",
+    veh_desc: "Minecraft Bedrock dünyalarına mekanik parça sökme-takma, benzin istasyonu, 8 renk boya spreyi, özel plaka ve tek tıkla <strong>Araç Menüsü</strong> ile donatılmış 24 kara, deniz, hava ve raylı araç ekleyen kapsamlı eklenti! Sedan, cabrio, 4×4, konteyner tırı, otobüs, polis, ambulans (sedyeli!), itfaiye, ATV, motosiklet, bisiklet, scooter, tank, formula, helikopter, planör, sıcak hava balonu, jet ski, denizaltı, yolcu gemisi, tren ve teleferik tek pakette.",
     veh_hero_badge: `${OYUN_SURUMU} • v${VEHICLES_SURUM} • Windows & Mobil • Ücretsiz`,
     veh_btn_download: `Ücretsiz İndir .mcaddon (v${VEHICLES_SURUM})`,
     veh_btn_download_zip: `ZIP İndir (v${VEHICLES_SURUM})`,
@@ -254,7 +254,7 @@ const UI_TEXT = {
     nav_vehicles: "Vehicles",
     addon_vehicles_name: "Vehicles",
     veh_title: "Vehicles Add-On",
-    veh_desc: "A comprehensive vehicle add-on for Minecraft Bedrock featuring removable mechanical parts, working fuel pumps, 8 spray paint colors, and custom license plates! Includes sedan, cabrio with sunroof, 4×4 off-roader, formula car, tank, motorcycle, bicycle, scooter, glider, helicopter, train, cable car, and a walkable passenger ship.",
+    veh_desc: "A comprehensive Minecraft Bedrock vehicle add-on with 24 land, sea, air, and rail vehicles, removable mechanical parts, fuel stations, 8 spray paint colors, custom plates, and an all-in-one <strong>Vehicle Menu</strong>! Includes sedan, cabrio, 4×4, container truck, bus, police, ambulance (with stretcher!), firetruck, ATV, motorcycle, bike, scooter, tank, formula, helicopter, glider, hot air balloon, jet ski, submarine, passenger ship, train, and cable car.",
     veh_hero_badge: `${OYUN_SURUMU} • v${VEHICLES_SURUM} • Windows & Mobile • Free`,
     veh_btn_download: `Free Download .mcaddon (v${VEHICLES_SURUM})`,
     veh_btn_download_zip: `Download ZIP (v${VEHICLES_SURUM})`,
@@ -335,8 +335,8 @@ const EKLENTILER = [
     surum: `v${VEHICLES_SURUM}`,
     surum_en: `v${VEHICLES_SURUM}`,
     oyunSurumu: OYUN_SURUMU,
-    etiket: "15 Araç & Sistem • Mekanik Sök-Tak • 8 Renk",
-    etiket_en: "15 Vehicles & Systems • Mechanic Parts • 8 Colors",
+    etiket: "16 Araç & Sistem • Mekanik Sök-Tak • 8 Renk",
+    etiket_en: "16 Vehicles & Systems • Mechanic Parts • 8 Colors",
     durum: "yayinda",
     aciklama: "Motor, tekerlek ve koltuğu sökülüp takılabilen kara, deniz, hava ve raylı araçlar! Helikopter, planör, benzin istasyonu, 8 renk boya, özel plaka ve güvertesinde gezilebilen yolcu gemisi.",
     aciklama_en: "Land, sea, air, and rail vehicles with removable engines, wheels, and seats! Includes helicopter, glider, fuel stations, 8 spray paint colors, custom plates, and a walkable ship.",
@@ -627,7 +627,7 @@ function getPlaceholderSvg(tip) {
     pencere: "#7dd3fc", bulasik: "#22d3ee", tabak_set: "#cbd5e1", mangal: "#f97316",
     sifonyer: "#7dd3fc", bahce_set: "#ef4444", piyano: "#eab308", arcade: "#a855f7",
     priz: "#94a3b8", posta_kutusu: "#3b82f6",
-    vehicles: "#e06d3b", veh_sedan: "#ef4444", veh_cabrio: "#f97316", veh_offroad: "#22c55e",
+    vehicles: "#e06d3b", veh_sedan: "#ef4444", veh_cabrio: "#f97316", veh_offroad: "#22c55e", veh_truck: "#14b8a6",
     veh_formula: "#38bdf8", veh_tank: "#84cc16", veh_moto: "#f43f5e", veh_bike: "#10b981",
     veh_scooter: "#06b6d4", veh_ship: "#0ea5e9", veh_glider: "#a855f7", veh_helicopter: "#38bdf8", veh_train: "#eab308",
     veh_cable: "#f59e0b", veh_fuel: "#ef4444", veh_tools: "#94a3b8"
@@ -1434,6 +1434,31 @@ function getPlaceholderSvg(tip) {
       <rect x="78" y="28" width="5" height="10" fill="#0f172a"/>
       <circle cx="28" cy="44" r="8.5" fill="#0f172a"/><circle cx="28" cy="44" r="4" fill="#64748b"/>
       <circle cx="68" cy="44" r="8.5" fill="#0f172a"/><circle cx="68" cy="44" r="4" fill="#64748b"/>`,
+
+    veh_truck: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="8" y="40" width="82" height="4" rx="1" fill="#334155"/>
+      <rect x="34" y="12" width="2.5" height="28" fill="#94a3b8"/>
+      <rect x="38" y="14" width="52" height="26" rx="1" fill="#0d9488"/>
+      <rect x="38" y="14" width="52" height="3" fill="#14b8a6"/>
+      <line x1="45" y1="21" x2="45" y2="38" stroke="#0f766e" stroke-width="1.4"/>
+      <line x1="51" y1="21" x2="51" y2="38" stroke="#0f766e" stroke-width="1.4"/>
+      <line x1="57" y1="21" x2="57" y2="38" stroke="#0f766e" stroke-width="1.4"/>
+      <line x1="63" y1="21" x2="63" y2="38" stroke="#0f766e" stroke-width="1.4"/>
+      <line x1="69" y1="21" x2="69" y2="38" stroke="#0f766e" stroke-width="1.4"/>
+      <line x1="75" y1="21" x2="75" y2="38" stroke="#0f766e" stroke-width="1.4"/>
+      <line x1="81" y1="21" x2="81" y2="38" stroke="#0f766e" stroke-width="1.2"/>
+      <rect x="84.5" y="17.5" width="4" height="20" rx="0.8" fill="#115e59"/>
+      <rect x="86" y="25" width="1" height="4.5" fill="#fbbf24"/>
+      <rect x="5" y="33" width="12" height="9" rx="1.5" fill="#b91c1c"/>
+      <rect x="15" y="21" width="20" height="21" rx="2" fill="#dc2626"/>
+      <rect x="17" y="24" width="8" height="8" rx="0.8" fill="#7dd3fc"/>
+      <rect x="27" y="24" width="6" height="8" rx="0.8" fill="#7dd3fc"/>
+      <rect x="5" y="34.5" width="2" height="3" rx="0.5" fill="#fde047"/>
+      <rect x="42" y="42" width="10" height="4" rx="1" fill="#64748b"/>
+      <circle cx="20" cy="46" r="6" fill="#0f172a"/><circle cx="20" cy="46" r="2.8" fill="#64748b"/>
+      <circle cx="68" cy="46" r="6" fill="#0f172a"/><circle cx="68" cy="46" r="2.8" fill="#64748b"/>
+      <circle cx="80" cy="46" r="6" fill="#0f172a"/><circle cx="80" cy="46" r="2.8" fill="#64748b"/>`,
 
     veh_formula: `
       <rect x="0" y="48" width="96" height="16" fill="#18202c"/>
@@ -2494,8 +2519,8 @@ const VEHICLES_ONE_CIKANLAR = [
   {
     ad: "Kara, Deniz, Hava ve Raylı Sistem",
     ad_en: "Land, Sea, Air & Rail Fleet",
-    aciklama: "Arabalar, tank, formula, motosiklet, bisiklet, scooter, uçabilen planör, helikopter, tren vagonları, teleferik ve güvertesinde yürünüp gezilebilen yolcu gemisi.",
-    aciklama_en: "Cars, tank, formula racer, motorcycle, bicycle, scooter, flyable glider, helicopter, linked train cars, cable car, and a walkable passenger ship.",
+    aciklama: "Arabalar, konteyner tırı, tank, formula, motosiklet, bisiklet, scooter, uçabilen planör, helikopter, tren vagonları, teleferik ve güvertesinde yürünüp gezilebilen yolcu gemisi.",
+    aciklama_en: "Cars, container truck, tank, formula racer, motorcycle, bicycle, scooter, flyable glider, helicopter, linked train cars, cable car, and a walkable passenger ship.",
     gorsel: "",
     ikon: "vehicles"
   }
@@ -2531,6 +2556,16 @@ const VEHICLES_LISTESI = [
     aciklama: "Engebeli arazilere uyumlu yüksek şasi, tavan sepeti, arka yedek lastik, açılır bagaj deposu, farlar ve tam sökülebilir mekanik parçalar.",
     aciklama_en: "High-clearance 4×4 chassis built for rough terrain with roof rack, rear spare wheel, opening trunk storage, headlights, and removable parts.",
     ikon: "veh_offroad"
+  },
+  {
+    ad: "Konteyner Tırı",
+    ad_en: "Container Truck",
+    kategori: "Kara Araçları",
+    varyasyon: "2 Koltuk • Konteyner Bagajı • 6 Teker • 8 Renk",
+    varyasyon_en: "2 Seats • Container Trunk • 6 Wheels • 8 Colors",
+    aciklama: "Çekici kabin ve arkasında dev konteyner! Konteynerin arka kapıları bagaj kapağı gibi açılır, içine eşya koyabileceğin bagaj sandığı açığa çıkar. Çift dingil 6 teker, güçlü motor, farlar, korna, 8 renk boya ve tüm sökülebilir parçalar (teker, koltuk, motor, plaka) desteklenir.",
+    aciklama_en: "Tractor cab with a huge container behind it! The container's rear doors swing open like a trunk lid and reveal a storage chest inside. Tandem-axle 6 wheels, strong engine, headlights, horn, 8 paint colors, and fully removable parts (wheels, seats, engine, plate).",
+    ikon: "veh_truck"
   },
   {
     ad: "Formula Aracı",
@@ -2643,6 +2678,96 @@ const VEHICLES_LISTESI = [
     ikon: "veh_fuel"
   },
   {
+    ad: "Otobüs",
+    ad_en: "City / Coach Bus",
+    kategori: "Kara Araçları",
+    varyasyon: "14 Koltuk • LED Tabela • Bagaj Kapıları • 8 Renk",
+    varyasyon_en: "14 Seats • LED Sign • Rear Luggage Doors • 8 Colors",
+    aciklama: "Panoramik ön camlı, LED hat tabelalı, çift tavan klimalı şehir/tur otobüsü! 13 yolcu koltuğuna dışarıdan doğrudan oturabilir, şoför kapısını açıp sürebilirsin. Far, korna, teker/koltuk/motor/plaka sök-tak ve arka bagaj deposu desteklenir.",
+    aciklama_en: "Panoramic city/coach bus with amber LED destination sign and dual roof HVAC pods! Board any of the 13 passenger seats from outside, open the driver door to drive, plus full lights, horn, removable parts, and rear luggage bay.",
+    ikon: "veh_truck"
+  },
+  {
+    ad: "Polis Aracı",
+    ad_en: "Police Interceptor",
+    kategori: "Kara Araçları",
+    varyasyon: "Siren & Çakar • Pushbar • Mahkum Kafesi • 8 Renk",
+    varyasyon_en: "Siren & Strobe • Pushbar • Partition Cage • 8 Colors",
+    aciklama: "Ön koruma barı, A-sütunu projektörleri, mahkum bölme kafesi, MDT dizüstü bilgisayarı ve kırmızı/mavi yanıp sönen çakar lambalarıyla özel polis aracı! Sol tıkla sireni aç/kapat.",
+    aciklama_en: "Custom police interceptor with front pushbar, A-pillar spotlights, prisoner partition cage, MDT laptop, and alternating red/blue strobes! Left-click toggles the siren.",
+    ikon: "veh_sedan"
+  },
+  {
+    ad: "Ambulans",
+    ad_en: "Ambulance",
+    kategori: "Kara Araçları",
+    varyasyon: "Sedyeye Yatma • Siren & Çakar • Kutu Gövde • 8 Renk",
+    varyasyon_en: "Usable Stretcher • Siren & Strobe • Box Van • 8 Colors",
+    aciklama: "Yüksek kutu gövdeli kurtarma ambulansı! Açılır çift arka kapı ve yan kapılar, 3B kırmızı haç amblemleri, yanıp sönen çakar/siren ve içeride uzanabileceğin gerçek ambulans sedyesi.",
+    aciklama_en: "Tall box-body rescue ambulance with dual rear swing doors, 3D Red Cross emblems, alternating strobes/siren, and a real stretcher you can lie down on.",
+    ikon: "veh_truck"
+  },
+  {
+    ad: "İtfaiye Aracı",
+    ad_en: "Fire Truck",
+    kategori: "Kara Araçları",
+    varyasyon: "6 Teker • Merdiven & Su Topu • Siren • 8 Renk",
+    varyasyon_en: "6 Wheels • Aerial Ladder & Cannon • Siren • 8 Colors",
+    aciklama: "6 tekerli cab-over çift kabin itfaiye kamyonu! Tavan merdiveni, su topu tareti, nervürlü kepenkler, pompa vanaları, çift havalı korna ve siren/çakar sistemi.",
+    aciklama_en: "6-wheel cab-over double-cab fire engine with top-mounted aerial ladder, water cannon turret, ribbed roll-up shutters, brass pump valves, and siren/strobes.",
+    ikon: "veh_truck"
+  },
+  {
+    ad: "ATV",
+    ad_en: "ATV Quad",
+    kategori: "Kara Araçları",
+    varyasyon: "4 Teker • Arazi Süspansiyon • Açılır Çanta • 8 Renk",
+    varyasyon_en: "4 Wheels • Off-Road Shocks • Cargo Box • 8 Colors",
+    aciklama: "4× 16 kenarlı arazi tekeri, kırmızı amortisörler, ön/arka çelik raflar, açılır arka çanta deposu, sökülebilir 4 teker (kriko ile) ve motor, far ve korna.",
+    aciklama_en: "Rugged quad bike with 4× 16-sided knobby tires, exposed shocks, front/rear utility racks, opening cargo box, removable wheels (with jack) and engine, lights, and horn.",
+    ikon: "veh_moto"
+  },
+  {
+    ad: "Denizaltı",
+    ad_en: "Submarine",
+    kategori: "Deniz & Hava",
+    varyasyon: "Dalış & Yüzey • Projektör • Sök-Tak Parça • 8 Renk",
+    varyasyon_en: "Dive & Surface • Spotlight • Removable Parts • 8 Colors",
+    aciklama: "Baktığın yöne doğru dalıp çıkabilen gerçek denizaltı! Açılır üst kapak, şeffaf ön kubbe ve yan lombozlar, su altı nefes/gece görüşü, sökülebilir pervane, motor ve periskop.",
+    aciklama_en: "True diving submarine steering up/down along your look angle! Opening hatch, clear front dome and portholes, underwater breathing/night vision, and removable propeller, engine, and periscope.",
+    ikon: "veh_ship"
+  },
+  {
+    ad: "Jet Ski",
+    ad_en: "Jet Ski",
+    kategori: "Deniz & Hava",
+    varyasyon: "Hızlı Su Aracı • Ön Bölme • Jet Pompası • 8 Renk",
+    varyasyon_en: "Fast Watercraft • Bow Hatch • Jet Pump • 8 Colors",
+    aciklama: "Suda süzülen ve virajlarda yatan hızlı jet ski! Açılır ön kapak altında motor ve eşya bölmesi, sökülebilir jet pompası, su izi efekti, far ve korna.",
+    aciklama_en: "Fast water-skimming jet ski with banking turns and wake spray! Opening bow hatch with cargo storage & removable engine, removable jet pump, headlight, and horn.",
+    ikon: "veh_ship"
+  },
+  {
+    ad: "Sıcak Hava Balonu",
+    ad_en: "Hot Air Balloon",
+    kategori: "Deniz & Hava",
+    varyasyon: "Canlı Alev • Hasır Sepet Kapısı • Brülör Sök-Tak",
+    varyasyon_en: "Live Flame • Basket Gate • Removable Burner",
+    aciklama: "Çizgili dev kubbeli, hasır sepetli sıcak hava balonu! Açılır sepet kapısı, yukarı bakınca alev yakıp yükselme, aşağı bakınca alçalma, sepet feneri, korna, sökülebilir brülör ve kubbe.",
+    aciklama_en: "Giant striped hot air balloon with wicker basket and opening gate! Look up to ignite the burner and climb, look down to descend, plus basket lantern, horn, and removable burner & envelope.",
+    ikon: "veh_glider"
+  },
+  {
+    ad: "Araç Menüsü",
+    ad_en: "Vehicle Menu",
+    kategori: "Yakıt & Mekanik",
+    varyasyon: "24 Araç & Tüm Aletler Tek Menüde",
+    varyasyon_en: "All 24 Vehicles & Tools in One UI",
+    aciklama: "Eşya olarak alıp sağ tıklayarak veya /scriptevent veh:menu komutuyla tüm kara, acil durum, hava, deniz, raylı araçlara ve alet/boya/yakıt eşyalarına kategorili tek menüden ulaş.",
+    aciklama_en: "Open a categorized UI menu using the Vehicle Menu item or /scriptevent veh:menu to grab any of the 24 vehicles, tools, fuel items, and spray paints.",
+    ikon: "veh_tools"
+  },
+  {
     ad: "Mekanik Aletler, Boya & Plaka",
     ad_en: "Mechanic Tools, Paint & Plates",
     kategori: "Yakıt & Mekanik",
@@ -2656,9 +2781,47 @@ const VEHICLES_LISTESI = [
 
 const VEHICLES_SURUM_NOTLARI = [
   {
-    surum: "v3.0.0",
+    surum: "v3.2.0",
     tarih: "Güncel Sürüm",
     tarih_en: "Latest Release",
+    maddeler: [
+      "YENİ ARAÇ MENÜSÜ (veh:vehicle_menu & /scriptevent veh:menu): 24 aracın tamamı, aletler, yakıt ekipmanları ve 8 renk boya spreyi tek kategorili menüde toplandı.",
+      "8 YENİ ÖZGÜN ARAÇ EKLENDİ: Denizaltı, Polis Aracı, Ambulans (sedyeye yatma özellikli!), İtfaiye Aracı (6 teker, merdiven & su topu), Otobüs (13 dışarıdan oturulabilir yolcu koltuğu + kapılı şoför), ATV, Sıcak Hava Balonu ve Jet Ski.",
+      "Acil durum araçlarının (Polis, Ambulans, İtfaiye) tamamı sıfırdan birbirinden tamamen farklı 3B modellerle yenilendi; bagaj/arka kapı tıklama alanları genişletildi ve ambulansın sedyesine yatılabilmesi için bagaj sandığı kaldırıldı.",
+      "DÜZELTMELER: ATV arka çanta kapağının ters açılma yönü düzeltildi, denizaltı üst kapağı çok daha kolay açılıp kapanır hale getirildi ve otobüs koltuk/kapı etkileşimleri iyileştirildi.",
+      "ÖNEMLİ: Dünyalar paketin kopyasını kendi içinde saklar. Tüm yenilikleri görmek için eski sürümü kaldırıp Vehicles v3.2.0 paketini etkinleştirin."
+    ],
+    maddeler_en: [
+      "NEW VEHICLE MENU (veh:vehicle_menu & /scriptevent veh:menu): All 24 vehicles, tools, fuel gear, and 8 spray paints collected in one categorized UI menu.",
+      "8 NEW DISTINCT VEHICLES: Submarine, Police Interceptor, Ambulance (usable stretcher!), Fire Truck (6-wheel, ladder & water cannon), City/Coach Bus (13 outside-sittable passenger seats + driver door), ATV Quad, Hot Air Balloon, and Jet Ski.",
+      "Emergency vehicles (Police, Ambulance, Firetruck) now have completely distinct custom 3D models; trunk/rear door click areas were expanded and the ambulance trunk chest was replaced with a lie-down stretcher.",
+      "FIXES: Fixed ATV rear cargo box lid opening backwards, made the submarine top hatch much easier to open/close, and improved bus seat/door boarding.",
+      "IMPORTANT: Worlds store their own copy of the pack. Remove the older version and enable Vehicles v3.2.0 in world settings to see all updates."
+    ]
+  },
+  {
+    surum: "v3.1.0",
+    tarih: "Önceki Sürüm",
+    tarih_en: "Previous Release",
+    maddeler: [
+      "YENİ ARAÇ: Konteyner Tırı (veh:truck)! Çekici kabin ve arkasında dev konteynerden oluşan 2 koltuklu tır; 6 tekerli (çift dingil) şasi, güçlü motor, farlar, korna ve 8 renk boya desteğiyle geliyor.",
+      "Konteyner bagaj olarak çalışır: konteynerin arka kapılarına tıklayarak açıp kapatabilir, açıkken içine eşya koyabileceğin bagaj sandığını kullanabilirsin. Eğilip anahtar kullanınca tüm kapılar, kaput ve konteyner kapanır.",
+      "Tırın tüm parçaları sökülebilir ve takılabilir: krikoyla kaldırıp 4 teker grubunu (arka çift tekerler dahil), koltukları, kaputun altındaki Tır Motoru'nu ve plakayı söküp takabilirsin.",
+      "Konteyner Tırı Yaratıcı envanterde ve üretim tezgahında yeni tarifiyle yerini aldı; araç büyük olduğu için parça etkileşim menzili ve çarpışma kutuları tıra özel ayarlandı.",
+      "ÖNEMLİ: Dünyalar paketin bir kopyasını kendi içinde saklar. Yeni aracı görmek için yeni paketi içe aktarıp dünya ayarlarında Vehicles paketini güncelleyin (eski sürümü kaldırıp v3.1.0'ı ekleyin)."
+    ],
+    maddeler_en: [
+      "NEW VEHICLE: Container Truck (veh:truck)! A 2-seat semi truck with a tractor cab and a huge container behind; tandem-axle 6-wheel chassis, strong engine, headlights, horn, and 8 paint colors.",
+      "The container doubles as the trunk: click its rear doors to open and close them, and use the trunk storage inside when open. Sneak + key closes all doors, the hood, and the container.",
+      "Every part on the truck is removable and installable: jack it up to swap the 4 wheel groups (including the rear dual wheels), seats, the Truck Engine under the hood, and the plate.",
+      "The Container Truck is available in the Creative inventory and via its own crafting recipe; because the truck is large, interaction range and collision boxes were tuned specifically for it.",
+      "IMPORTANT: Worlds store their own copy of the pack. To get the new vehicle, import the new pack and update Vehicles in your world settings (remove the old version and add v3.1.0)."
+    ]
+  },
+  {
+    surum: "v3.0.0",
+    tarih: "Önceki Sürüm",
+    tarih_en: "Previous Release",
     maddeler: [
       "Far ışık bloklarının arkada kalma hatası kesin olarak düzeltildi: çakışan ışıklar artık takipte tutuluyor, chunk yüklenmediğinde silinemeyen bloklar bekleme kuyruğuna alınıp sonra temizleniyor.",
       "Eski sürümlerden dünyada kalmış ışık bloklarını silmek için yeni komut eklendi: /scriptevent veh:clear_lights (isteğe bağlı yarıçap, örn. /scriptevent veh:clear_lights 48).",
