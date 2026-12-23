@@ -16,8 +16,8 @@ const BOSS_INDIRME_YOLU = `indir/${BOSS_INDIRME_DOSYA_ADI}`;
 const BOSS_INDIRME_ZIP_ADI = `Boss_v${BOSS_SURUM}.zip`;
 const BOSS_INDIRME_ZIP_YOLU = `indir/${BOSS_INDIRME_ZIP_ADI}`;
 
-const VEHICLES_SURUM = "3.2.0";
-const VEHICLES_DOSYA_BOYUTU = "0.61 MB";
+const VEHICLES_SURUM = "3.4.0";
+const VEHICLES_DOSYA_BOYUTU = "0.75 MB";
 const VEHICLES_INDIRME_DOSYA_ADI = `Vehicles_v${VEHICLES_SURUM}.mcaddon`;
 const VEHICLES_INDIRME_YOLU = `indir/${VEHICLES_INDIRME_DOSYA_ADI}`;
 const VEHICLES_INDIRME_ZIP_ADI = `Vehicles_v${VEHICLES_SURUM}.zip`;
@@ -134,7 +134,7 @@ const UI_TEXT = {
     nav_vehicles: "Araçlar",
     addon_vehicles_name: "Vehicles",
     veh_title: "Vehicles Add-On",
-    veh_desc: "Minecraft Bedrock dünyalarına mekanik parça sökme-takma, benzin istasyonu, 8 renk boya spreyi, özel plaka ve tek tıkla <strong>Araç Menüsü</strong> ile donatılmış 24 kara, deniz, hava ve raylı araç ekleyen kapsamlı eklenti! Sedan, cabrio, 4×4, konteyner tırı, otobüs, polis, ambulans (sedyeli!), itfaiye, ATV, motosiklet, bisiklet, scooter, tank, formula, helikopter, planör, sıcak hava balonu, jet ski, denizaltı, yolcu gemisi, tren ve teleferik tek pakette.",
+    veh_desc: "Minecraft Bedrock dünyalarına mekanik parça sökme-takma, benzin istasyonu, 8 renk boya spreyi, özel plaka, <strong>Yolcu Uçağı</strong> (merdivenli &amp; bagajlı!), <strong>Karavan (hareketli ev)</strong>, araç ölçekli otomatik <strong>yol &amp; trafik blokları</strong> ve düzenli <strong>Yaratıcı Envanter Grupları</strong> ile donatılmış 26 kara, deniz, hava ve raylı araç ekleyen kapsamlı eklenti!",
     veh_hero_badge: `${OYUN_SURUMU} • v${VEHICLES_SURUM} • Windows & Mobil • Ücretsiz`,
     veh_btn_download: `Ücretsiz İndir .mcaddon (v${VEHICLES_SURUM})`,
     veh_btn_download_zip: `ZIP İndir (v${VEHICLES_SURUM})`,
@@ -254,7 +254,7 @@ const UI_TEXT = {
     nav_vehicles: "Vehicles",
     addon_vehicles_name: "Vehicles",
     veh_title: "Vehicles Add-On",
-    veh_desc: "A comprehensive Minecraft Bedrock vehicle add-on with 24 land, sea, air, and rail vehicles, removable mechanical parts, fuel stations, 8 spray paint colors, custom plates, and an all-in-one <strong>Vehicle Menu</strong>! Includes sedan, cabrio, 4×4, container truck, bus, police, ambulance (with stretcher!), firetruck, ATV, motorcycle, bike, scooter, tank, formula, helicopter, glider, hot air balloon, jet ski, submarine, passenger ship, train, and cable car.",
+    veh_desc: "A comprehensive Minecraft Bedrock vehicle add-on with 26 land, sea, air, and rail vehicles — featuring removable mechanical parts, fuel stations, 8 spray paint colors, custom plates, the <strong>Passenger Airliner</strong> (with boarding stairs &amp; cargo bay!), the <strong>Camper RV</strong> mobile home, car-scale auto-wide <strong>road &amp; traffic blocks</strong>, and clean <strong>Creative Inventory groups</strong>!",
     veh_hero_badge: `${OYUN_SURUMU} • v${VEHICLES_SURUM} • Windows & Mobile • Free`,
     veh_btn_download: `Free Download .mcaddon (v${VEHICLES_SURUM})`,
     veh_btn_download_zip: `Download ZIP (v${VEHICLES_SURUM})`,
@@ -335,11 +335,11 @@ const EKLENTILER = [
     surum: `v${VEHICLES_SURUM}`,
     surum_en: `v${VEHICLES_SURUM}`,
     oyunSurumu: OYUN_SURUMU,
-    etiket: "16 Araç & Sistem • Mekanik Sök-Tak • 8 Renk",
-    etiket_en: "16 Vehicles & Systems • Mechanic Parts • 8 Colors",
+    etiket: "26 Araç • Yolcu Uçağı • Yol & Trafik Blokları",
+    etiket_en: "26 Vehicles • Airliner • Road & Traffic Blocks",
     durum: "yayinda",
-    aciklama: "Motor, tekerlek ve koltuğu sökülüp takılabilen kara, deniz, hava ve raylı araçlar! Helikopter, planör, benzin istasyonu, 8 renk boya, özel plaka ve güvertesinde gezilebilen yolcu gemisi.",
-    aciklama_en: "Land, sea, air, and rail vehicles with removable engines, wheels, and seats! Includes helicopter, glider, fuel stations, 8 spray paint colors, custom plates, and a walkable ship.",
+    aciklama: "Motor, tekerlek ve koltuğu sökülüp takılabilen 26 kara, deniz, hava ve raylı araç! Merdivenli & bagajlı Yolcu Uçağı, Karavan (yatak, fırın, çalışma masası), geniş yol & otomatik trafik lambası blokları, 3B tabelalar, benzin istasyonu ve 8 renk boya.",
+    aciklama_en: "26 land, sea, air, and rail vehicles with removable engines, wheels, and seats! Includes Passenger Airliner (boarding stairs & cargo hold), Camper RV (bed, furnace, workbench), auto-wide road & traffic light blocks, 3D signs, fuel stations, and 8 paint colors.",
     gorsel: "",
     ikon: "vehicles"
   },
@@ -630,7 +630,11 @@ function getPlaceholderSvg(tip) {
     vehicles: "#e06d3b", veh_sedan: "#ef4444", veh_cabrio: "#f97316", veh_offroad: "#22c55e", veh_truck: "#14b8a6",
     veh_formula: "#38bdf8", veh_tank: "#84cc16", veh_moto: "#f43f5e", veh_bike: "#10b981",
     veh_scooter: "#06b6d4", veh_ship: "#0ea5e9", veh_glider: "#a855f7", veh_helicopter: "#38bdf8", veh_train: "#eab308",
-    veh_cable: "#f59e0b", veh_fuel: "#ef4444", veh_tools: "#94a3b8"
+    veh_cable: "#f59e0b", veh_fuel: "#ef4444", veh_tools: "#94a3b8",
+    veh_bus: "#eab308", veh_police: "#3b82f6", veh_ambulance: "#ef4444", veh_firetruck: "#dc2626",
+    veh_atv: "#f97316", veh_submarine: "#facc15", veh_jetski: "#06b6d4", veh_balloon: "#f43f5e",
+    veh_camper: "#f59e0b", veh_roads: "#fbbf24", veh_catalog: "#22c55e",
+    veh_airliner: "#38bdf8"
   };
   const glow = glowColors[tip] || "#3fb950";
 
@@ -1577,7 +1581,202 @@ function getPlaceholderSvg(tip) {
       <rect x="44" y="14" width="6" height="20" fill="#cbd5e1"/>
       <rect x="42" y="32" width="10" height="15" rx="2" fill="#e06d3b"/>
       <rect x="64" y="20" width="14" height="26" rx="2" fill="#38bdf8"/>
-      <rect x="68" y="15" width="6" height="5" fill="#e2e8f0"/>`
+      <rect x="68" y="15" width="6" height="5" fill="#e2e8f0"/>`,
+
+    veh_bus: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="24" y="14" width="18" height="4" rx="1" fill="#e2e8f0"/>
+      <rect x="52" y="14" width="18" height="4" rx="1" fill="#e2e8f0"/>
+      <rect x="8" y="18" width="80" height="27" rx="3" fill="#eab308"/>
+      <rect x="8" y="35" width="80" height="5" fill="#1e3a8a"/>
+      <rect x="11" y="20" width="13" height="4" fill="#0f172a"/>
+      <rect x="13" y="21" width="9" height="2" fill="#fbbf24"/>
+      <rect x="12" y="26" width="11" height="8" fill="#7dd3fc"/>
+      <rect x="26" y="23" width="12" height="11" fill="#7dd3fc"/>
+      <rect x="41" y="23" width="12" height="11" fill="#7dd3fc"/>
+      <rect x="56" y="23" width="12" height="11" fill="#7dd3fc"/>
+      <rect x="71" y="23" width="12" height="11" fill="#7dd3fc"/>
+      <rect x="7" y="40" width="3" height="3" fill="#fef08a"/>
+      <circle cx="24" cy="46" r="6" fill="#0f172a"/><circle cx="24" cy="46" r="2.8" fill="#cbd5e1"/>
+      <circle cx="72" cy="46" r="6" fill="#0f172a"/><circle cx="72" cy="46" r="2.8" fill="#cbd5e1"/>`,
+
+    veh_police: `
+      <rect x="0" y="49" width="96" height="15" fill="#18202c"/>
+      <rect x="14" y="31" width="66" height="13" rx="2" fill="#0f172a"/>
+      <rect x="33" y="31" width="28" height="13" fill="#f8fafc"/>
+      <polygon points="27,31 35,20 61,20 69,31" fill="#0f172a"/>
+      <rect x="35" y="22" width="11" height="8" fill="#7dd3fc"/>
+      <rect x="49" y="22" width="11" height="8" fill="#7dd3fc"/>
+      <rect x="40" y="16" width="7" height="4" rx="1" fill="#ef4444"/>
+      <rect x="47" y="16" width="7" height="4" rx="1" fill="#3b82f6"/>
+      <rect x="10" y="33" width="4" height="10" rx="1" fill="#94a3b8"/>
+      <rect x="13" y="35" width="3" height="3" fill="#fef08a"/>
+      <rect x="44" y="35" width="6" height="5" fill="#fbbf24"/>
+      <circle cx="28" cy="45" r="6.5" fill="#0f172a"/><circle cx="28" cy="45" r="3" fill="#cbd5e1"/>
+      <circle cx="67" cy="45" r="6.5" fill="#0f172a"/><circle cx="67" cy="45" r="3" fill="#cbd5e1"/>`,
+
+    veh_ambulance: `
+      <rect x="0" y="49" width="96" height="15" fill="#18202c"/>
+      <rect x="34" y="14" width="52" height="30" rx="2" fill="#f8fafc"/>
+      <rect x="34" y="34" width="52" height="5" fill="#dc2626"/>
+      <rect x="57" y="18" width="6" height="14" fill="#dc2626"/>
+      <rect x="53" y="22" width="14" height="6" fill="#dc2626"/>
+      <polygon points="10,33 22,22 34,22 34,44 10,44" fill="#f8fafc"/>
+      <rect x="10" y="34" width="24" height="5" fill="#dc2626"/>
+      <polygon points="14,32 22,24 31,24 31,32" fill="#7dd3fc"/>
+      <rect x="27" y="18" width="6" height="4" rx="1" fill="#ef4444"/>
+      <rect x="35" y="10" width="8" height="4" rx="1" fill="#3b82f6"/>
+      <rect x="9" y="37" width="3" height="4" fill="#fef08a"/>
+      <circle cx="23" cy="45" r="6" fill="#0f172a"/><circle cx="23" cy="45" r="2.8" fill="#cbd5e1"/>
+      <circle cx="71" cy="45" r="6" fill="#0f172a"/><circle cx="71" cy="45" r="2.8" fill="#cbd5e1"/>`,
+
+    veh_firetruck: `
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <rect x="36" y="16" width="52" height="4" fill="#cbd5e1"/>
+      <line x1="42" y1="16" x2="42" y2="20" stroke="#475569" stroke-width="1.5"/>
+      <line x1="52" y1="16" x2="52" y2="20" stroke="#475569" stroke-width="1.5"/>
+      <line x1="62" y1="16" x2="62" y2="20" stroke="#475569" stroke-width="1.5"/>
+      <line x1="72" y1="16" x2="72" y2="20" stroke="#475569" stroke-width="1.5"/>
+      <line x1="82" y1="16" x2="82" y2="20" stroke="#475569" stroke-width="1.5"/>
+      <rect x="34" y="21" width="54" height="24" rx="1" fill="#dc2626"/>
+      <rect x="38" y="25" width="16" height="15" fill="#94a3b8"/>
+      <rect x="58" y="25" width="16" height="15" fill="#94a3b8"/>
+      <rect x="78" y="25" width="7" height="15" fill="#cbd5e1"/>
+      <rect x="8" y="19" width="24" height="26" rx="2" fill="#b91c1c"/>
+      <rect x="10" y="23" width="11" height="9" fill="#7dd3fc"/>
+      <rect x="23" y="23" width="7" height="9" fill="#7dd3fc"/>
+      <rect x="14" y="15" width="10" height="4" rx="1" fill="#ef4444"/>
+      <rect x="8" y="36" width="80" height="2.5" fill="#f8fafc"/>
+      <circle cx="21" cy="46" r="5.8" fill="#0f172a"/><circle cx="21" cy="46" r="2.6" fill="#cbd5e1"/>
+      <circle cx="66" cy="46" r="5.8" fill="#0f172a"/><circle cx="66" cy="46" r="2.6" fill="#cbd5e1"/>
+      <circle cx="79" cy="46" r="5.8" fill="#0f172a"/><circle cx="79" cy="46" r="2.6" fill="#cbd5e1"/>`,
+
+    veh_atv: `
+      <rect x="0" y="50" width="96" height="14" fill="#1e241b"/>
+      <rect x="22" y="27" width="14" height="4" fill="#475569"/>
+      <rect x="60" y="27" width="16" height="6" fill="#334155"/>
+      <polygon points="24,33 38,25 60,25 72,33 66,38 30,38" fill="#ea580c"/>
+      <rect x="42" y="22" width="16" height="5" rx="2" fill="#1e293b"/>
+      <line x1="34" y1="25" x2="30" y2="17" stroke="#94a3b8" stroke-width="2.5"/>
+      <rect x="26" y="16" width="8" height="2.5" fill="#0f172a"/>
+      <line x1="29" y1="36" x2="29" y2="43" stroke="#dc2626" stroke-width="2.5"/>
+      <line x1="67" y1="36" x2="67" y2="43" stroke="#dc2626" stroke-width="2.5"/>
+      <rect x="21" y="30" width="5" height="3" fill="#fef08a"/>
+      <circle cx="28" cy="43" r="8" fill="#0f172a"/><circle cx="28" cy="43" r="3.5" fill="#94a3b8"/>
+      <circle cx="68" cy="43" r="8" fill="#0f172a"/><circle cx="68" cy="43" r="3.5" fill="#94a3b8"/>`,
+
+    veh_submarine: `
+      <rect x="0" y="0" width="96" height="64" fill="#082f49"/>
+      <circle cx="14" cy="18" r="2" fill="#7dd3fc" opacity="0.6"/>
+      <circle cx="22" cy="12" r="1.4" fill="#bae6fd" opacity="0.7"/>
+      <circle cx="80" cy="15" r="2.2" fill="#7dd3fc" opacity="0.5"/>
+      <rect x="42" y="17" width="14" height="10" rx="2" fill="#ca8a04"/>
+      <rect x="47" y="11" width="3" height="7" fill="#cbd5e1"/>
+      <rect x="47" y="11" width="7" height="2.5" fill="#cbd5e1"/>
+      <rect x="20" y="27" width="58" height="18" rx="9" fill="#eab308"/>
+      <path d="M72,27 A9,9 0 0,1 72,45 Z" fill="#38bdf8" opacity="0.85"/>
+      <rect x="14" y="33" width="8" height="6" fill="#334155"/>
+      <rect x="10" y="29" width="4" height="14" rx="1" fill="#94a3b8"/>
+      <circle cx="38" cy="36" r="3.5" fill="#bae6fd" stroke="#334155" stroke-width="1.2"/>
+      <circle cx="51" cy="36" r="3.5" fill="#bae6fd" stroke="#334155" stroke-width="1.2"/>
+      <circle cx="64" cy="36" r="3.5" fill="#bae6fd" stroke="#334155" stroke-width="1.2"/>`,
+
+    veh_jetski: `
+      <rect x="0" y="42" width="96" height="22" fill="#0284c7"/>
+      <rect x="0" y="42" width="96" height="3" fill="#7dd3fc"/>
+      <path d="M12,42 Q20,34 26,42 Q32,37 38,42" fill="#e0f2fe" opacity="0.85"/>
+      <polygon points="26,38 78,34 84,41 30,43" fill="#f8fafc"/>
+      <polygon points="28,36 58,31 74,34 74,37 28,39" fill="#06b6d4"/>
+      <rect x="34" y="28" width="22" height="5" rx="2" fill="#0f172a"/>
+      <line x1="58" y1="31" x2="64" y2="21" stroke="#334155" stroke-width="3"/>
+      <rect x="59" y="19" width="10" height="3" rx="1" fill="#0f172a"/>
+      <rect x="74" y="31" width="5" height="3" fill="#fef08a"/>`,
+
+    veh_balloon: `
+      <rect x="0" y="0" width="96" height="64" fill="#0c4a6e"/>
+      <circle cx="20" cy="18" r="8" fill="#f8fafc" opacity="0.18"/>
+      <circle cx="78" cy="24" r="10" fill="#f8fafc" opacity="0.14"/>
+      <ellipse cx="48" cy="23" rx="19" ry="18" fill="#f43f5e"/>
+      <ellipse cx="48" cy="23" rx="11" ry="18" fill="#fbbf24"/>
+      <ellipse cx="48" cy="23" rx="4.5" ry="18" fill="#f8fafc"/>
+      <rect x="43" y="39" width="10" height="3" fill="#475569"/>
+      <ellipse cx="48" cy="44" rx="2.5" ry="3.5" fill="#f97316"/>
+      <line x1="44" y1="42" x2="43" y2="50" stroke="#cbd5e1" stroke-width="1"/>
+      <line x1="52" y1="42" x2="53" y2="50" stroke="#cbd5e1" stroke-width="1"/>
+      <rect x="41" y="49" width="14" height="10" rx="1" fill="#b45309"/>
+      <line x1="41" y1="53" x2="55" y2="53" stroke="#78350f" stroke-width="1.2"/>
+      <line x1="41" y1="56" x2="55" y2="56" stroke="#78350f" stroke-width="1.2"/>`,
+
+    veh_camper: `
+      <rect x="0" y="49" width="96" height="15" fill="#1b241d"/>
+      <rect x="46" y="13" width="12" height="4" fill="#cbd5e1"/>
+      <rect x="64" y="15" width="16" height="2" fill="#1d4ed8"/>
+      <rect x="18" y="17" width="68" height="27" rx="2" fill="#f5f0e6"/>
+      <rect x="10" y="27" width="22" height="17" rx="2" fill="#f5f0e6"/>
+      <rect x="18" y="17" width="18" height="9" rx="2" fill="#f5f0e6"/>
+      <rect x="32" y="33" width="54" height="3" fill="#ea580c"/>
+      <rect x="32" y="36" width="54" height="3" fill="#0f766e"/>
+      <rect x="40" y="19" width="38" height="3" fill="#dc2626"/>
+      <rect x="14" y="29" width="12" height="7" fill="#7dd3fc"/>
+      <rect x="46" y="24" width="18" height="8" fill="#fde68a"/>
+      <rect x="69" y="24" width="11" height="19" fill="#d6cfc2"/>
+      <rect x="72" y="26" width="5" height="6" fill="#7dd3fc"/>
+      <circle cx="24" cy="45" r="6" fill="#0f172a"/><circle cx="24" cy="45" r="2.8" fill="#cbd5e1"/>
+      <circle cx="72" cy="45" r="6" fill="#0f172a"/><circle cx="72" cy="45" r="2.8" fill="#cbd5e1"/>`,
+
+    veh_roads: `
+      <rect x="0" y="0" width="96" height="64" fill="#1e293b"/>
+      <polygon points="10,64 38,24 58,24 86,64" fill="#2d333d"/>
+      <line x1="47" y1="24" x2="47" y2="64" stroke="#facc15" stroke-width="2"/>
+      <line x1="49" y1="24" x2="49" y2="64" stroke="#facc15" stroke-width="2"/>
+      <rect x="26" y="51" width="6" height="5" fill="#f8fafc"/>
+      <rect x="36" y="51" width="6" height="5" fill="#f8fafc"/>
+      <rect x="54" y="51" width="6" height="5" fill="#f8fafc"/>
+      <rect x="64" y="51" width="6" height="5" fill="#f8fafc"/>
+      <rect x="17" y="22" width="3" height="28" fill="#94a3b8"/>
+      <polygon points="13,10 24,10 28,14 28,22 24,26 13,26 9,22 9,14" fill="#dc2626" stroke="#f8fafc" stroke-width="1.2"/>
+      <rect x="74" y="26" width="3" height="24" fill="#94a3b8"/>
+      <rect x="69" y="8" width="13" height="24" rx="2" fill="#0f172a"/>
+      <circle cx="75.5" cy="13" r="3" fill="#ef4444"/>
+      <circle cx="75.5" cy="20" r="3" fill="#facc15"/>
+      <circle cx="75.5" cy="27" r="3" fill="#22c55e"/>`,
+
+    veh_catalog: `
+      <rect x="0" y="0" width="96" height="64" fill="#18202c"/>
+      <rect x="14" y="10" width="30" height="20" rx="3" fill="#334155" stroke="#ef4444" stroke-width="1.5"/>
+      <rect x="20" y="18" width="18" height="6" rx="1" fill="#ef4444"/>
+      <rect x="24" y="14" width="10" height="4" fill="#7dd3fc"/>
+      <rect x="52" y="10" width="30" height="20" rx="3" fill="#334155" stroke="#38bdf8" stroke-width="1.5"/>
+      <circle cx="67" cy="20" r="6" fill="#0f172a"/><circle cx="67" cy="20" r="2.8" fill="#cbd5e1"/>
+      <rect x="14" y="34" width="30" height="20" rx="3" fill="#334155" stroke="#f59e0b" stroke-width="1.5"/>
+      <rect x="26" y="38" width="5" height="12" fill="#cbd5e1"/>
+      <rect x="22" y="42" width="13" height="4" fill="#f59e0b"/>
+      <rect x="52" y="34" width="30" height="20" rx="3" fill="#334155" stroke="#22c55e" stroke-width="1.5"/>
+      <rect x="58" y="40" width="18" height="9" fill="#475569"/>
+      <line x1="67" y1="40" x2="67" y2="49" stroke="#facc15" stroke-width="2"/>`,
+
+    veh_airliner: `
+      <rect x="0" y="0" width="96" height="64" fill="#0c2a44"/>
+      <rect x="0" y="50" width="96" height="14" fill="#18202c"/>
+      <polygon points="74,25 84,8 89,8 84,26" fill="#2563eb"/>
+      <rect x="18" y="24" width="64" height="15" rx="7" fill="#f8fafc"/>
+      <polygon points="10,32 22,25 22,38" fill="#f8fafc"/>
+      <rect x="16" y="28" width="8" height="4" rx="1" fill="#7dd3fc"/>
+      <rect x="18" y="33" width="64" height="2.5" fill="#2563eb"/>
+      <rect x="28" y="28" width="4" height="3" fill="#bae6fd"/>
+      <rect x="35" y="28" width="4" height="3" fill="#bae6fd"/>
+      <rect x="42" y="28" width="4" height="3" fill="#bae6fd"/>
+      <rect x="49" y="28" width="4" height="3" fill="#bae6fd"/>
+      <rect x="56" y="28" width="4" height="3" fill="#bae6fd"/>
+      <rect x="63" y="28" width="4" height="3" fill="#bae6fd"/>
+      <polygon points="38,34 62,34 54,43 42,43" fill="#cbd5e1"/>
+      <rect x="43" y="40" width="12" height="6" rx="2.5" fill="#1d4ed8"/>
+      <rect x="40" y="41" width="4" height="4" rx="1" fill="#0f172a"/>
+      <line x1="25" y1="36" x2="18" y2="50" stroke="#94a3b8" stroke-width="2"/>
+      <line x1="25" y1="36" x2="21" y2="50" stroke="#facc15" stroke-width="1.4"/>
+      <line x1="68" y1="36" x2="74" y2="50" stroke="#94a3b8" stroke-width="2"/>
+      <circle cx="18" cy="50" r="2.2" fill="#0f172a"/>
+      <circle cx="52" cy="49" r="3.0" fill="#0f172a"/>`
   };
 
   const body = scenes[tip] || scenes.ev_esyalari;
@@ -2628,6 +2827,16 @@ const VEHICLES_LISTESI = [
     ikon: "veh_ship"
   },
   {
+    ad: "Yolcu Uçağı",
+    ad_en: "Passenger Airliner",
+    kategori: "Deniz & Hava",
+    varyasyon: "14 Koltuk • Açılır Merdiven • Bagaj • 8 Renk",
+    varyasyon_en: "14 Seats • Boarding Stairs • Cargo • 8 Colors",
+    aciklama: "Dev yolcu uçağı! 13 yolcu koltuğuna dışarıdan doğrudan oturulur; pilot koltuğuna binmek için ön kapıyı (8 basamaklı yürünebilir biniş merdiveniyle birlikte) açman gerekir. Saydam eğimli kokpit ön camı, açılır alt gövde bagaj sandığı, sökülebilir çift jet motoru (veh:jet_engine) ve iniş takımları, iniş ışıkları ve kabin anonsu (Bing-Bong) içerir.",
+    aciklama_en: "Large commercial passenger jet! 13 passenger seats are directly sittable from outside; open the front door (with deployable 8-step walkable boarding stairs) to reach the pilot seat. Features a clear angled cockpit windshield, opening belly cargo chest, removable twin jet engines (veh:jet_engine) & landing gear, landing lights, and cabin chime.",
+    ikon: "veh_airliner"
+  },
+  {
     ad: "Spor Planör",
     ad_en: "Sport Glider",
     kategori: "Deniz & Hava",
@@ -2685,7 +2894,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "14 Seats • LED Sign • Rear Luggage Doors • 8 Colors",
     aciklama: "Panoramik ön camlı, LED hat tabelalı, çift tavan klimalı şehir/tur otobüsü! 13 yolcu koltuğuna dışarıdan doğrudan oturabilir, şoför kapısını açıp sürebilirsin. Far, korna, teker/koltuk/motor/plaka sök-tak ve arka bagaj deposu desteklenir.",
     aciklama_en: "Panoramic city/coach bus with amber LED destination sign and dual roof HVAC pods! Board any of the 13 passenger seats from outside, open the driver door to drive, plus full lights, horn, removable parts, and rear luggage bay.",
-    ikon: "veh_truck"
+    ikon: "veh_bus"
   },
   {
     ad: "Polis Aracı",
@@ -2695,7 +2904,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Siren & Strobe • Pushbar • Partition Cage • 8 Colors",
     aciklama: "Ön koruma barı, A-sütunu projektörleri, mahkum bölme kafesi, MDT dizüstü bilgisayarı ve kırmızı/mavi yanıp sönen çakar lambalarıyla özel polis aracı! Sol tıkla sireni aç/kapat.",
     aciklama_en: "Custom police interceptor with front pushbar, A-pillar spotlights, prisoner partition cage, MDT laptop, and alternating red/blue strobes! Left-click toggles the siren.",
-    ikon: "veh_sedan"
+    ikon: "veh_police"
   },
   {
     ad: "Ambulans",
@@ -2705,7 +2914,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Usable Stretcher • Siren & Strobe • Box Van • 8 Colors",
     aciklama: "Yüksek kutu gövdeli kurtarma ambulansı! Açılır çift arka kapı ve yan kapılar, 3B kırmızı haç amblemleri, yanıp sönen çakar/siren ve içeride uzanabileceğin gerçek ambulans sedyesi.",
     aciklama_en: "Tall box-body rescue ambulance with dual rear swing doors, 3D Red Cross emblems, alternating strobes/siren, and a real stretcher you can lie down on.",
-    ikon: "veh_truck"
+    ikon: "veh_ambulance"
   },
   {
     ad: "İtfaiye Aracı",
@@ -2715,7 +2924,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "6 Wheels • Aerial Ladder & Cannon • Siren • 8 Colors",
     aciklama: "6 tekerli cab-over çift kabin itfaiye kamyonu! Tavan merdiveni, su topu tareti, nervürlü kepenkler, pompa vanaları, çift havalı korna ve siren/çakar sistemi.",
     aciklama_en: "6-wheel cab-over double-cab fire engine with top-mounted aerial ladder, water cannon turret, ribbed roll-up shutters, brass pump valves, and siren/strobes.",
-    ikon: "veh_truck"
+    ikon: "veh_firetruck"
   },
   {
     ad: "ATV",
@@ -2725,7 +2934,17 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "4 Wheels • Off-Road Shocks • Cargo Box • 8 Colors",
     aciklama: "4× 16 kenarlı arazi tekeri, kırmızı amortisörler, ön/arka çelik raflar, açılır arka çanta deposu, sökülebilir 4 teker (kriko ile) ve motor, far ve korna.",
     aciklama_en: "Rugged quad bike with 4× 16-sided knobby tires, exposed shocks, front/rear utility racks, opening cargo box, removable wheels (with jack) and engine, lights, and horn.",
-    ikon: "veh_moto"
+    ikon: "veh_atv"
+  },
+  {
+    ad: "Karavan / Kamp Aracı",
+    ad_en: "Camper RV / Motorhome",
+    kategori: "Kara Araçları",
+    varyasyon: "Yatak • Fırın • Çalışma Masası • Sandık • 8 Renk",
+    varyasyon_en: "Bed • Furnace • Workbench • Chest • 8 Colors",
+    aciklama: "İçinde gece uyunabilen yatak, fırın (yemek pişirme & maden eritme), hızlı çalışma masası menüsü ve arka çift kapılı depo sandığı bulunan tam donanımlı hareketli ev! Yan tente, güneş paneli, tavan kliması ve sökülebilir parçalar dahil.",
+    aciklama_en: "Full mobile home RV featuring a usable bed (skips night), built-in furnace and quick crafting workbench menu, and rear double-door storage chest! Includes side awning, solar panel, roof AC, and removable parts.",
+    ikon: "veh_camper"
   },
   {
     ad: "Denizaltı",
@@ -2735,7 +2954,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Dive & Surface • Spotlight • Removable Parts • 8 Colors",
     aciklama: "Baktığın yöne doğru dalıp çıkabilen gerçek denizaltı! Açılır üst kapak, şeffaf ön kubbe ve yan lombozlar, su altı nefes/gece görüşü, sökülebilir pervane, motor ve periskop.",
     aciklama_en: "True diving submarine steering up/down along your look angle! Opening hatch, clear front dome and portholes, underwater breathing/night vision, and removable propeller, engine, and periscope.",
-    ikon: "veh_ship"
+    ikon: "veh_submarine"
   },
   {
     ad: "Jet Ski",
@@ -2745,7 +2964,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Fast Watercraft • Bow Hatch • Jet Pump • 8 Colors",
     aciklama: "Suda süzülen ve virajlarda yatan hızlı jet ski! Açılır ön kapak altında motor ve eşya bölmesi, sökülebilir jet pompası, su izi efekti, far ve korna.",
     aciklama_en: "Fast water-skimming jet ski with banking turns and wake spray! Opening bow hatch with cargo storage & removable engine, removable jet pump, headlight, and horn.",
-    ikon: "veh_ship"
+    ikon: "veh_jetski"
   },
   {
     ad: "Sıcak Hava Balonu",
@@ -2755,17 +2974,27 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Live Flame • Basket Gate • Removable Burner",
     aciklama: "Çizgili dev kubbeli, hasır sepetli sıcak hava balonu! Açılır sepet kapısı, yukarı bakınca alev yakıp yükselme, aşağı bakınca alçalma, sepet feneri, korna, sökülebilir brülör ve kubbe.",
     aciklama_en: "Giant striped hot air balloon with wicker basket and opening gate! Look up to ignite the burner and climb, look down to descend, plus basket lantern, horn, and removable burner & envelope.",
-    ikon: "veh_glider"
+    ikon: "veh_balloon"
   },
   {
-    ad: "Araç Menüsü",
-    ad_en: "Vehicle Menu",
+    ad: "Özel Trafik & Yol Blokları",
+    ad_en: "Road & Traffic Blocks",
     kategori: "Yakıt & Mekanik",
-    varyasyon: "24 Araç & Tüm Aletler Tek Menüde",
-    varyasyon_en: "All 24 Vehicles & Tools in One UI",
-    aciklama: "Eşya olarak alıp sağ tıklayarak veya /scriptevent veh:menu komutuyla tüm kara, acil durum, hava, deniz, raylı araçlara ve alet/boya/yakıt eşyalarına kategorili tek menüden ulaş.",
-    aciklama_en: "Open a categorized UI menu using the Vehicle Menu item or /scriptevent veh:menu to grab any of the 24 vehicles, tools, fuel items, and spray paints.",
-    ikon: "veh_tools"
+    varyasyon: "Geniş Yollar • 3B Tabelalar • Otomatik Lamba",
+    varyasyon_en: "Wide Roads • 3D Signs • Auto Traffic Lights",
+    aciklama: "Araç ölçekli otomatik genişleyen yol blokları (9/13/17 blok genişlik), 6 modüler çizgi/ok bloğu, hız tümseği, trafik konisi, beton kaideli 3B tabelalar (DUR, 50, Yaya Geçidi, P, Girilmez) ve 36 sn gerçekçi döngülü otomatik trafik lambası!",
+    aciklama_en: "Auto-wide car-scale road blocks (9/13/17 blocks wide), 6 modular line/arrow tiles, speed bump, traffic cone, detailed 3D signs (STOP, 50, Crosswalk, P, No Entry), and realistic 36s intersection-synced automatic traffic lights!",
+    ikon: "veh_roads"
+  },
+  {
+    ad: "Yaratıcı Envanter Grupları",
+    ad_en: "Creative Inventory Groups",
+    kategori: "Yakıt & Mekanik",
+    varyasyon: "4 Düzenli Grup • Menü Eşyası Yok",
+    varyasyon_en: "4 Organized Groups • No Menu Item",
+    aciklama: "Ekstra menü eşyasına gerek kalmadan Minecraft Yaratıcı Envanterinde Araçlar, Araç Parçaları, Araç Aletleri & Boyalar ve Yol & Trafik Blokları olarak 4 düzenli açılır grupta toplanır.",
+    aciklama_en: "No clutter menu item needed! All items are cleanly grouped right inside the Minecraft Creative Inventory under Vehicles, Vehicle Parts, Tools & Paints, and Road & Traffic Blocks.",
+    ikon: "veh_catalog"
   },
   {
     ad: "Mekanik Aletler, Boya & Plaka",
@@ -2781,9 +3010,49 @@ const VEHICLES_LISTESI = [
 
 const VEHICLES_SURUM_NOTLARI = [
   {
-    surum: "v3.2.0",
+    surum: "v3.4.0",
     tarih: "Güncel Sürüm",
     tarih_en: "Latest Release",
+    maddeler: [
+      "YENİ ARAÇ: Yolcu Uçağı (veh:airliner)! 15.6 blok uzunluğunda dev ticari jet; 8 havayolu rengi, dönen fanlı çift jet motoru ve üçlü iniş takımları.",
+      "OTOBÜS GİBİ BİNİŞ & AÇILIR MERDİVENLER: 13 yolcu koltuğuna dışarıdan doğrudan oturulur. Pilot koltuğuna binmek için ön kapı açılır; ön ve arka kapılar açıldığında sarı korkuluklu, yürünebilir 8 basamaklı biniş merdivenleri yere kadar iner.",
+      "BAGAJ & DÜZELTMELER: Alt gövdeye açılır bagaj kapağı ve 'Uçak Bagajı' sandığı eklendi. Merdiven korkulukları/destekleri, şeffaf eğimli pilot ön camı ve uçuşta burun eğim yönü (tırmanma/alçalma) düzeltildi.",
+      "YENİ PARÇA: Sökülebilir Jet Motoru (veh:jet_engine) Araç Parçaları grubuna eklendi; kalkışta kapılar, merdivenler ve bagaj otomatik kapanır.",
+      "ÖNEMLİ: Dünyalar paketin kopyasını saklar. Yenilikleri görmek için eski sürümü kaldırıp Vehicles v3.4.0 paketini etkinleştirin."
+    ],
+    maddeler_en: [
+      "NEW VEHICLE: Passenger Airliner (veh:airliner)! A massive 15.6-block commercial jet with 8 airline liveries, spinning twin turbofan engines, and tricycle landing gear.",
+      "BUS-STYLE BOARDING & DEPLOYABLE STAIRS: 13 passenger seats are directly sittable from outside. Open the front door (which deploys walkable 8-step stairs with yellow handrails down to the ground) to board the pilot seat.",
+      "CARGO HOLD & FIXES: Added an opening belly cargo door with working storage chest. Fixed stair handrail slope, opened up the clear backward-leaning cockpit windshield, and fixed nose pitch direction during climb/descent.",
+      "NEW PART: Removable Jet Engine (veh:jet_engine) added to the Vehicle Parts Creative group; doors, stairs, and cargo auto-close on takeoff acceleration.",
+      "IMPORTANT: Worlds store their own copy of the pack. Remove the older version and enable Vehicles v3.4.0 in world settings to see all updates."
+    ]
+  },
+  {
+    surum: "v3.3.0",
+    tarih: "Önceki Sürüm",
+    tarih_en: "Previous Release",
+    maddeler: [
+      "YENİ ARAÇ: Karavan / Kamp Aracı (veh:camper)! Gece uyunabilen yatak, fırın (yemek pişirme & maden eritme), hızlı çalışma masası menüsü, arka çift kapılı depo sandığı, yan tente, güneş paneli, tavan kliması ve tam sökülebilir parçalarla hareketli ev!",
+      "GENİŞLETİLMİŞ ÖZEL TRAFİK & YOL BLOKLARI: Araç ölçeğinde otomatik genişleyen yollar (Çift şerit 9, 3 şerit 13, 4 şerit 17 blok; hız tümseği 3 blok) ve 6 modüler çizgi/ok bloğu eklendi (Eğilerek tek blok konulabilir).",
+      "YENİ 3B TABELALAR & OTOMATİK TRAFİK LAMBASI: Beton kaideli, direkli ve yüksek çözünürlüklü sekizgen (DUR), daire (50, Girilmez) ve metal çerçeveli kare (Yaya Geçidi, P) 3B tabelalar. Trafik lambaları 36 sn gerçekçi döngüyle (15sn Yeşil / 3sn Sarı / 18sn Kırmızı, kavşak senkronlu) otomatik renk değiştirir!",
+      "YARATICI ENVANTER GRUPLANDIRMASI: Menü eşyası kaldırılarak tüm öğeler doğrudan Minecraft Yaratıcı Envanterinde 4 düzenli açılır grupta toplandı (Araçlar, Araç Parçaları, Araç Aletleri & Boyalar, Yol & Trafik Blokları).",
+      "SİTE GÖRSELLERİ: Katalogdaki her araç ve sistem için birbirinden tamamen farklı özel SVG görseller eklendi.",
+      "ÖNEMLİ: Dünyalar paketin kopyasını saklar. Yenilikleri görmek için eski sürümü kaldırıp Vehicles v3.3.0 paketini etkinleştirin."
+    ],
+    maddeler_en: [
+      "NEW VEHICLE: Camper RV / Motorhome (veh:camper)! Mobile home with usable bed (skips night), built-in furnace & quick crafting workbench menu, rear double-door chest, side awning, solar panel, roof AC, and full removable parts.",
+      "AUTO-WIDE ROAD & TRAFFIC BLOCKS: Placing a road block lays full car-scale roads (9/13/17 blocks wide; 3-block speed bumps) with 6 modular line/arrow tiles (sneak to place single 1x1 blocks).",
+      "UPGRADED 3D SIGNS & AUTO TRAFFIC LIGHTS: High-res concrete-base 3D octagonal (STOP), circular (50, No Entry), and framed square (Crosswalk, P) signs. Traffic lights automatically cycle with realistic 36s intersection-synced timing (15s Green / 3s Yellow / 18s Red)!",
+      "CREATIVE INVENTORY GROUPS: Removed the clutter menu item and organized everything natively inside Minecraft's Creative Inventory under 4 collapsible groups (Vehicles, Vehicle Parts, Tools & Paints, Road & Traffic Blocks).",
+      "SITE VISUALS: Every vehicle and system card in the catalog now has its own unique custom SVG artwork.",
+      "IMPORTANT: Worlds store their own copy of the pack. Remove the older version and enable Vehicles v3.3.0 in world settings to see all updates."
+    ]
+  },
+  {
+    surum: "v3.2.0",
+    tarih: "Önceki Sürüm",
+    tarih_en: "Previous Release",
     maddeler: [
       "YENİ ARAÇ MENÜSÜ (veh:vehicle_menu & /scriptevent veh:menu): 24 aracın tamamı, aletler, yakıt ekipmanları ve 8 renk boya spreyi tek kategorili menüde toplandı.",
       "8 YENİ ÖZGÜN ARAÇ EKLENDİ: Denizaltı, Polis Aracı, Ambulans (sedyeye yatma özellikli!), İtfaiye Aracı (6 teker, merdiven & su topu), Otobüs (13 dışarıdan oturulabilir yolcu koltuğu + kapılı şoför), ATV, Sıcak Hava Balonu ve Jet Ski.",
