@@ -16,7 +16,7 @@ const BOSS_INDIRME_YOLU = `indir/${BOSS_INDIRME_DOSYA_ADI}`;
 const BOSS_INDIRME_ZIP_ADI = `Boss_v${BOSS_SURUM}.zip`;
 const BOSS_INDIRME_ZIP_YOLU = `indir/${BOSS_INDIRME_ZIP_ADI}`;
 
-const VEHICLES_SURUM = "3.4.0";
+const VEHICLES_SURUM = "3.4.1";
 const VEHICLES_DOSYA_BOYUTU = "0.75 MB";
 const VEHICLES_INDIRME_DOSYA_ADI = `Vehicles_v${VEHICLES_SURUM}.mcaddon`;
 const VEHICLES_INDIRME_YOLU = `indir/${VEHICLES_INDIRME_DOSYA_ADI}`;
@@ -3010,9 +3010,26 @@ const VEHICLES_LISTESI = [
 
 const VEHICLES_SURUM_NOTLARI = [
   {
-    surum: "v3.4.0",
+    surum: "v3.4.1",
     tarih: "Güncel Sürüm",
     tarih_en: "Latest Release",
+    maddeler: [
+      "SUYA YERLEŞTİRME DÜZELTİLDİ: main.js itemUse olayında sehven kalmış bir blok kontrolü kaldırıldı; artık gemi, denizaltı ve jet ski doğrudan suya sağ tıklanarak sorunsuz yerleştiriliyor.",
+      "UÇAK SAĞ/SOL YATIŞ & DÖNÜŞ YÖNÜ DÜZELTİLDİ: Yolcu uçağının havada yatış (roll) ve dönüş fiziği planörle aynı doğru yöne getirildi; yerde geri giderken direksiyon yönü düzeltildi.",
+      "EĞİM AÇILARI YUMUŞATILDI: Bakarak yükseltilen tüm araçların (Yolcu Uçağı ±15°, Planör -18°..+22°, Helikopter -18°..+20°, Denizaltı ±20°) aşırı dikleşme sorunu giderildi.",
+      "ÖNEMLİ: Dünyalar paketin kopyasını saklar. Düzeltmeleri görmek için eski sürümü kaldırıp Vehicles v3.4.1 paketini etkinleştirin."
+    ],
+    maddeler_en: [
+      "FIXED WATER PLACEMENT: Removed a stray block reference inside itemUse in main.js so ships, submarines, and jet skis spawn on water reliably again.",
+      "FIXED AIRLINER BANKING & STEERING: Aligned airliner roll/turn physics with the glider's correct left/right direction and fixed reverse ground steering.",
+      "SOFTENED PITCH ANGLES: Reduced overly steep look-to-climb pitch angles across Airliner (±15°), Glider (-18°..+22°), Helicopter (-18°..+20°), and Submarine (±20°).",
+      "IMPORTANT: Worlds store their own copy of the pack. Remove the older version and enable Vehicles v3.4.1 in world settings to apply all fixes."
+    ]
+  },
+  {
+    surum: "v3.4.0",
+    tarih: "Önceki Sürüm",
+    tarih_en: "Previous Release",
     maddeler: [
       "YENİ ARAÇ: Yolcu Uçağı (veh:airliner)! 15.6 blok uzunluğunda dev ticari jet; 8 havayolu rengi, dönen fanlı çift jet motoru ve üçlü iniş takımları.",
       "OTOBÜS GİBİ BİNİŞ & AÇILIR MERDİVENLER: 13 yolcu koltuğuna dışarıdan doğrudan oturulur. Pilot koltuğuna binmek için ön kapı açılır; ön ve arka kapılar açıldığında sarı korkuluklu, yürünebilir 8 basamaklı biniş merdivenleri yere kadar iner.",
