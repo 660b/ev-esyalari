@@ -23,6 +23,13 @@ const VEHICLES_INDIRME_YOLU = `indir/${VEHICLES_INDIRME_DOSYA_ADI}`;
 const VEHICLES_INDIRME_ZIP_ADI = `Vehicles_v${VEHICLES_SURUM}.zip`;
 const VEHICLES_INDIRME_ZIP_YOLU = `indir/${VEHICLES_INDIRME_ZIP_ADI}`;
 
+const NPC_SURUM = "1.3.0";
+const NPC_DOSYA_BOYUTU = "185 KB";
+const NPC_INDIRME_DOSYA_ADI = `NPC_v${NPC_SURUM}.mcaddon`;
+const NPC_INDIRME_YOLU = `indir/${NPC_INDIRME_DOSYA_ADI}`;
+const NPC_INDIRME_ZIP_ADI = `NPC_v${NPC_SURUM}.zip`;
+const NPC_INDIRME_ZIP_YOLU = `indir/${NPC_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -55,7 +62,7 @@ const UI_TEXT = {
     home_cta_about: "SRYC Hakkında",
     addons_heading: "Eklentiler",
     addons_sub: "İncelemek ve indirmek istediğin eklenti kartına tıkla.",
-    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles)",
+    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC)",
     addons_empty: "Aramanıza uygun eklenti bulunamadı.",
     addons_live_badge: (n) => `${n} Yayında`,
     addon_open_cta: "Eklenti Sayfasına Git & İndir →",
@@ -151,6 +158,26 @@ const UI_TEXT = {
     veh_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Vehicles v3</em> paketini etkinleştir. Resource Pack otomatik bağlanır.",
     veh_step_4_title: "Araçları Yerleştir ve Sür",
     veh_step_4_desc: "Yaratıcı envanterden araç yerleştirme eşyalarını al, aracına sağ tıkla ve verilen özel anahtarla motoru çalıştırıp sürüşe başla.",
+    footer_npc_brand: "SRYC — NPC Add-On",
+    title_npc: "NPC Add-On — SRYC",
+    nav_npc_catalog: "NPC & Sistemler",
+    addon_npc_name: "NPC",
+    npc_title: "NPC Add-On",
+    npc_desc: "Minecraft Bedrock dünyalarına 10 farklı NPC karakteri, 100 meslek ve karakter skini (isme göre arama ile!), doktor-polis-itfaiyeci-aşçı-çiftçi-demirci için gerçek meslek yapay zekası, diyalog, dükkan, görev, Komutan Asası ile çoklu manga kontrolü ve Sinematik Sahne Yönetmeni ekleyen kapsamlı NPC eklentisi!",
+    npc_hero_badge: `${OYUN_SURUMU} • v${NPC_SURUM} • Windows & Mobil • Ücretsiz`,
+    npc_btn_download: `Ücretsiz İndir .mcaddon (v${NPC_SURUM})`,
+    npc_btn_download_zip: `ZIP İndir (v${NPC_SURUM})`,
+    npc_downloading: `${NPC_INDIRME_DOSYA_ADI} indiriliyor...`,
+    npc_downloading_zip: `${NPC_INDIRME_ZIP_ADI} indiriliyor...`,
+    npc_cta_list: "Tüm Özellikleri İncele",
+    npc_featured_sub: "NPC Add-On'unu diğer tüm eklentilerden ayıran temel sistemler.",
+    npc_catalog_heading: "NPC & Sistem Kataloğu",
+    npc_catalog_sub: "Paketteki 10 NPC karakteri, 100 skin kategorisi, gerçek meslek yapay zekaları ve yönetim sistemleri.",
+    npc_badge_all: (n) => `${n} Özellik & Sistem`,
+    npc_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${NPC_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
+    npc_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>NPC Eklentisi</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
+    npc_step_4_title: "NPC'leri Çağır ve Yönet",
+    npc_step_4_desc: "Yaratıcı envanterdeki <strong>NPC Oluştur</strong> yumurtalarını kullan, NPC'ye sağ tıklayıp menüyü aç ve <strong>Komutan Asası</strong> ile mangaları yönet.",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -175,7 +202,7 @@ const UI_TEXT = {
     home_cta_about: "About SRYC",
     addons_heading: "Add-Ons",
     addons_sub: "Click any add-on card to open its page and download.",
-    search_addon_ph: "Search add-ons... (e.g. Home Furniture, Boss, Vehicles)",
+    search_addon_ph: "Search add-ons... (e.g. Home Furniture, Boss, Vehicles, NPC)",
     addons_empty: "No add-ons matched your search.",
     addons_live_badge: (n) => `${n} Live`,
     addon_open_cta: "Open Add-On Page & Download →",
@@ -271,6 +298,26 @@ const UI_TEXT = {
     veh_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Vehicles v3</em>. The Resource Pack links automatically.",
     veh_step_4_title: "Spawn & Drive Vehicles",
     veh_step_4_desc: "Grab vehicle spawners from the Creative Inventory, place your vehicle, and use the matching car key to start the engine and drive.",
+    footer_npc_brand: "SRYC — NPC Add-On",
+    title_npc: "NPC Add-On — SRYC",
+    nav_npc_catalog: "NPCs & Systems",
+    addon_npc_name: "NPC",
+    npc_title: "NPC Add-On",
+    npc_desc: "A comprehensive Minecraft Bedrock NPC Add-On featuring 10 NPC characters, 100 profession & character skins with live search, real Profession AI (Medic, Guard, Firefighter, Chef, Farmer, Blacksmith), Dialogue, Shops, Quests, Squad Commander Staff, and a Cinematic Scene Director!",
+    npc_hero_badge: `${OYUN_SURUMU} • v${NPC_SURUM} • Windows & Mobile • Free`,
+    npc_btn_download: `Free Download .mcaddon (v${NPC_SURUM})`,
+    npc_btn_download_zip: `Download ZIP (v${NPC_SURUM})`,
+    npc_downloading: `Downloading ${NPC_INDIRME_DOSYA_ADI}...`,
+    npc_downloading_zip: `Downloading ${NPC_INDIRME_ZIP_ADI}...`,
+    npc_cta_list: "Explore All Features",
+    npc_featured_sub: "Standout systems that set NPC Add-On apart from every other pack.",
+    npc_catalog_heading: "NPC & Systems Catalog",
+    npc_catalog_sub: "All 10 NPC characters, 100 skin categories, real profession AIs, and management tools.",
+    npc_badge_all: (n) => `${n} Features & Systems`,
+    npc_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${NPC_INDIRME_DOSYA_ADI}</code>.`,
+    npc_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>NPC Eklentisi</em>. The Resource Pack links automatically.",
+    npc_step_4_title: "Spawn & Command NPCs",
+    npc_step_4_desc: "Use the <strong>NPC Spawn Eggs</strong> in Creative Inventory, right-click any NPC to open its menu, and use the <strong>Commander Staff</strong> to lead squads.",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -342,6 +389,21 @@ const EKLENTILER = [
     aciklama_en: "26 land, sea, air, and rail vehicles with removable engines, wheels, and seats! Includes Passenger Airliner (boarding stairs & cargo hold), Camper RV (bed, furnace, workbench), auto-wide road & traffic light blocks, 3D signs, fuel stations, and 8 paint colors.",
     gorsel: "assets/ekran/veh_showcase.jpg",
     ikon: "vehicles"
+  },
+  {
+    ad: "NPC",
+    ad_en: "NPC",
+    sayfa: "npc.html",
+    surum: `v${NPC_SURUM}`,
+    surum_en: `v${NPC_SURUM}`,
+    oyunSurumu: OYUN_SURUMU,
+    etiket: "100 Skin • Meslek AI • Komutan Asası • Sahne Yönetmeni",
+    etiket_en: "100 Skins • Profession AI • Squad Staff • Scene Director",
+    durum: "yayinda",
+    aciklama: "10 farklı NPC karakteri, 100 meslek/karakter skini ve canlı arama! Doktor, polis, itfaiyeci, aşçı, çiftçi ve demirci için gerçek yapay zeka; diyalog, dükkan, görev, ekipman giydirme, devriye rotası, Komutan Asası ile çoklu manga kontrolü ve Sinematik Sahne Yönetmeni.",
+    aciklama_en: "10 NPC types, 100 profession & character skins with live search! Real AI for Medics, Guards, Firefighters, Chefs, Farmers & Blacksmiths; plus Dialogue, Shops, Quests, Armor/Equipment, Patrol Routes, Squad Commander Staff, and Cinematic Scene Director.",
+    gorsel: "assets/ekran/npc_showcase.png",
+    ikon: "npc"
   },
   {
     ad: "Yeni SRYC Eklentileri",
@@ -1816,7 +1878,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : t("title_ev")));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : t("title_ev"))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -2215,6 +2277,10 @@ function renderAll() {
   }
   if (page === "vehicles") {
     renderVehiclesPage();
+    return;
+  }
+  if (page === "npc") {
+    renderNpcPage();
     return;
   }
   setupDownloadSection();
@@ -3382,6 +3448,343 @@ function renderVehiclesPage() {
   const faqList = document.getElementById("veh-faq-list");
   if (faqList) {
     faqList.innerHTML = VEHICLES_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+
+// ============================================================
+// NPC Sayfası (Öne Çıkanlar + Katalog + Sürüm Notları + SSS)
+// ============================================================
+const NPC_ONE_CIKANLAR = [
+  {
+    ad: "100 Meslek & Karakter Skini + Arama",
+    ad_en: "100 Profession & Character Skins + Search",
+    aciklama: "Özel Skin NPC içinde 10 kategoride 100 farklı 64x64 skin! Türkçe karakter duyarsız arama butonuyla doktor, polis, şövalye, robot, aşçı gibi skinleri saniyeler içinde bul ve uygula.",
+    aciklama_en: "100 handcrafted 64x64 skins across 10 categories inside the Custom Skin NPC, complete with instant keyword search.",
+    gorsel: "assets/ekran/npc_showcase.png"
+  },
+  {
+    ad: "Mesleğe Özel Gerçek Yapay Zeka",
+    ad_en: "Real Profession AI Behaviors",
+    aciklama: "Skinler sadece kozmetik değil! Doktor yaralıları iyileştirir, Polis/Şövalye düdükle yardıma koşar, İtfaiyeci yangın söndürür, Aşçı sıcak yemek verir, Çiftçi ekin biçer/eker, Demirci zırh & alet tamir eder.",
+    aciklama_en: "Skins aren't just cosmetic! Medics heal, Guards rush to rescue with a whistle, Firefighters put out fires, Chefs serve hot meals, Farmers harvest & replant crops, and Blacksmiths repair tools & armor.",
+    gorsel: ""
+  },
+  {
+    ad: "Komutan Asası — Çoklu Manga Kontrolü",
+    ad_en: "Commander Staff — Multi-NPC Squad Control",
+    aciklama: "Tek eşyayla 8 NPC'ye kadar manga kur! Hepsine aynı anda 'Beni Takip Et', 'Hattı Tut (Savunma Dizilişi)', 'Şuraya Saldır / Hücum' veya 'Tüm Sahneleri Başlat' emri ver.",
+    aciklama_en: "Link up to 8 NPCs into one squad with a single staff! Command Follow, Hold the Line (formation), Charge Target, Squad Pose, or Start All Scenes at once.",
+    gorsel: ""
+  },
+  {
+    ad: "Sahne / Sinematik Yönetmeni",
+    ad_en: "Cinematic Scene Director",
+    aciklama: "YouTuber ve harita yapımcıları için 12 adımlık aksiyon zinciri: '1. Kapıya yürü → 2. 3 saniye bekle → 3. Konuş → 4. El salla → 5. Efekt çal'. Tek tuşla veya döngüde oynat!",
+    aciklama_en: "Built for YouTubers & map makers: chain up to 12 actions (Walk, Wait, Speak, Pose, Look, Particles/Sound) and play on demand or in a continuous loop.",
+    gorsel: ""
+  }
+];
+
+const NPC_LISTESI = [
+  {
+    ad: "10 Farklı NPC Karakteri",
+    ad_en: "10 Distinct NPC Characters",
+    kategori: "Karakterler",
+    kategori_en: "Characters",
+    varyasyon: "Erkek 1-3, Kadın 1-2, Köylü, Steve, Alex, Zombi, Özel Skin",
+    varyasyon_en: "Male 1-3, Female 1-2, Villager, Steve, Alex, Zombie, Custom",
+    aciklama: "Her biri kendi Yaratıcı Envanter yumurtasına sahip 10 NPC! İnce kollu (Alex/Kadın) ve standart modeller, güneşten yanmayan dost Zombi NPC ve 100 skinli Özel Skin NPC.",
+    aciklama_en: "10 spawnable NPCs with dedicated Creative spawn eggs, slim & classic humanoid models, sun-safe friendly Zombie NPC, and the 100-skin Custom NPC.",
+    gorsel: "assets/ekran/npc_showcase.png"
+  },
+  {
+    ad: "Doktor & İtfaiyeci & Aşçı & Çiftçi & Demirci & Polis AI",
+    ad_en: "6 Live Profession AIs",
+    kategori: "Meslek Yapay Zekası",
+    kategori_en: "Profession AI",
+    varyasyon: "6 Gerçek Meslek",
+    varyasyon_en: "6 Real Professions",
+    aciklama: "Özel Skin NPC'de meslek skini seçtiğinde otomatik aktifleşir veya tüm 10 NPC'de menüden manuel açılabilir. İyileştirme, yangın söndürme, yemek ikramı, hasat/ekim, tamir ve koruma!",
+    aciklama_en: "Auto-activates when picking matching profession skins or manually assignable on all 10 NPCs: healing, firefighting, cooking, farming, blacksmith repair, and guard rescue.",
+    gorsel: ""
+  },
+  {
+    ad: "Komutan Asası (Manga Sistemi)",
+    ad_en: "Commander Staff (Squad System)",
+    kategori: "Komuta",
+    kategori_en: "Command",
+    varyasyon: "8 NPC'ye Kadar",
+    varyasyon_en: "Up to 8 NPCs",
+    aciklama: "NPC'ye sağ tıkla mangaya ekle/çıkar; havaya sağ tıkla komut menüsünü aç; Shift + bloğa sağ tıkla anında hızlı hücum emri ver!",
+    aciklama_en: "Right-click NPCs to add/remove from squad; right-click air/block for command menu; Shift + right-click a block for an instant charge order!",
+    gorsel: ""
+  },
+  {
+    ad: "Sahne / Sinematik Yönetmeni",
+    ad_en: "Cinematic Scene Director",
+    kategori: "Sinematik",
+    kategori_en: "Cinematic",
+    varyasyon: "12 Adım + Döngü",
+    varyasyon_en: "12 Steps + Loop",
+    aciklama: "Yürü, Bekle, Konuş, Poz Yap, Yöne Bak ve Efekt/Ses adımlarını sıraya diz. Tek NPC'de veya Komutan Asası ile tüm mangada eşzamanlı başlat!",
+    aciklama_en: "Sequence Walk, Wait, Say, Pose, Look, and FX/Sound steps. Trigger per NPC or synchronize an entire squad via the Commander Staff!",
+    gorsel: ""
+  },
+  {
+    ad: "Diyalog, Dükkan & Görev (Quest) Sistemi",
+    ad_en: "Dialogue, Shop & Quest Systems",
+    kategori: "RPG Sistemleri",
+    kategori_en: "RPG Systems",
+    varyasyon: "Çoktan Seçmeli + 10 Takas + Av/Toplama",
+    varyasyon_en: "Choices + 10 Trades + Collect/Kill Quests",
+    aciklama: "Karşılama metni + 4 konuşma seçeneği, 10 adede kadar özel eşya takası ve Eşya Getir / Canavar Öldür görevleri (otomatik sayaç ve ödül teslimi).",
+    aciklama_en: "Custom greetings + 4 dialogue choices, up to 10 custom item trades, and Collect or Kill quests with automatic progress tracking and rewards.",
+    gorsel: ""
+  },
+  {
+    ad: "Saldırganlık Modları (5 Mod)",
+    ad_en: "Aggression Modes (5 Modes)",
+    kategori: "Savaş",
+    kategori_en: "Combat",
+    varyasyon: "Köylü / Zombi Domuz Adam / Zombi",
+    varyasyon_en: "Passive / Neutral / Hostile",
+    aciklama: "Pasif (Köylü gibi), Tarafsız (Zombi Domuz Adam gibi vurulunca karşılık verir), Saldırgan Oyunculara, Saldırgan Canavarlara (Koruma) veya Herkese!",
+    aciklama_en: "Passive (Villager), Neutral (Zombified Piglin retaliation), Hostile to Players, Hostile to Monsters (Guard), or Hostile to All.",
+    gorsel: ""
+  },
+  {
+    ad: "Konum Gösterici & Devriye Rotası",
+    ad_en: "Location Marker & Patrol Routes",
+    kategori: "Hareket",
+    kategori_en: "Movement",
+    varyasyon: "Tek Nokta veya 2–6 Nokta Devriye",
+    varyasyon_en: "Single Point or 2–6 Waypoint Patrol",
+    aciklama: "Beni Takip Et, Rastgele Dolaş, Sabit Kal, Konum Gösterici ile istediğin noktaya yürütme veya 2–6 noktalı sürekli muhafız devriyesi.",
+    aciklama_en: "Follow Me, Wander Randomly, Stay Still, send to any marked coordinate via Location Marker, or set a 2–6 point continuous patrol route.",
+    gorsel: ""
+  },
+  {
+    ad: "Ekipman & Zırh Giydirme + Pozlar",
+    ad_en: "Equipment, Armor & 7 Poses",
+    kategori: "Özelleştirme",
+    kategori_en: "Customization",
+    varyasyon: "6 Slot + 7 Animasyon Pozu",
+    varyasyon_en: "6 Slots + 7 Animated Poses",
+    aciklama: "Sağ el, sol el, kask, göğüslük, pantolon ve bot giydir (görünür attachable destekli). Oturma, El Sallama, Uyuma, Dans, Selam ve Savaş Duruşu pozları!",
+    aciklama_en: "Equip mainhand, offhand, and full armor visibly on the NPC. Choose from Sitting, Waving, Sleeping, Dancing, Saluting, and Combat Stance poses!",
+    gorsel: ""
+  },
+  {
+    ad: "Can, Boyut, Hasar, Hız & Yönetim Araçları",
+    ad_en: "Stats, Scale & Admin Tools",
+    kategori: "Yönetim",
+    kategori_en: "Admin",
+    varyasyon: "Kilitle • Klonla • Sil • Ölümsüzlük",
+    varyasyon_en: "Lock • Clone • Delete • Invulnerable",
+    aciklama: "20–500 Can, 3–20 Hasar, 5 Boyut (Çok Küçük → Dev), 4 Hız, Ölümsüzlük kilidi, tüm ayarlarla tek tık Klonlama ve Oyuncu Modu kilidi (Shift + Sağ Tık ile düzenleme).",
+    aciklama_en: "20–500 HP, 3–20 Attack, 5 Scales (Tiny to Giant), 4 Speeds, Invulnerability toggle, full-settings Clone, and Player Mode Lock (Shift + Right-Click to edit).",
+    gorsel: ""
+  }
+];
+
+const NPC_SURUM_NOTLARI = [
+  {
+    surum: "v1.3.0",
+    tarih: "24 Aralık 2026",
+    tarih_en: "December 24, 2026",
+    maddeler: [
+      "Takım / Manga Komutanı Sistemi (Komutan Asası): Tek eşyayla 8 NPC'ye kadar manga kurma, Beni Takip Et, Hattı Tut (savunma hattı dizilişi), Hücum Et ve Shift + Sağ Tık hızlı saldırı emri eklendi.",
+      "Sahne / Sinematik Yönetmeni eklendi: 12 adımlı aksiyon zinciri (Yürü, Bekle, Konuş, Poz, Bak, Efekt), Döngü modu ve Komutan Asası ile tüm manganın sahnelerini eşzamanlı başlatma!"
+    ],
+    maddeler_en: [
+      "Added Squad Commander System (Commander Staff): link up to 8 NPCs, issue Follow, Hold the Line (formation), Charge, Squad Poses, and Shift + Right-Click instant charge.",
+      "Added Cinematic Scene Director: chain up to 12 actions (Walk, Wait, Say, Pose, Look, FX), Loop mode, and synchronized multi-NPC scene playback via Commander Staff!"
+    ]
+  },
+  {
+    surum: "v1.2.0",
+    tarih: "21 Aralık 2026",
+    tarih_en: "December 21, 2026",
+    maddeler: [
+      "Mesleğe Özel Gerçek Yapay Zeka eklendi: Doktor/Hemşire iyileştirir, Polis/Asker/Şövalye düdükle yardıma koşar, İtfaiyeci yangın söndürür ve ateş direnci verir, Aşçı yemek ikram eder, Çiftçi ekin biçip yeniden eker, Demirci alet/zırh tamir eder."
+    ],
+    maddeler_en: [
+      "Added 6 Real Profession AIs: Medic heals, Guard rushes with alert whistle, Firefighter puts out fires & grants Fire Resistance, Chef serves meals, Farmer harvests & replants crops, Blacksmith repairs tools & armor."
+    ]
+  },
+  {
+    surum: "v1.1.0",
+    tarih: "21 Aralık 2026",
+    tarih_en: "December 21, 2026",
+    maddeler: [
+      "Diyalog & Konuşma, Dükkan/Ticaret, Basit Görev (Eşya Getir / Canavar Öldür), Ekipman & Zırh Giydirme, 2–6 Noktalı Devriye Rotası, Can/Boyut/Hasar/Hız/Ölümsüzlük, 7 Poz ve Kilitle/Klonla/Sil yönetim araçları eklendi."
+    ],
+    maddeler_en: [
+      "Added Dialogue, Shop/Trading, Quests (Collect & Kill), Visible Armor & Equipment, 2–6 Point Patrol Routes, HP/Scale/Damage/Speed/Invulnerability, 7 Poses, and Lock/Clone/Delete tools."
+    ]
+  },
+  {
+    surum: "v1.0.0 – v1.0.3",
+    tarih: "21 Aralık 2026",
+    tarih_en: "December 21, 2026",
+    maddeler: [
+      "10 NPC karakteri, 100 meslek & karakter skini + Türkçe aramalı skin galerisi, Konum Gösterici, Hediye Ver, İsim Düzenleme/Gizleme ve 5 Saldırganlık Modu eklendi."
+    ],
+    maddeler_en: [
+      "Initial release with 10 NPC characters, 100 skins with live search gallery, Location Marker, Gifting, Name editing/visibility, and 5 Aggression Modes."
+    ]
+  }
+];
+
+const NPC_SSS = [
+  {
+    soru: "100 skin nereden seçiliyor?",
+    soru_en: "Where do I select the 100 skins?",
+    cevap: "Yaratıcı envanterden <strong>NPC Oluştur: Özel Skin</strong> yumurtasıyla bir NPC koyup sağ tıkladığında menünün üstünde <strong>Skin Değiştir (100 Skin &amp; Ara)</strong> butonu çıkar. İstersen kategorilerden seçebilir, istersen <strong>İsme Göre Ara</strong> ile anında filtreleyebilirsin.",
+    cevap_en: "Spawn the <strong>Custom Skin NPC</strong> from the Creative Inventory and right-click it to find <strong>Change Skin (100 Skins &amp; Search)</strong> right at the top of the menu."
+  },
+  {
+    soru: "NPC'yi Oyuncu Moduna kilitledim, tekrar nasıl düzenlerim?",
+    soru_en: "I locked an NPC in Player Mode — how do I edit it again?",
+    cevap: "NPC'nin sahibiysen <strong>Eğilerek (Shift / Sneak) + Sağ Tık</strong> yaptığında Düzenleyici Menüsü tekrar açılır. Normal oyuncular sadece Diyalog, Dükkan, Görev, Tamir ve Hediye ekranını görür.",
+    cevap_en: "As the NPC's owner, hold <strong>Sneak (Shift) + Right-Click</strong> to reopen the full Editor Menu. Regular players will only see Dialogue, Shop, Quest, Repair, and Gift."
+  },
+  {
+    soru: "Komutan Asası ile kaç NPC yönetebilirim?",
+    soru_en: "How many NPCs can I control with the Commander Staff?",
+    cevap: "Tek bir Komutan Asası ile aynı anda <strong>8 NPC</strong>'ye kadar manga kurabilir; hepsine tek tıkla takip, savunma hattı, hücum, ortak poz veya eşzamanlı sinematik sahne emri verebilirsin.",
+    cevap_en: "You can link up to <strong>8 NPCs</strong> to your squad with one Commander Staff and issue simultaneous Follow, Hold Line, Charge, Squad Pose, or Start All Scenes commands."
+  },
+  {
+    soru: "Deneysel (Experimental) ayarları açmam gerekir mi?",
+    soru_en: "Do I need Experimental toggles enabled?",
+    cevap: "Hayır! Eklenti tamamen güncel kararlı Minecraft Bedrock 26.65 Script API (<code>@minecraft/server 2.11.0</code>) ile çalışır; ekstra deneysel ayar gerektirmez.",
+    cevap_en: "No! The add-on runs on stable Minecraft Bedrock 26.65 Script APIs (<code>@minecraft/server 2.11.0</code>) with no experimental toggles required."
+  }
+];
+
+let npcDownloadBound = false;
+
+function renderNpcPage() {
+  const btn = document.getElementById("npc-download-btn");
+  const btnText = document.getElementById("npc-download-btn-text");
+  const zipBtn = document.getElementById("npc-download-zip-btn");
+  const zipBtnText = document.getElementById("npc-download-zip-btn-text");
+  const metaVersion = document.getElementById("npc-meta-version");
+  const metaSize = document.getElementById("npc-meta-size");
+  const metaGame = document.getElementById("npc-meta-game");
+  const heroBadge = document.getElementById("npc-hero-badge");
+  const note = document.getElementById("npc-download-note");
+
+  if (btn) {
+    btn.setAttribute("href", NPC_INDIRME_YOLU);
+    btn.setAttribute("download", NPC_INDIRME_DOSYA_ADI);
+  }
+  if (zipBtn) {
+    zipBtn.setAttribute("href", NPC_INDIRME_ZIP_YOLU);
+    zipBtn.setAttribute("download", NPC_INDIRME_ZIP_ADI);
+  }
+  if (!npcDownloadBound) {
+    npcDownloadBound = true;
+    if (btn) btn.addEventListener("click", () => { if (note) note.textContent = t("npc_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("npc_downloading_zip"); });
+  }
+  if (btnText) btnText.textContent = t("npc_btn_download");
+  if (zipBtnText) zipBtnText.textContent = t("npc_btn_download_zip");
+  if (metaVersion) metaVersion.textContent = `v${NPC_SURUM}`;
+  if (metaSize) metaSize.textContent = NPC_DOSYA_BOYUTU;
+  if (metaGame) metaGame.textContent = OYUN_SURUMU;
+  if (heroBadge) heroBadge.textContent = t("npc_hero_badge");
+
+  const featGrid = document.getElementById("npc-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = NPC_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      const mediaHtml = item.gorsel
+        ? `<img src="${item.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
+        : `<div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div>`;
+      return `
+        <article class="featured-card">
+          <div class="featured-media">${mediaHtml}</div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const countBadge = document.getElementById("npc-count-badge");
+  if (countBadge) countBadge.textContent = t("npc_badge_all")(NPC_LISTESI.length);
+
+  const itemsGrid = document.getElementById("npc-items-grid");
+  if (itemsGrid) {
+    itemsGrid.innerHTML = NPC_LISTESI.map((b) => {
+      const ad = pickLang(b, "ad");
+      const kat = pickLang(b, "kategori");
+      const varyasyon = pickLang(b, "varyasyon");
+      const aciklama = pickLang(b, "aciklama");
+      const mediaHtml = b.gorsel
+        ? `<img src="${b.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
+        : `<div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div>`;
+      return `
+        <article class="item-card">
+          <div class="item-media">${mediaHtml}</div>
+          <div class="item-body">
+            <div class="item-meta-row">
+              <span class="item-cat-label">${kat}</span>
+              ${varyasyon ? `<span class="item-var-label">${varyasyon}</span>` : ""}
+            </div>
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const chList = document.getElementById("npc-changelog-list");
+  if (chList) {
+    chList.innerHTML = NPC_SURUM_NOTLARI.map((kayit) => {
+      const tarih = pickLang(kayit, "tarih");
+      const maddeler = pickLang(kayit, "maddeler");
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${kayit.surum}</span>
+            <span class="changelog-date">${tarih}</span>
+          </div>
+          <ul class="changelog-items">
+            ${maddeler.map((m) => `<li>${m}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("npc-faq-list");
+  if (faqList) {
+    faqList.innerHTML = NPC_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>
