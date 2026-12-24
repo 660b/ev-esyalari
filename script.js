@@ -340,7 +340,7 @@ const EKLENTILER = [
     durum: "yayinda",
     aciklama: "Motor, tekerlek ve koltuğu sökülüp takılabilen 26 kara, deniz, hava ve raylı araç! Merdivenli & bagajlı Yolcu Uçağı, Karavan (yatak, fırın, çalışma masası), geniş yol & otomatik trafik lambası blokları, 3B tabelalar, benzin istasyonu ve 8 renk boya.",
     aciklama_en: "26 land, sea, air, and rail vehicles with removable engines, wheels, and seats! Includes Passenger Airliner (boarding stairs & cargo hold), Camper RV (bed, furnace, workbench), auto-wide road & traffic light blocks, 3D signs, fuel stations, and 8 paint colors.",
-    gorsel: "",
+    gorsel: "assets/ekran/veh_showcase.jpg",
     ikon: "vehicles"
   },
   {
@@ -2720,7 +2720,7 @@ const VEHICLES_ONE_CIKANLAR = [
     ad_en: "Land, Sea, Air & Rail Fleet",
     aciklama: "Arabalar, konteyner tırı, tank, formula, motosiklet, bisiklet, scooter, uçabilen planör, helikopter, tren vagonları, teleferik ve güvertesinde yürünüp gezilebilen yolcu gemisi.",
     aciklama_en: "Cars, container truck, tank, formula racer, motorcycle, bicycle, scooter, flyable glider, helicopter, linked train cars, cable car, and a walkable passenger ship.",
-    gorsel: "",
+    gorsel: "assets/ekran/veh_showcase.jpg",
     ikon: "vehicles"
   }
 ];
@@ -2734,6 +2734,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "4 Seats • Trunk • 8 Colors",
     aciklama: "4 açılır kapı, açılır kaput ve bagaj deposu, çalışan hız/yakıt kadranları, farlar, özel anahtar, plaka ve sökülebilir tekerlek/koltuk/motor.",
     aciklama_en: "4 opening doors, hood and working trunk storage, live dashboard gauges, headlights, unique car key, custom plate, and removable wheels/seats/engine.",
+    gorsel: "assets/ekran/veh_sedan.jpg",
     ikon: "veh_sedan"
   },
   {
@@ -2744,6 +2745,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Opening Sunroof • 4 Seats • 8 Colors",
     aciklama: "Tavanına tıklayarak açılıp kapanabilen sunroof camı, tam 3D iç kabin, bagaj deposu, spor arka spoyler ve tüm mekanik parça sök-tak desteği.",
     aciklama_en: "Interactive opening sunroof glass, detailed 3D interior, trunk storage, sport rear lip spoiler, and full mechanical part disassembly.",
+    gorsel: "assets/ekran/veh_cabrio.jpg",
     ikon: "veh_cabrio"
   },
   {
@@ -2754,6 +2756,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "High Clearance • Roof Rack • 8 Colors",
     aciklama: "Engebeli arazilere uyumlu yüksek şasi, tavan sepeti, arka yedek lastik, açılır bagaj deposu, farlar ve tam sökülebilir mekanik parçalar.",
     aciklama_en: "High-clearance 4×4 chassis built for rough terrain with roof rack, rear spare wheel, opening trunk storage, headlights, and removable parts.",
+    gorsel: "assets/ekran/veh_offroad.jpg",
     ikon: "veh_offroad"
   },
   {
@@ -2764,6 +2767,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "2 Seats • Container Trunk • 6 Wheels • 8 Colors",
     aciklama: "Çekici kabin ve arkasında dev konteyner! Konteynerin arka kapıları bagaj kapağı gibi açılır, içine eşya koyabileceğin bagaj sandığı açığa çıkar. Çift dingil 6 teker, güçlü motor, farlar, korna, 8 renk boya ve tüm sökülebilir parçalar (teker, koltuk, motor, plaka) desteklenir.",
     aciklama_en: "Tractor cab with a huge container behind it! The container's rear doors swing open like a trunk lid and reveal a storage chest inside. Tandem-axle 6 wheels, strong engine, headlights, horn, 8 paint colors, and fully removable parts (wheels, seats, engine, plate).",
+    gorsel: "assets/ekran/veh_truck.jpg",
     ikon: "veh_truck"
   },
   {
@@ -2774,6 +2778,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "High Speed • Single Seat • 8 Colors",
     aciklama: "Eklentideki en hızlı kara aracı! Özel anahtarla çalışan yüksek devirli motor, açılıp kapanan gece farları ve 8 yarış rengi.",
     aciklama_en: "The fastest land vehicle in the pack! Key-started high-rev engine, toggleable lights, and 8 racing liveries.",
+    gorsel: "assets/ekran/veh_formula.jpg",
     ikon: "veh_formula"
   },
   {
@@ -2784,6 +2789,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "350 HP • Cannon Fire • Heavy Armor",
     aciklama: "Sağ tıkla patlayıcı top mermisi ateşleyen zırhlı tank! Taret dönüşü, palet animasyonu ve yüksek dayanıklılık sunar.",
     aciklama_en: "Armored tank that fires explosive cannon shells on right-click! Features rotating turret, track animation, and 350 HP armor.",
+    gorsel: "assets/ekran/veh_tank.jpg",
     ikon: "veh_tank"
   },
   {
@@ -2794,6 +2800,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "2 Seats • Saddle Storage • 8 Colors",
     aciklama: "Virajlarda yatma animasyonu, çalışan hız göstergesi, motosiklet çantası, korna ve sökülebilir tekerlek/motor sistemi.",
     aciklama_en: "Leans into turns with live speedometer, saddlebag storage, horn, and removable wheels and motorcycle engine.",
+    gorsel: "assets/ekran/veh_moto.jpg",
     ikon: "veh_moto"
   },
   {
@@ -2804,6 +2811,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "No Fuel Needed • Bell • 8 Colors",
     aciklama: "Yakıtsız çalışan, pedal ve zincir animasyonlu, sol tıkta zil çalan, bisiklet tekeri sökülüp takılabilen şehir bisikleti.",
     aciklama_en: "Fuel-free city bicycle with animated pedals, handlebar bell on attack, headlights, and removable bike wheels.",
+    gorsel: "assets/ekran/veh_bike.jpg",
     ikon: "veh_bike"
   },
   {
@@ -2814,6 +2822,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Compact • Lock & Light • 8 Colors",
     aciklama: "Şehir içi hızlı ulaşım için hafif scooter; bisiklet kilidiyle bloklara sabitlenebilir ve gece farıyla yolu aydınlatır.",
     aciklama_en: "Agile urban scooter that can be locked to blocks with the bike lock and features a working front headlight.",
+    gorsel: "assets/ekran/veh_scooter.jpg",
     ikon: "veh_scooter"
   },
   {
@@ -2824,6 +2833,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "12 Seats • Walkable Deck • Horn",
     aciklama: "Sudayken güvertesinde serbestçe yürüyebileceğin 12 koltuklu dev yolcu gemisi! Kaptan köşkü kapısı, yolcu odası, açılır motor kapağı, dümen, baca dumanı ve gemi düdüğü.",
     aciklama_en: "12-seat passenger ship with a solid walkable deck on water! Includes bridge and passenger doors, engine hatch, removable helm & engine, funnel smoke, and horn.",
+    gorsel: "assets/ekran/veh_ship.jpg",
     ikon: "veh_ship"
   },
   {
@@ -2834,6 +2844,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "14 Seats • Boarding Stairs • Cargo • 8 Colors",
     aciklama: "Dev yolcu uçağı! 13 yolcu koltuğuna dışarıdan doğrudan oturulur; pilot koltuğuna binmek için ön kapıyı (8 basamaklı yürünebilir biniş merdiveniyle birlikte) açman gerekir. Saydam eğimli kokpit ön camı, açılır alt gövde bagaj sandığı, sökülebilir çift jet motoru (veh:jet_engine) ve iniş takımları, iniş ışıkları ve kabin anonsu (Bing-Bong) içerir.",
     aciklama_en: "Large commercial passenger jet! 13 passenger seats are directly sittable from outside; open the front door (with deployable 8-step walkable boarding stairs) to reach the pilot seat. Features a clear angled cockpit windshield, opening belly cargo chest, removable twin jet engines (veh:jet_engine) & landing gear, landing lights, and cabin chime.",
+    gorsel: "assets/ekran/veh_airliner.jpg",
     ikon: "veh_airliner"
   },
   {
@@ -2844,6 +2855,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "True Flight • Prop Engine • 8 Colors",
     aciklama: "Kanatları, iniş tekerlekleri ve yardımcı pervane motoru sökülüp takılabilen uçabilir planör! Piste hızlanıp gökyüzüne süzül.",
     aciklama_en: "Flyable glider with removable wings, landing wheels, and prop engine! Build speed and soar across your world.",
+    gorsel: "assets/ekran/veh_glider.jpg",
     ikon: "veh_glider"
   },
   {
@@ -2854,6 +2866,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Vertical Takeoff & Hover • Removable Rotors • 8 Colors",
     aciklama: "Motoru ve her iki rotor kanadıyla dikey kalkış yapıp havada asılı kalabilen (Hover) tam donanımlı helikopter! Rotor kanatları, iniş kızağı ve motoru sökülüp takılabilir.",
     aciklama_en: "Full-featured helicopter with vertical takeoff and mid-air hover! Includes removable rotor blades, landing skids, turbine engine, opening cockpit door, and 8 paint colors.",
+    gorsel: "assets/ekran/veh_helicopter.jpg",
     ikon: "veh_helicopter"
   },
   {
@@ -2894,6 +2907,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "14 Seats • LED Sign • Rear Luggage Doors • 8 Colors",
     aciklama: "Panoramik ön camlı, LED hat tabelalı, çift tavan klimalı şehir/tur otobüsü! 13 yolcu koltuğuna dışarıdan doğrudan oturabilir, şoför kapısını açıp sürebilirsin. Far, korna, teker/koltuk/motor/plaka sök-tak ve arka bagaj deposu desteklenir.",
     aciklama_en: "Panoramic city/coach bus with amber LED destination sign and dual roof HVAC pods! Board any of the 13 passenger seats from outside, open the driver door to drive, plus full lights, horn, removable parts, and rear luggage bay.",
+    gorsel: "assets/ekran/veh_bus.jpg",
     ikon: "veh_bus"
   },
   {
@@ -2904,6 +2918,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Siren & Strobe • Pushbar • Partition Cage • 8 Colors",
     aciklama: "Ön koruma barı, A-sütunu projektörleri, mahkum bölme kafesi, MDT dizüstü bilgisayarı ve kırmızı/mavi yanıp sönen çakar lambalarıyla özel polis aracı! Sol tıkla sireni aç/kapat.",
     aciklama_en: "Custom police interceptor with front pushbar, A-pillar spotlights, prisoner partition cage, MDT laptop, and alternating red/blue strobes! Left-click toggles the siren.",
+    gorsel: "assets/ekran/veh_police.jpg",
     ikon: "veh_police"
   },
   {
@@ -2914,6 +2929,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Usable Stretcher • Siren & Strobe • Box Van • 8 Colors",
     aciklama: "Yüksek kutu gövdeli kurtarma ambulansı! Açılır çift arka kapı ve yan kapılar, 3B kırmızı haç amblemleri, yanıp sönen çakar/siren ve içeride uzanabileceğin gerçek ambulans sedyesi.",
     aciklama_en: "Tall box-body rescue ambulance with dual rear swing doors, 3D Red Cross emblems, alternating strobes/siren, and a real stretcher you can lie down on.",
+    gorsel: "assets/ekran/veh_ambulance.jpg",
     ikon: "veh_ambulance"
   },
   {
@@ -2924,6 +2940,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "6 Wheels • Aerial Ladder & Cannon • Siren • 8 Colors",
     aciklama: "6 tekerli cab-over çift kabin itfaiye kamyonu! Tavan merdiveni, su topu tareti, nervürlü kepenkler, pompa vanaları, çift havalı korna ve siren/çakar sistemi.",
     aciklama_en: "6-wheel cab-over double-cab fire engine with top-mounted aerial ladder, water cannon turret, ribbed roll-up shutters, brass pump valves, and siren/strobes.",
+    gorsel: "assets/ekran/veh_firetruck.jpg",
     ikon: "veh_firetruck"
   },
   {
@@ -2934,6 +2951,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "4 Wheels • Off-Road Shocks • Cargo Box • 8 Colors",
     aciklama: "4× 16 kenarlı arazi tekeri, kırmızı amortisörler, ön/arka çelik raflar, açılır arka çanta deposu, sökülebilir 4 teker (kriko ile) ve motor, far ve korna.",
     aciklama_en: "Rugged quad bike with 4× 16-sided knobby tires, exposed shocks, front/rear utility racks, opening cargo box, removable wheels (with jack) and engine, lights, and horn.",
+    gorsel: "assets/ekran/veh_atv.jpg",
     ikon: "veh_atv"
   },
   {
@@ -2944,6 +2962,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Bed • Furnace • Workbench • Chest • 8 Colors",
     aciklama: "İçinde gece uyunabilen yatak, fırın (yemek pişirme & maden eritme), hızlı çalışma masası menüsü ve arka çift kapılı depo sandığı bulunan tam donanımlı hareketli ev! Yan tente, güneş paneli, tavan kliması ve sökülebilir parçalar dahil.",
     aciklama_en: "Full mobile home RV featuring a usable bed (skips night), built-in furnace and quick crafting workbench menu, and rear double-door storage chest! Includes side awning, solar panel, roof AC, and removable parts.",
+    gorsel: "assets/ekran/veh_camper.jpg",
     ikon: "veh_camper"
   },
   {
@@ -2954,6 +2973,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Dive & Surface • Spotlight • Removable Parts • 8 Colors",
     aciklama: "Baktığın yöne doğru dalıp çıkabilen gerçek denizaltı! Açılır üst kapak, şeffaf ön kubbe ve yan lombozlar, su altı nefes/gece görüşü, sökülebilir pervane, motor ve periskop.",
     aciklama_en: "True diving submarine steering up/down along your look angle! Opening hatch, clear front dome and portholes, underwater breathing/night vision, and removable propeller, engine, and periscope.",
+    gorsel: "assets/ekran/veh_submarine.jpg",
     ikon: "veh_submarine"
   },
   {
@@ -2964,6 +2984,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Fast Watercraft • Bow Hatch • Jet Pump • 8 Colors",
     aciklama: "Suda süzülen ve virajlarda yatan hızlı jet ski! Açılır ön kapak altında motor ve eşya bölmesi, sökülebilir jet pompası, su izi efekti, far ve korna.",
     aciklama_en: "Fast water-skimming jet ski with banking turns and wake spray! Opening bow hatch with cargo storage & removable engine, removable jet pump, headlight, and horn.",
+    gorsel: "assets/ekran/veh_jetski.jpg",
     ikon: "veh_jetski"
   },
   {
@@ -2974,6 +2995,7 @@ const VEHICLES_LISTESI = [
     varyasyon_en: "Live Flame • Basket Gate • Removable Burner",
     aciklama: "Çizgili dev kubbeli, hasır sepetli sıcak hava balonu! Açılır sepet kapısı, yukarı bakınca alev yakıp yükselme, aşağı bakınca alçalma, sepet feneri, korna, sökülebilir brülör ve kubbe.",
     aciklama_en: "Giant striped hot air balloon with wicker basket and opening gate! Look up to ignite the burner and climb, look down to descend, plus basket lantern, horn, and removable burner & envelope.",
+    gorsel: "assets/ekran/veh_balloon.jpg",
     ikon: "veh_balloon"
   },
   {
@@ -3248,9 +3270,12 @@ function renderVehicleItems() {
     const ad = pickLang(v, "ad");
     const varyasyon = pickLang(v, "varyasyon");
     const aciklama = pickLang(v, "aciklama");
+    const mediaHtml = v.gorsel
+      ? `<img src="${v.gorsel}" alt="${ad}" loading="lazy" decoding="async" style="cursor:pointer" />`
+      : `<div class="item-placeholder">${getPlaceholderSvg(v.ikon)}</div>`;
     return `
       <article class="item-card">
-        <div class="item-media"><div class="item-placeholder">${getPlaceholderSvg(v.ikon)}</div></div>
+        <div class="item-media">${mediaHtml}</div>
         <div class="item-body">
           <div class="item-meta-row">
             <span class="item-cat-label">${vehKatAdi(v.kategori)}</span>
@@ -3262,6 +3287,10 @@ function renderVehicleItems() {
       </article>
     `;
   }).join("");
+
+  grid.querySelectorAll(".item-media img").forEach((img) => {
+    img.addEventListener("click", () => openLightbox(img.getAttribute("src"), img.alt));
+  });
 }
 
 function setupVehicleSearch() {
@@ -3310,7 +3339,7 @@ function renderVehiclesPage() {
       const ad = pickLang(item, "ad");
       const aciklama = pickLang(item, "aciklama");
       const mediaHtml = item.gorsel
-        ? `<img src="${item.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
+        ? `<img src="${item.gorsel}" alt="${ad}" loading="lazy" decoding="async" style="cursor:pointer" />`
         : `<div class="item-placeholder">${getPlaceholderSvg(item.ikon)}</div>`;
       return `
         <article class="featured-card">
@@ -3322,6 +3351,10 @@ function renderVehiclesPage() {
         </article>
       `;
     }).join("");
+
+    featGrid.querySelectorAll(".featured-media img").forEach((img) => {
+      img.addEventListener("click", () => openLightbox(img.getAttribute("src"), img.alt));
+    });
   }
 
   renderVehicleCategoryFilters();
