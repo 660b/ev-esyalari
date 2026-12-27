@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T6W0EK3BWT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T6W0EK3BWT');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silahlar Add-On — SRYC</title>
+  <meta name="description" content="SRYC Silahlar Add-On: Minecraft Bedrock için 14 adet 3D ateşli silah (9mm Tabanca, M16A4, M416, SCAR-L, G36C, QBZ, K2, AUG, FAMAS, AKM, Beryl M762, Mk47 Mutant, Groza, ACE32), sağ tık nişan (ADS), 2x eğilme &amp; otomatik 3D reload, dürbün/susturucu/lazer/ön kabza, 3D yakın dövüş silahları ve Seviye 1-3 kask &amp; zırh yelekleri!" />
+  <meta name="theme-color" content="#141210" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="SRYC" />
+  <meta property="og:title" content="Silahlar Add-On — SRYC" />
+  <meta property="og:description" content="14 adet 3D silah, sağ tık nişan (ADS), 2x eğilme 3D reload, 2x/4x/6x dürbün, susturucu, lazer, ön kabza, 3D bıçak/tava/sopa ve Seviye 1-3 zırh/kask. Ücretsiz .mcaddon indir." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Silahlar Add-On — SRYC" />
+  <meta name="twitter:description" content="SRYC Silahlar Add-On — Minecraft Bedrock." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230d1117'/%3E%3Crect x='1' y='1' width='14' height='14' fill='%2318202c'/%3E%3Crect x='3' y='5' width='10' height='3' fill='%23e3b341'/%3E%3Crect x='10' y='8' width='3' height='4' fill='%2394a3b8'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="silahlar">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SRYC">
+        <span class="brand-cube" aria-hidden="true"></span>
+        <span class="brand-name">SRYC</span>
+      </a>
+      <nav class="nav-links" aria-label="Eklenti Menüsü">
+        <a href="index.html#eklentiler" class="nav-back" data-i18n="nav_back">← Eklentiler</a>
+        <a href="#one-cikanlar" data-i18n="nav_featured">Öne Çıkanlar</a>
+        <a href="#katalog" data-i18n="nav_silahlar_catalog">Silahlar &amp; Ekipman</a>
+        <a href="#surum-notlari" data-i18n="nav_changelog">Neler Yeni</a>
+        <a href="#kurulum" data-i18n="nav_install">Kurulum</a>
+        <a href="#sss" data-i18n="nav_faq">SSS</a>
+        <a href="#indir" class="nav-cta" data-i18n="nav_download">İndir</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Dil değiştir / Switch language">
+          <span class="lang-opt" data-lang="tr">TR</span>
+          <span class="lang-sep">|</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="ad-slot ad-slot-top" data-ad-slot="top" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="indir">
+      <div class="container hero-inner">
+        <nav class="breadcrumb" aria-label="Sayfa Yolu">
+          <a href="index.html">SRYC</a>
+          <span aria-hidden="true">/</span>
+          <a href="index.html#eklentiler" data-i18n="nav_addons">Eklentiler</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="addon_silahlar_name">Silahlar</span>
+        </nav>
+        <div class="hero-badge" id="silahlar-hero-badge">Minecraft Bedrock 26.65 • v1.0.0 • Ücretsiz Add-On</div>
+        <h1 data-i18n="silahlar_title">Silahlar Add-On</h1>
+        <p class="hero-desc" data-i18n="silahlar_desc">
+          Minecraft Bedrock dünyalarına 14 adet 3D ateşli silah (9mm Tabanca + 13 efsanevi 5.56mm &amp; 7.62mm taarruz tüfeği), <strong>sağ tık nişan alma (ADS)</strong>, <strong>sol tık ateş &amp; 3D geri tepme</strong>, <strong>2x art arda eğilme &amp; otomatik 3D şarjör değiştirme</strong>, envanter çalışma masasında takılan <strong>dürbün/susturucu/lazer/ön kabza</strong> aksesuarları, 3D yakın dövüş silahları ve <strong>Seviye 1–3 zırh &amp; kask</strong> ekleyen kapsamlı taktik silah eklentisi!
+        </p>
+        <div class="hero-actions">
+          <a href="indir/Silahlar_v1.0.0.mcaddon" id="silahlar-download-btn" class="btn-download" download="Silahlar_v1.0.0.mcaddon">
+            <span class="btn-icon" aria-hidden="true">⬇</span>
+            <span id="silahlar-download-btn-text">Ücretsiz İndir .mcaddon (v1.0.0)</span>
+          </a>
+          <a href="indir/Silahlar_v1.0.0.zip" id="silahlar-download-zip-btn" class="btn-secondary btn-download-zip" download="Silahlar_v1.0.0.zip">
+            <span class="btn-icon" aria-hidden="true">⬇</span>
+            <span id="silahlar-download-zip-btn-text">ZIP İndir (v1.0.0)</span>
+          </a>
+          <div class="download-meta" aria-label="Paket Bilgileri">
+            <span class="meta-pill" id="silahlar-meta-version">v1.0.0</span>
+            <span class="meta-pill" id="silahlar-meta-size">823 KB</span>
+            <span class="meta-pill meta-pill-game" id="silahlar-meta-game">Minecraft Bedrock 26.65</span>
+            <span class="meta-pill" data-i18n="meta_platforms">Windows &amp; Mobil</span>
+          </div>
+        </div>
+        <div class="hero-subactions">
+          <a href="#katalog" class="btn-secondary" data-i18n="silahlar_cta_list">Tüm Silahları İncele</a>
+          <a href="#kurulum" class="btn-secondary" data-i18n="ev_cta_install">Nasıl Kurulur?</a>
+          <a href="index.html#eklentiler" class="btn-secondary" data-i18n="ev_cta_back">← Tüm Eklentiler</a>
+        </div>
+        <p id="silahlar-download-note" class="download-note" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="one-cikanlar">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="featured_heading">Öne Çıkanlar</h2>
+          <p data-i18n="silahlar_featured_sub">Silahlar eklentisinin nişan, şarjör, aksesuar ve zırh sistemleri.</p>
+        </div>
+        <div id="silahlar-featured-grid" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="katalog">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-i18n="silahlar_catalog_heading">Silah &amp; Ekipman Kataloğu</span> <span id="silahlar-count-badge" class="count-badge"></span></h2>
+          <p data-i18n="silahlar_catalog_sub">Kategori seçebilir veya arama yaparak eklentideki tüm ateşli silahları, aksesuarları, yakın dövüş eşyalarını ve zırhları inceleyebilirsin.</p>
+        </div>
+
+        <div class="items-controls">
+          <div id="silahlar-category-filters" class="category-filters" role="tablist" aria-label="Silah Kategorileri"></div>
+          <div class="search-wrap">
+            <label for="silahlar-search" class="sr-only" data-i18n="search_item_label">Silah ara</label>
+            <input
+              type="search"
+              id="silahlar-search"
+              class="search-input"
+              placeholder="Silah veya ekipman ara... (ör. M416, AKM, Groza, 6x, tava, kask)"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div id="silahlar-items-grid" class="items-grid"></div>
+        <p id="silahlar-items-empty" class="items-empty" data-i18n="silahlar_empty" hidden>Aramanıza uygun silah veya ekipman bulunamadı.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="surum-notlari">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="changelog_heading">Neler Yeni?</h2>
+          <p data-i18n="changelog_sub">Sürüm geçmişi ve pakete eklenen özellikler.</p>
+        </div>
+        <div id="silahlar-changelog-list" class="changelog-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kurulum">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="install_heading">Nasıl Kurulur?</h2>
+          <p data-i18n="install_sub">4 basit adımda dünyana ekleyip hemen kullanmaya başlayabilirsin.</p>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step_1_title">Dosyayı İndir</h3>
+            <p data-i18n="silahlar_step_1_desc">Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>Silahlar_v1.0.0.mcaddon</code> dosyasını indir.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step_2_title">Dokun / Çift Tıkla ve İçe Aktar</h3>
+            <p data-i18n="step_2_desc">İndirdiğin <code>.mcaddon</code> dosyasına mobilde dokun veya bilgisayarda çift tıkla; Minecraft Bedrock otomatik açılır ve paketi içe aktarır.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step_3_title">Behavior Pack'i Etkinleştir</h3>
+            <p data-i18n="silahlar_step_3_desc">Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Taktik Cephanelik (BP)</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="silahlar_step_4_title">Şarjör Tak ve Ateş Et</h3>
+            <p data-i18n="silahlar_step_4_desc">Envanter çalışma masasında silah + şarjör ve aksesuarları birleştir. Sağ tık ile nişan al, sol tık ile ateş et, 2 kere eğilerek şarjör değiştir!</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sss">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faq_heading">Sık Sorulan Sorular</h2>
+          <p data-i18n="faq_sub">Uyumluluk, bilinen sınırlar ve kullanım hakkında merak edilenler.</p>
+        </div>
+        <div id="silahlar-faq-list" class="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Görsel Önizleme" hidden>
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Kapat">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand" data-i18n="footer_silahlar_brand">SRYC — Silahlar Add-On</p>
+      <p class="footer-disclaimer" data-i18n="footer_disclaimer">
+        Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

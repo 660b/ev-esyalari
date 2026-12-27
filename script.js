@@ -30,6 +30,13 @@ const NPC_INDIRME_YOLU = `indir/${NPC_INDIRME_DOSYA_ADI}`;
 const NPC_INDIRME_ZIP_ADI = `NPC_v${NPC_SURUM}.zip`;
 const NPC_INDIRME_ZIP_YOLU = `indir/${NPC_INDIRME_ZIP_ADI}`;
 
+const SILAHLAR_SURUM = "1.0.0";
+const SILAHLAR_DOSYA_BOYUTU = "823 KB";
+const SILAHLAR_INDIRME_DOSYA_ADI = `Silahlar_v${SILAHLAR_SURUM}.mcaddon`;
+const SILAHLAR_INDIRME_YOLU = `indir/${SILAHLAR_INDIRME_DOSYA_ADI}`;
+const SILAHLAR_INDIRME_ZIP_ADI = `Silahlar_v${SILAHLAR_SURUM}.zip`;
+const SILAHLAR_INDIRME_ZIP_YOLU = `indir/${SILAHLAR_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -62,7 +69,7 @@ const UI_TEXT = {
     home_cta_about: "SRYC Hakkında",
     addons_heading: "Eklentiler",
     addons_sub: "İncelemek ve indirmek istediğin eklenti kartına tıkla.",
-    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC)",
+    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC, Silahlar)",
     addons_empty: "Aramanıza uygun eklenti bulunamadı.",
     addons_live_badge: (n) => `${n} Yayında`,
     addon_open_cta: "Eklenti Sayfasına Git & İndir →",
@@ -178,6 +185,28 @@ const UI_TEXT = {
     npc_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>NPC Eklentisi</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
     npc_step_4_title: "NPC'leri Çağır ve Yönet",
     npc_step_4_desc: "Yaratıcı envanterdeki <strong>NPC Oluştur</strong> yumurtalarını kullan, NPC'ye sağ tıklayıp menüyü aç ve <strong>Komutan Asası</strong> ile mangaları yönet.",
+    footer_silahlar_brand: "SRYC — Silahlar Add-On",
+    title_silahlar: "Silahlar Add-On — SRYC",
+    nav_silahlar_catalog: "Silahlar & Ekipman",
+    addon_silahlar_name: "Silahlar",
+    silahlar_title: "Silahlar Add-On",
+    silahlar_desc: "Minecraft Bedrock dünyalarına 14 adet 3D ateşli silah (9mm Tabanca + 13 efsanevi 5.56mm & 7.62mm taarruz tüfeği), <strong>sağ tık nişan alma (ADS)</strong>, <strong>sol tık ateş & 3D geri tepme</strong>, <strong>2x art arda eğilme & otomatik 3D şarjör değiştirme</strong>, envanter çalışma masasında takılan <strong>dürbün/susturucu/lazer/ön kabza</strong> aksesuarları, 3D yakın dövüş silahları ve <strong>Seviye 1–3 zırh & kask</strong> ekleyen kapsamlı taktik silah eklentisi!",
+    silahlar_hero_badge: `${OYUN_SURUMU} • v${SILAHLAR_SURUM} • Windows & Mobil • Ücretsiz`,
+    silahlar_btn_download: `Ücretsiz İndir .mcaddon (v${SILAHLAR_SURUM})`,
+    silahlar_btn_download_zip: `ZIP İndir (v${SILAHLAR_SURUM})`,
+    silahlar_downloading: `${SILAHLAR_INDIRME_DOSYA_ADI} indiriliyor...`,
+    silahlar_downloading_zip: `${SILAHLAR_INDIRME_ZIP_ADI} indiriliyor...`,
+    silahlar_cta_list: "Tüm Silahları İncele",
+    silahlar_featured_sub: "Silahlar eklentisinin nişan, şarjör, aksesuar ve zırh sistemleri.",
+    silahlar_catalog_heading: "Silah & Ekipman Kataloğu",
+    silahlar_catalog_sub: "Kategori seçebilir veya arama yaparak eklentideki tüm ateşli silahları, aksesuarları, yakın dövüş eşyalarını ve zırhları inceleyebilirsin.",
+    silahlar_search_ph: "Silah veya ekipman ara... (ör. M416, AKM, Groza, 6x, tava, kask)",
+    silahlar_empty: "Aramanıza uygun silah veya ekipman bulunamadı.",
+    silahlar_badge_all: (n) => `${n} Silah & Ekipman`,
+    silahlar_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${SILAHLAR_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
+    silahlar_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Taktik Cephanelik (BP)</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
+    silahlar_step_4_title: "Şarjör Tak ve Ateş Et",
+    silahlar_step_4_desc: "Envanter çalışma masasında silah + şarjör ve aksesuarları birleştir. Sağ tık ile nişan al, sol tık ile ateş et, 2 kere eğilerek şarjör değiştir!",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -318,6 +347,28 @@ const UI_TEXT = {
     npc_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>NPC Eklentisi</em>. The Resource Pack links automatically.",
     npc_step_4_title: "Spawn & Command NPCs",
     npc_step_4_desc: "Use the <strong>NPC Spawn Eggs</strong> in Creative Inventory, right-click any NPC to open its menu, and use the <strong>Commander Staff</strong> to lead squads.",
+    footer_silahlar_brand: "SRYC — Weapons Add-On",
+    title_silahlar: "Weapons Add-On — SRYC",
+    nav_silahlar_catalog: "Weapons & Gear",
+    addon_silahlar_name: "Weapons",
+    silahlar_title: "Weapons Add-On",
+    silahlar_desc: "A tactical Minecraft Bedrock Weapons Add-On featuring 14 3D firearms (9mm Pistol + 13 iconic 5.56mm & 7.62mm assault rifles), <strong>right-click ADS aiming</strong>, <strong>left-click shooting & 3D recoil</strong>, <strong>double-crouch & auto 3D reload</strong>, crafting-grid <strong>scopes/suppressor/laser/foregrip</strong> attachments, 3D melee weapons, and <strong>Level 1–3 tactical helmets & vests</strong>!",
+    silahlar_hero_badge: `${OYUN_SURUMU} • v${SILAHLAR_SURUM} • Windows & Mobile • Free`,
+    silahlar_btn_download: `Free Download .mcaddon (v${SILAHLAR_SURUM})`,
+    silahlar_btn_download_zip: `Download ZIP (v${SILAHLAR_SURUM})`,
+    silahlar_downloading: `Downloading ${SILAHLAR_INDIRME_DOSYA_ADI}...`,
+    silahlar_downloading_zip: `Downloading ${SILAHLAR_INDIRME_ZIP_ADI}...`,
+    silahlar_cta_list: "Browse All Weapons",
+    silahlar_featured_sub: "Aiming, reloading, attachment crafting, and tactical armor systems.",
+    silahlar_catalog_heading: "Weapons & Gear Catalog",
+    silahlar_catalog_sub: "Filter by category or search to explore every firearm, scope, melee weapon, and tactical armor piece.",
+    silahlar_search_ph: "Search weapons or gear... (e.g. M416, AKM, Groza, 6x, pan, helmet)",
+    silahlar_empty: "No weapons or gear matched your search.",
+    silahlar_badge_all: (n) => `${n} Weapons & Gear`,
+    silahlar_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${SILAHLAR_INDIRME_DOSYA_ADI}</code>.`,
+    silahlar_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Taktik Cephanelik (BP)</em>. The Resource Pack links automatically.",
+    silahlar_step_4_title: "Attach Mag & Fire",
+    silahlar_step_4_desc: "Combine your gun + magazine and attachments in the inventory crafting grid. Right-click to ADS, left-click to shoot, and double-crouch to reload!",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -404,6 +455,21 @@ const EKLENTILER = [
     aciklama_en: "10 NPC types, 100 profession & character skins with live search! Real AI for Medics, Guards, Firefighters, Chefs, Farmers & Blacksmiths; plus Dialogue, Shops, Quests, Armor/Equipment, Patrol Routes, Squad Commander Staff, and Cinematic Scene Director.",
     gorsel: "assets/ekran/npc_showcase.png",
     ikon: "npc"
+  },
+  {
+    ad: "Silahlar",
+    ad_en: "Weapons",
+    sayfa: "silahlar.html",
+    surum: `v${SILAHLAR_SURUM}`,
+    surum_en: `v${SILAHLAR_SURUM}`,
+    oyunSurumu: OYUN_SURUMU,
+    etiket: "14 3D Silah • ADS • Dürbün/Lazer • 3D Bıçak & Tava • Zırh Lv1-3",
+    etiket_en: "14 3D Guns • ADS • Scopes/Laser • 3D Knife & Pan • Lv1-3 Armor",
+    durum: "yayinda",
+    aciklama: "9mm Tabanca ve 13 efsanevi 5.56mm / 7.62mm taarruz tüfeği (M16A4, M416, SCAR-L, G36C, QBZ, K2, AUG, FAMAS, AKM, Beryl M762, Mk47 Mutant, Groza, ACE32)! Sağ tık nişan (ADS), sol tık ateş + geri tepme, 2x eğilme & otomatik 3D reload, 2x/4x/6x dürbün, susturucu, lazer, ön kabza, 3D bıçak/tava/sopa ve Seviye 1–3 kask & zırh yelekleri.",
+    aciklama_en: "9mm Pistol plus 13 iconic 5.56mm & 7.62mm assault rifles (M16A4, M416, SCAR-L, G36C, QBZ, K2, AUG, FAMAS, AKM, Beryl M762, Mk47 Mutant, Groza, ACE32)! Right-click ADS, left-click shooting & 3D recoil, double-crouch & auto 3D reload, 2x/4x/6x scopes, suppressor, laser, foregrip, 3D melee weapons, and Lv1–3 helmets & vests.",
+    gorsel: "",
+    ikon: "silahlar"
   },
   {
     ad: "Yeni SRYC Eklentileri",
@@ -1878,7 +1944,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : t("title_ev"))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : t("title_ev")))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -1892,6 +1958,8 @@ function applyStaticTranslations() {
   if (itemSearch) itemSearch.placeholder = t("search_item_ph");
   const vehSearch = document.getElementById("veh-search");
   if (vehSearch) vehSearch.placeholder = t("veh_search_ph");
+  const silahlarSearch = document.getElementById("silahlar-search");
+  if (silahlarSearch) silahlarSearch.placeholder = t("silahlar_search_ph");
 
   document.querySelectorAll(".lang-toggle .lang-opt").forEach((el) => {
     el.classList.toggle("active", el.dataset.lang === aktifDil);
@@ -2281,6 +2349,10 @@ function renderAll() {
   }
   if (page === "npc") {
     renderNpcPage();
+    return;
+  }
+  if (page === "silahlar") {
+    renderSilahlarPage();
     return;
   }
   setupDownloadSection();
@@ -2730,6 +2802,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (page === "vehicles") {
     setupVehicleSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "silahlar") {
+    setupSilahlarSearch();
     setupLightbox();
     renderAll();
     return;
@@ -3785,6 +3863,502 @@ function renderNpcPage() {
   const faqList = document.getElementById("npc-faq-list");
   if (faqList) {
     faqList.innerHTML = NPC_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+
+// ============================================================
+// Silahlar Sayfası (Kategori + Arama + Öne Çıkanlar + Sürüm Notları + SSS)
+// ============================================================
+const SILAHLAR_KATEGORILER = [
+  "Tümü",
+  "Tabanca & 5.56mm",
+  "7.62mm Tüfekler",
+  "Aksesuarlar & Dürbünler",
+  "Yakın Dövüş & Ekipman",
+  "Zırh & Kask"
+];
+
+const SILAHLAR_KATEGORI_ADLARI = {
+  "Tümü": { tr: "Tümü", en: "All" },
+  "Tabanca & 5.56mm": { tr: "Tabanca & 5.56mm", en: "Pistol & 5.56mm" },
+  "7.62mm Tüfekler": { tr: "7.62mm Tüfekler", en: "7.62mm Rifles" },
+  "Aksesuarlar & Dürbünler": { tr: "Aksesuarlar & Dürbünler", en: "Attachments & Scopes" },
+  "Yakın Dövüş & Ekipman": { tr: "Yakın Dövüş & Ekipman", en: "Melee & Consumables" },
+  "Zırh & Kask": { tr: "Zırh & Kask", en: "Armor & Helmets" }
+};
+
+function silahKatAdi(kat) {
+  return SILAHLAR_KATEGORI_ADLARI[kat]?.[aktifDil] ?? kat;
+}
+
+const SILAHLAR_ONE_CIKANLAR = [
+  {
+    ad: "Sağ Tık Nişan (ADS) & Sol Tık Ateş",
+    ad_en: "Right-Click ADS & Left-Click Fire",
+    aciklama: "Sağ tıkla nişan moduna (ADS) geç, 2x/4x/6x dürbünlerle yakınlaştır; sol tıkla 3D geri tepme, sürgü hareketi, namlu alevi ve kafadan vuruş çarpanıyla ateş et.",
+    aciklama_en: "Toggle ADS with right-click and zoom with 2x/4x/6x scopes; fire on left-click with 3D recoil, bolt blowback, muzzle flash, and headshot multipliers."
+  },
+  {
+    ad: "2x Eğilme & Otomatik 3D Şarjör Yenileme",
+    ad_en: "Double-Crouch & Auto 3D Reload",
+    aciklama: "Art arda 2 kere eğilerek istediğin anda şarjör değiştir veya son mermin bittiğinde otomatik reload devreye girsin; 3D şarjör çıkarma/takma animasyonu ve ilerleme çubuğuyla.",
+    aciklama_en: "Double-crouch anytime to reload or let auto-reload kick in on an empty mag, complete with 3D magazine swap animations and an ActionBar progress bar."
+  },
+  {
+    ad: "Envanter Çalışma Masasında 61 Varyasyon Eklenti",
+    ad_en: "61 Attachment Variations in Crafting Grid",
+    aciklama: "Envanterdeki 2x2 çalışma alanında (veya 3x3 masada) silahını standart/uzatılmış şarjör, susturucu, Red Dot / 2x / 4x / 6x dürbün, lazer ve ön kabza ile dilediğin gibi birleştir.",
+    aciklama_en: "Combine any weapon in the 2x2 inventory grid or 3x3 crafting table with standard/extended mags, suppressor, Red Dot / 2x / 4x / 6x scopes, laser sight, and vertical grip."
+  }
+];
+
+const SILAHLAR_LISTESI = [
+  // Tabanca & 5.56mm
+  {
+    ad: "Taktik 9mm Tabanca",
+    ad_en: "Tactical 9mm Pistol",
+    kategori: "Tabanca & 5.56mm",
+    varyasyon: "9mm • 12/20 Mermi • 75 Blok Menzil",
+    varyasyon_en: "9mm • 12/20 Rounds • 75m Range",
+    aciklama: "Kompakt 3D taktik tabanca. Standart (12) ve Uzatılmış (20) şarjör, susturucu, tüm dürbünler, lazer ve ön kabza ile uyumlu.",
+    aciklama_en: "Compact 3D tactical pistol supporting 12/20-round magazines, suppressor, all scopes, laser sight, and foregrip."
+  },
+  {
+    ad: "M16A4",
+    ad_en: "M16A4",
+    kategori: "Tabanca & 5.56mm",
+    varyasyon: "5.56mm • 30/40 Mermi • 115 Blok Menzil",
+    varyasyon_en: "5.56mm • 30/40 Rounds • 115m Range",
+    aciklama: "Taşıma kolu, üçgen A2 arpacık, uzun nervürlü el kundağı ve sabit dipçikli klasik 5.56mm taarruz tüfeği. Yüksek menzil ve 1.8x kafa hasarı.",
+    aciklama_en: "Classic carry-handle 5.56mm rifle with triangular A2 front sight, long barrel, fixed stock, 115-block range, and 1.8x headshot multiplier."
+  },
+  {
+    ad: "M416",
+    ad_en: "M416",
+    kategori: "Tabanca & 5.56mm",
+    varyasyon: "5.56mm • 30/40 Mermi • 105 Blok Menzil",
+    varyasyon_en: "5.56mm • 30/40 Rounds • 105m Range",
+    aciklama: "Taktik raylı üst gövde, ayarlanabilir dipçik ve 2 tick hızlı atış tepkisiyle her mesafede dengeli modern taarruz tüfeği.",
+    aciklama_en: "Versatile modern quad-rail 5.56mm rifle with collapsible stock and rapid 2-tick fire responsiveness."
+  },
+  {
+    ad: "SCAR-L",
+    ad_en: "SCAR-L",
+    kategori: "Tabanca & 5.56mm",
+    varyasyon: "5.56mm • 30/40 Mermi • Çöl Rengi (FDE)",
+    varyasyon_en: "5.56mm • 30/40 Rounds • Desert Tan (FDE)",
+    aciklama: "İkonik çöl rengi gövde, SCAR dipçiği ve çok düşük dağılımla yüksek isabetli 5.56mm taarruz tüfeği (8 gövde hasarı).",
+    aciklama_en: "Iconic FDE tan monolithic receiver, SCAR boot stock, low spread, and 8 base damage."
+  },
+  {
+    ad: "G36C",
+    ad_en: "G36C",
+    kategori: "Tabanca & 5.56mm",
+    varyasyon: "5.56mm • 30/40 Mermi • Hızlı Reload",
+    varyasyon_en: "5.56mm • 30/40 Rounds • Fast Reload",
+    aciklama: "Yükseltilmiş üst taşıma rayı, iskelet katlanır dipçik, kompakt gövde ve hızlı şarjör yenileme süresine sahip Alman karabina.",
+    aciklama_en: "Compact German carbine with raised carry-rail bridge, skeleton stock, fast handling, and quicker reload."
+  },
+  {
+    ad: "QBZ",
+    ad_en: "QBZ",
+    kategori: "Tabanca & 5.56mm",
+    varyasyon: "5.56mm • Bullpup • 30/40 Mermi",
+    varyasyon_en: "5.56mm • Bullpup • 30/40 Rounds",
+    aciklama: "Şarjörü kabzanın arkasında yer alan kompakt bullpup tasarım, yüksek taşıma kolu ve dengeli ADS isabeti.",
+    aciklama_en: "Compact bullpup 5.56mm rifle with rear-mounted magazine, high carry handle, and crisp ADS accuracy."
+  },
+  {
+    ad: "K2",
+    ad_en: "K2",
+    kategori: "Tabanca & 5.56mm",
+    varyasyon: "5.56mm • 30/40 Mermi • 108 Blok Menzil",
+    varyasyon_en: "5.56mm • 30/40 Rounds • 108m Range",
+    aciklama: "Uzun nervürlü el kundağı, kapalı arpacık, açılı dipçik ve 1.8x kafadan vuruş çarpanıyla güçlü 5.56mm tüfek.",
+    aciklama_en: "Sleek 5.56mm rifle with ribbed handguard, hooded front sight, angled stock, and 1.8x headshot multiplier."
+  },
+  {
+    ad: "AUG",
+    ad_en: "AUG",
+    kategori: "Tabanca & 5.56mm",
+    varyasyon: "5.56mm • OD Yeşil Bullpup • 110 Blok",
+    varyasyon_en: "5.56mm • OD Green Bullpup • 110m Range",
+    aciklama: "Zeytin yeşili bullpup gövde, entegre dikey ön kabza ve 5.56mm sınıfındaki en keskin nişan isabeti.",
+    aciklama_en: "Olive green bullpup rifle with integrated vertical foregrip and laser-tight 5.56mm accuracy."
+  },
+  {
+    ad: "FAMAS",
+    ad_en: "FAMAS",
+    kategori: "Tabanca & 5.56mm",
+    varyasyon: "5.56mm • Bullpup • Hızlı Atış",
+    varyasyon_en: "5.56mm • Bullpup • High Fire Rate",
+    aciklama: "İkonik uzun üst taşıma köprüsü, kompakt Fransız bullpup gövde ve seri yakın-orta mesafe performansı.",
+    aciklama_en: "Iconic long French carry-handle bridge, bullpup rear magazine, and snappy close-to-mid combat rate."
+  },
+
+  // 7.62mm Tüfekler
+  {
+    ad: "AKM",
+    ad_en: "AKM",
+    kategori: "7.62mm Tüfekler",
+    varyasyon: "7.62mm • 9.5 Hasar • Ahşap Gövde",
+    varyasyon_en: "7.62mm • 9.5 Damage • Wood Furniture",
+    aciklama: "Ahşap dipçik & el kundağı, çelik gövde, kavisli muz şarjör ve 9.5 gövde / 17 kafa hasarıyla klasik 7.62mm gücü.",
+    aciklama_en: "Classic stamped steel receiver, warm wood stock & handguard, curved banana mag, and heavy 9.5 body / 17 headshot damage."
+  },
+  {
+    ad: "Beryl M762",
+    ad_en: "Beryl M762",
+    kategori: "7.62mm Tüfekler",
+    varyasyon: "7.62mm • 9 Hasar • 2 Tick Hız",
+    varyasyon_en: "7.62mm • 9 Damage • 2-Tick Speed",
+    aciklama: "Modernize edilmiş siyah taktik AK gövde, üst ray, ayarlanabilir dipçik ve yüksek atış hızına sahip 7.62mm taarruz tüfeği.",
+    aciklama_en: "Modernized matte-black tactical AK platform with rails, collapsible stock, and fast 2-tick 7.62mm firepower."
+  },
+  {
+    ad: "Mk47 Mutant",
+    ad_en: "Mk47 Mutant",
+    kategori: "7.62mm Tüfekler",
+    varyasyon: "7.62mm • 120 Blok Menzil • 1.85x Kafa",
+    varyasyon_en: "7.62mm • 120m Range • 1.85x Headshot",
+    aciklama: "Uzun M-LOK el kundağı, 120 blok menzil ve 1.85x kafa hasarı çarpanıyla uzun mesafeli 7.62mm hassas tüfek.",
+    aciklama_en: "Long free-float M-LOK handguard, 120-block range, and 1.85x headshot multiplier for long-range 7.62mm precision."
+  },
+  {
+    ad: "Groza",
+    ad_en: "Groza",
+    kategori: "7.62mm Tüfekler",
+    varyasyon: "7.62mm • Bullpup • 9.5 Hasar",
+    varyasyon_en: "7.62mm • Bullpup • 9.5 Damage",
+    aciklama: "Kompakt Rus 7.62mm bullpup, bakalit detaylar, arka muz şarjör ve yüksek yakın-orta mesafe DPS gücü.",
+    aciklama_en: "Compact Russian 7.62mm bullpup with bakelite accents, rear banana magazine, and devastating DPS."
+  },
+  {
+    ad: "ACE32",
+    ad_en: "ACE32",
+    kategori: "7.62mm Tüfekler",
+    varyasyon: "7.62mm • 9 Hasar • Düşük Tepme",
+    varyasyon_en: "7.62mm • 9 Damage • Low Recoil",
+    aciklama: "Galil ACE 7.62mm tasarım, sol kurma kolu, tam boy üst ray ve 7.62mm sınıfındaki en dengeli kontrol.",
+    aciklama_en: "Galil ACE 7.62mm platform with left-side charging handle, full top rail, and the smoothest 7.62mm control."
+  },
+
+  // Aksesuarlar & Dürbünler
+  {
+    ad: "Dürbünler (Red Dot, 2x, 4x, 6x)",
+    ad_en: "Scopes (Red Dot, 2x, 4x, 6x)",
+    kategori: "Aksesuarlar & Dürbünler",
+    varyasyon: "4 Kademe Zoom • ADS İsabet Artışı",
+    varyasyon_en: "4 Zoom Levels • Tighter ADS Spread",
+    aciklama: "Kırmızı Nokta (1x), 2x Dürbün, 4x ACOG ve 6x Keskin Nişancı Dürbünü! Sağ tık nişan (ADS) modunda kademeli yakınlaştırma ve keskin isabet sağlar.",
+    aciklama_en: "Red Dot (1x), 2x Scope, 4x ACOG, and 6x Sniper Scope! Provides progressive ADS zoom and tighter bullet spread."
+  },
+  {
+    ad: "Susturucu",
+    ad_en: "Tactical Suppressor",
+    kategori: "Aksesuarlar & Dürbünler",
+    varyasyon: "Sessiz Atış • -%20 Dağılım",
+    varyasyon_en: "Muffled Audio • -20% Spread",
+    aciklama: "Silahın atış sesini boğuklaştırır, namlu alevi yerine hafif duman çıkarır ve mermi dağılımını %20 azaltır.",
+    aciklama_en: "Muffles gunshot audio, replaces muzzle flame with subtle smoke, and reduces spread by 20%."
+  },
+  {
+    ad: "Taktik Lazer Nişangah",
+    ad_en: "Tactical Laser Sight",
+    kategori: "Aksesuarlar & Dürbünler",
+    varyasyon: "Canlı Kırmızı Nokta • -%50 Hip-Fire",
+    varyasyon_en: "Live Red Dot • -50% Hip-Fire Spread",
+    aciklama: "Nişan aldığın hedef veya blok üzerinde 64 bloğa kadar canlı kırmızı lazer noktası gösterir ve nişansız dağılımı yarıya indirir.",
+    aciklama_en: "Projects a live red laser dot up to 64 blocks on targets/surfaces and cuts hip-fire spread by 50%."
+  },
+  {
+    ad: "Dikey Ön Kabza",
+    ad_en: "Vertical Foregrip",
+    kategori: "Aksesuarlar & Dürbünler",
+    varyasyon: "-%30 Genel Dağılım",
+    varyasyon_en: "-30% Overall Spread",
+    aciklama: "Hem kalçadan (hip-fire) hem nişan (ADS) atışlarında mermi dağılımını %30 azaltarak kontrolü artırır.",
+    aciklama_en: "Reduces bullet spread by 30% in both hip-fire and ADS stances for superior stability."
+  },
+  {
+    ad: "Şarjörler & Mühimmat (9mm / 5.56mm / 7.62mm)",
+    ad_en: "Magazines & Ammo (9mm / 5.56mm / 7.62mm)",
+    kategori: "Aksesuarlar & Dürbünler",
+    varyasyon: "Standart & Uzatılmış Şarjörler",
+    varyasyon_en: "Standard & Extended Mags",
+    aciklama: "9mm (12/20), 5.56mm (30/40) ve 7.62mm (30/40) standart/uzatılmış şarjörler ve bol çıkışlı mermi tarifleri.",
+    aciklama_en: "Standard & extended magazines for 9mm (12/20), 5.56mm (30/40), and 7.62mm (30/40) plus generous ammo crafting recipes."
+  },
+
+  // Yakın Dövüş & Ekipman
+  {
+    ad: "Taktik Bıçak (M9 Bayonet) & Pala",
+    ad_en: "Tactical Knife (M9 Bayonet) & Machete",
+    kategori: "Yakın Dövüş & Ekipman",
+    varyasyon: "3D Model • 7–9 Hasar",
+    varyasyon_en: "3D Model • 7–9 Damage",
+    aciklama: "CS:GO M9 Bayonet tarzı sırt dişli 3D taktik bıçak ve ağır 3D pala; keskin vuruş sesi ve yüksek dayanıklılık.",
+    aciklama_en: "CS:GO-style serrated 3D M9 Bayonet tactical knife and heavy 3D machete with crisp slash sound effects."
+  },
+  {
+    ad: "Taktik Tava (3D)",
+    ad_en: "Tactical Pan (3D)",
+    kategori: "Yakın Dövüş & Ekipman",
+    varyasyon: "3D Model • %40 Mermi Bloğu • Çınlama",
+    varyasyon_en: "3D Model • 40% Bullet Block • Clang",
+    aciklama: "İkonik 3D döküm demir tava! Vuruşta yüksek metal çınlama sesi çıkarır ve eldeyken gelen mermi hasarının %40'ını bloklar.",
+    aciklama_en: "Iconic 3D cast-iron pan! Delivers a loud metallic CLANG on hit and blocks 40% of incoming gunfire damage when held."
+  },
+  {
+    ad: "Beyzbol Sopası & Levye (3D)",
+    ad_en: "Baseball Bat & Crowbar (3D)",
+    kategori: "Yakın Dövüş & Ekipman",
+    varyasyon: "3D Model • Güçlü Savurma",
+    varyasyon_en: "3D Model • Heavy Knockback",
+    aciklama: "Düşmanları uzağa fırlatan 3D beyzbol sopası ve yüksek dayanıklılıklı kırmızı çelik 3D levye.",
+    aciklama_en: "3D wooden baseball bat with heavy knockback and a durable red-steel 3D crowbar."
+  },
+  {
+    ad: "İlk Yardım Çantası & Enerji İçeceği",
+    ad_en: "Medkit & Energy Drink",
+    kategori: "Yakın Dövüş & Ekipman",
+    varyasyon: "Sağ Tık Kullanım • Can & Hız",
+    varyasyon_en: "Right-Click Use • Heal & Boost",
+    aciklama: "İlk Yardım Çantası anında +5 kalp iyileştirir; Enerji İçeceği 15 saniye Hız I + Yenilenme II verir.",
+    aciklama_en: "Medkit instantly restores +5 hearts; Energy Drink grants 15 seconds of Speed I + Regeneration II."
+  },
+
+  // Zırh & Kask
+  {
+    ad: "Taktik Kasklar (Seviye 1 / 2 / 3)",
+    ad_en: "Tactical Helmets (Level 1 / 2 / 3)",
+    kategori: "Zırh & Kask",
+    varyasyon: "3D Giyilebilir • %25–%65 Kafa Koruması",
+    varyasyon_en: "3D Wearable • 25%–65% Headshot Block",
+    aciklama: "Seviye 1 Taktik, Seviye 2 Askeri ve zırhlı vizörlü Seviye 3 Spetsnaz Kask! Kafadan vuruş mermi hasarını %65'e kadar azaltır.",
+    aciklama_en: "Level 1 Tactical, Level 2 Military, and armored-visor Level 3 Spetsnaz Helmet reducing headshot damage by up to 65%."
+  },
+  {
+    ad: "Taktik Yelekler (Seviye 1 / 2 / 3)",
+    ad_en: "Tactical Vests (Level 1 / 2 / 3)",
+    kategori: "Zırh & Kask",
+    varyasyon: "3D Kolsuz Yelek • %20–%55 Mermi Koruması",
+    varyasyon_en: "3D Sleeveless Vest • 20%–55% Bullet Block",
+    aciklama: "Seviye 1 Polis, Seviye 2 Askeri ve Seviye 3 Ağır Zırh Yeleği! Kolsuz temiz 3D görünüm ve %55'e kadar gövde mermi koruması.",
+    aciklama_en: "Level 1 Police, Level 2 Military, and Level 3 Heavy Ballistic Vest with clean sleeveless 3D look and up to 55% bullet damage reduction."
+  }
+];
+
+const SILAHLAR_SURUM_NOTLARI = [
+  {
+    surum: `v${SILAHLAR_SURUM}`,
+    tarih: "27 Aralık 2026",
+    tarih_en: "December 27, 2026",
+    maddeler: [
+      "14 adet 3D ateşli silah eklendi: 9mm Tabanca + 13 taarruz tüfeği (M16A4, M416, SCAR-L, G36C, QBZ, K2, AUG, FAMAS, AKM, Beryl M762, Mk47 Mutant, Groza, ACE32).",
+      "Sağ tık nişan alma (ADS), sol tık ateş + 3D geri tepme/sürgü animasyonu + namlu alevi ve kafadan vuruş çarpanı.",
+      "2x art arda eğilme ile manuel reload ve mermi bitince otomatik 3D şarjör değiştirme animasyonu.",
+      "Envanter 2x2 çalışma alanı ve 3x3 çalışma masasında silah başına 61 farklı eklenti kombinasyonu (standart/uzatılmış şarjör, susturucu, Red Dot / 2x / 4x / 6x dürbün, taktik lazer, dikey ön kabza).",
+      "5 adet 3D yakın dövüş silahı (M9 Bayonet bıçak, pala, tava, beyzbol sopası, levye), İlk Yardım Çantası, Enerji İçeceği ve Seviye 1–3 giyilebilir kask & kolsuz zırh yelekleri."
+    ],
+    maddeler_en: [
+      "Added 14 3D firearms: 9mm Pistol + 13 assault rifles (M16A4, M416, SCAR-L, G36C, QBZ, K2, AUG, FAMAS, AKM, Beryl M762, Mk47 Mutant, Groza, ACE32).",
+      "Right-click ADS aiming, left-click shooting with 3D recoil/bolt blowback + muzzle flash, and headshot multipliers.",
+      "Double-crouch manual reload and automatic 3D reload animation when the magazine empties.",
+      "61 attachment crafting variations per weapon in both the 2x2 inventory grid and 3x3 crafting table (standard/extended mags, suppressor, Red Dot / 2x / 4x / 6x scopes, laser sight, vertical foregrip).",
+      "5 3D melee weapons (M9 Bayonet knife, machete, pan, baseball bat, crowbar), Medkit, Energy Drink, and Level 1–3 wearable helmets & sleeveless ballistic vests."
+    ]
+  }
+];
+
+const SILAHLAR_SSS = [
+  {
+    soru: "Silahıma şarjör ve aksesuarları nasıl takarım?",
+    soru_en: "How do I attach magazines and accessories to my gun?",
+    cevap: "Envanterindeki 2x2 çalışma alanına (veya 3x3 çalışma masasına) silahını + şarjör / dürbün / susturucu / lazer / ön kabzayı koyup birleştirmen yeterli. Daha önce taktığın eklentiler ve mermiler otomatik korunur!",
+    cevap_en: "Simply place your weapon + any magazine, scope, suppressor, laser sight, or foregrip into your 2x2 inventory crafting grid (or 3x3 crafting table). Previously attached mods and ammo are preserved automatically!"
+  },
+  {
+    soru: "Kontroller nasıl çalışıyor?",
+    soru_en: "How do the controls work?",
+    cevap: "<strong>Sol Tık:</strong> Ateş et &nbsp;|&nbsp; <strong>Sağ Tık:</strong> Nişan al (ADS) aç/kapat &nbsp;|&nbsp; <strong>2x Art Arda Eğilme (Shift):</strong> Şarjör değiştir (ayrıca son mermi bitince otomatik şarjör değiştirir).",
+    cevap_en: "<strong>Left-Click:</strong> Shoot &nbsp;|&nbsp; <strong>Right-Click:</strong> Toggle ADS aiming &nbsp;|&nbsp; <strong>Double-Crouch (2x Sneak):</strong> Reload magazine (plus automatic reload when empty)."
+  },
+  {
+    soru: "Deneysel (Experimental) ayarları açmam gerekir mi?",
+    soru_en: "Do I need to enable Experimental toggles?",
+    cevap: "Hayır! Eklenti kararlı <code>@minecraft/server 1.15.0</code> Script API sürümüyle çalışır, deneysel ayar gerektirmez.",
+    cevap_en: "No! The add-on runs on the stable <code>@minecraft/server 1.15.0</code> Script API with no experimental toggles required."
+  }
+];
+
+let silahlarAktifKategori = "Tümü";
+let silahlarArama = "";
+let silahlarDownloadBound = false;
+
+function setupSilahlarSearch() {
+  const input = document.getElementById("silahlar-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    silahlarArama = input.value.trim().toLowerCase();
+    renderSilahlarItems();
+  });
+}
+
+function renderSilahlarCategoryFilters() {
+  const wrap = document.getElementById("silahlar-category-filters");
+  if (!wrap) return;
+  wrap.innerHTML = SILAHLAR_KATEGORILER.map((kat) => {
+    const active = kat === silahlarAktifKategori;
+    const count = kat === "Tümü"
+      ? SILAHLAR_LISTESI.length
+      : SILAHLAR_LISTESI.filter((i) => i.kategori === kat).length;
+    return `
+      <button type="button" class="cat-btn${active ? " active" : ""}" data-kat="${kat}" role="tab" aria-selected="${active}">
+        <span>${silahKatAdi(kat)}</span>
+        <span class="cat-count">${count}</span>
+      </button>
+    `;
+  }).join("");
+
+  wrap.querySelectorAll(".cat-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      silahlarAktifKategori = btn.dataset.kat;
+      renderSilahlarCategoryFilters();
+      renderSilahlarItems();
+    });
+  });
+}
+
+function renderSilahlarItems() {
+  const grid = document.getElementById("silahlar-items-grid");
+  const empty = document.getElementById("silahlar-items-empty");
+  const countBadge = document.getElementById("silahlar-count-badge");
+  if (!grid) return;
+
+  const filtered = SILAHLAR_LISTESI.filter((item) => {
+    const katMatch = silahlarAktifKategori === "Tümü" || item.kategori === silahlarAktifKategori;
+    if (!katMatch) return false;
+    if (!silahlarArama) return true;
+    const hay = `${item.ad} ${item.ad_en} ${item.aciklama} ${item.aciklama_en} ${item.varyasyon} ${item.varyasyon_en} ${item.kategori}`.toLowerCase();
+    return hay.includes(silahlarArama);
+  });
+
+  if (countBadge) countBadge.textContent = t("silahlar_badge_all")(filtered.length);
+  if (empty) empty.hidden = filtered.length > 0;
+
+  grid.innerHTML = filtered.map((b) => {
+    const ad = pickLang(b, "ad");
+    const kat = silahKatAdi(b.kategori);
+    const varyasyon = pickLang(b, "varyasyon");
+    const aciklama = pickLang(b, "aciklama");
+    return `
+      <article class="item-card">
+        <div class="item-media"><div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div></div>
+        <div class="item-body">
+          <div class="item-meta-row">
+            <span class="item-cat-label">${kat}</span>
+            ${varyasyon ? `<span class="item-var-label">${varyasyon}</span>` : ""}
+          </div>
+          <h3>${ad}</h3>
+          <p>${aciklama}</p>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderSilahlarPage() {
+  const btn = document.getElementById("silahlar-download-btn");
+  const btnText = document.getElementById("silahlar-download-btn-text");
+  const zipBtn = document.getElementById("silahlar-download-zip-btn");
+  const zipBtnText = document.getElementById("silahlar-download-zip-btn-text");
+  const metaVersion = document.getElementById("silahlar-meta-version");
+  const metaSize = document.getElementById("silahlar-meta-size");
+  const metaGame = document.getElementById("silahlar-meta-game");
+  const heroBadge = document.getElementById("silahlar-hero-badge");
+  const note = document.getElementById("silahlar-download-note");
+
+  if (btn) {
+    btn.setAttribute("href", SILAHLAR_INDIRME_YOLU);
+    btn.setAttribute("download", SILAHLAR_INDIRME_DOSYA_ADI);
+  }
+  if (zipBtn) {
+    zipBtn.setAttribute("href", SILAHLAR_INDIRME_ZIP_YOLU);
+    zipBtn.setAttribute("download", SILAHLAR_INDIRME_ZIP_ADI);
+  }
+  if (!silahlarDownloadBound) {
+    silahlarDownloadBound = true;
+    if (btn) btn.addEventListener("click", () => { if (note) note.textContent = t("silahlar_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("silahlar_downloading_zip"); });
+  }
+  if (btnText) btnText.textContent = t("silahlar_btn_download");
+  if (zipBtnText) zipBtnText.textContent = t("silahlar_btn_download_zip");
+  if (metaVersion) metaVersion.textContent = `v${SILAHLAR_SURUM}`;
+  if (metaSize) metaSize.textContent = SILAHLAR_DOSYA_BOYUTU;
+  if (metaGame) metaGame.textContent = OYUN_SURUMU;
+  if (heroBadge) heroBadge.textContent = t("silahlar_hero_badge");
+
+  const featGrid = document.getElementById("silahlar-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = SILAHLAR_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      return `
+        <article class="featured-card">
+          <div class="featured-media"><div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div></div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  renderSilahlarCategoryFilters();
+  renderSilahlarItems();
+
+  const chList = document.getElementById("silahlar-changelog-list");
+  if (chList) {
+    chList.innerHTML = SILAHLAR_SURUM_NOTLARI.map((kayit) => {
+      const tarih = pickLang(kayit, "tarih");
+      const maddeler = pickLang(kayit, "maddeler");
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${kayit.surum}</span>
+            <span class="changelog-date">${tarih}</span>
+          </div>
+          <ul class="changelog-items">
+            ${maddeler.map((m) => `<li>${m}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("silahlar-faq-list");
+  if (faqList) {
+    faqList.innerHTML = SILAHLAR_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>
