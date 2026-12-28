@@ -142,6 +142,10 @@ const UI_TEXT = {
     boss_downloading_zip: `${BOSS_INDIRME_ZIP_ADI} indiriliyor...`,
     boss_cta_list: "Tüm Bossları İncele",
     boss_video_sub: "Boss Add-On'undaki tüm bossları, saldırılarını ve müziklerini oyun içi tanıtım videosunda izleyin.",
+    silahlar_video_sub: "Silahlar Add-On'undaki tüm 3D silahları, nişan alma (ADS), şarjör ve aksesuar sistemlerini tanıtım videosunda izleyin.",
+    npc_video_sub: "NPC Add-On'undaki 100 meslek skini, gerçek meslek yapay zekası ve Komutan Asası sistemini tanıtım videosunda izleyin.",
+    veh_video_sub: "Vehicles Add-On'undaki 26 kara, deniz, hava ve raylı aracı, yol bloklarını ve mekanik sistemleri tanıtım videosunda izleyin.",
+    splus_video_sub: "Survival+ Add-On'undaki Ruby aletleri, otomatik sandıkları, maden kaskını, duvar tırmanma botunu ve bosslu zindan kulelerini tanıtım videosunda izleyin.",
     boss_featured_sub: "Boss eklentisinin temel savaş ve atmosfer özellikleri.",
     boss_catalog_heading: "Boss Kataloğu",
     boss_catalog_sub: "Eklentideki tüm bosslar, can değerleri, özel saldırıları ve müzikleri.",
@@ -326,6 +330,10 @@ const UI_TEXT = {
     boss_downloading_zip: `Downloading ${BOSS_INDIRME_ZIP_ADI}...`,
     boss_cta_list: "Browse All Bosses",
     boss_video_sub: "Watch all bosses, attacks, and music of the Boss Add-On in the official YouTube showcase.",
+    silahlar_video_sub: "Watch all 3D firearms, ADS aiming, reload animations, and attachments of the Weapons Add-On on YouTube.",
+    npc_video_sub: "Watch the 100 profession skins, real job AI, and Squad Commander Staff of the NPC Add-On on YouTube.",
+    veh_video_sub: "Watch all 26 land, sea, air, and rail vehicles plus road & traffic blocks of the Vehicles Add-On on YouTube.",
+    splus_video_sub: "Watch the Ruby tools, auto-collector chests, Miner Helmet, wall-climbing Ruby Boots, and Dungeon Bosses of Survival+ on YouTube.",
     boss_featured_sub: "Core combat and atmosphere features of the Boss Add-On.",
     boss_catalog_heading: "Boss Catalog",
     boss_catalog_sub: "All bosses in the pack, their health, special attacks, and music.",
@@ -4348,9 +4356,10 @@ function renderSilahlarItems() {
     const kat = silahKatAdi(b.kategori);
     const varyasyon = pickLang(b, "varyasyon");
     const aciklama = pickLang(b, "aciklama");
+    const imgSrc = b.gorsel || "assets/ekran/banner_silahlar.jpg";
     return `
       <article class="item-card">
-        <div class="item-media"><div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div></div>
+        <div class="item-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
         <div class="item-body">
           <div class="item-meta-row">
             <span class="item-cat-label">${kat}</span>
@@ -4400,9 +4409,10 @@ function renderSilahlarPage() {
     featGrid.innerHTML = SILAHLAR_ONE_CIKANLAR.map((item) => {
       const ad = pickLang(item, "ad");
       const aciklama = pickLang(item, "aciklama");
+      const imgSrc = item.gorsel || "assets/ekran/banner_silahlar.jpg";
       return `
         <article class="featured-card">
-          <div class="featured-media"><div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div></div>
+          <div class="featured-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
           <div class="featured-body">
             <h3>${ad}</h3>
             <p>${aciklama}</p>
@@ -4489,28 +4499,40 @@ const SPLUS_ONE_CIKANLAR = [
   {
     ad: "6 Kademeli Alan Kazan Ruby Aletler",
     ad_en: "6-Tier Area-Mining Ruby Tools",
+    gorsel: "assets/ekran/splus_ruby_tools.jpg",
     aciklama: "Nalbant Masasında büyü kaybetmeden yükseltilen Tahta (2×2×1), Taş (3×3×1), Demir (4×4×2), Altın/Elmas (5×5×3) ve Netherit (6×6×4) Kazma, Kürek ve Çapalar. Eğilince 1×1 kırar!",
     aciklama_en: "Upgrade Wooden (2×2×1) to Netherite (6×6×4) Pickaxes, Shovels & Hoes at the Smithing Table while keeping all enchantments. Sneak for 1×1 precision!"
   },
   {
     ad: "3 Otomatik Sandık & 6×6 Ruby Mıknatıs",
     ad_en: "3 Auto-Collector Chests & 6×6 Ruby Magnet",
+    gorsel: "assets/ekran/splus_auto_chests.jpg",
     aciklama: "Blok, Yemek ve Maden Sandıkları üst envanterindeki (9–35) eşyaları otomatik çekerken ana 9 slota dokunmaz. 6×6 Mıknatıs yerdeki tüm eşya ve XP'leri sana çeker!",
     aciklama_en: "Block, Food & Ore Chests auto-pull matching items from slots 9–35 while leaving your 9 hotbar slots untouched. 6×6 Magnet pulls all items & XP!"
   },
   {
     ad: "Büyü Zindan Kuleleri & 3 Yeni Boss",
     ad_en: "Enchanted Dungeon Towers & 3 Bosses",
+    gorsel: "assets/ekran/splus_dungeon_bosses.jpg",
     aciklama: "3, 5 ve 7 katlı kulelerin zirvesinde Zindan Muhafızı, Kızıl Şövalye ve Karanlık Lord! Bossu kesince Minecraft'taki tüm büyülerden ağırlıklı 1 adet Büyülü Kitap düşer.",
     aciklama_en: "Climb 3, 5 & 7-floor towers to battle the Tower Guardian, Crimson Knight & Dark Overlord for weighted Enchanted Books from every Minecraft enchantment!"
   },
   {
     ad: "Maden Kaskı, Ruby Bot & Rehber Kitabı",
     ad_en: "Miner Helmet, Ruby Boots & Guide Book",
+    gorsel: "assets/ekran/splus_helmet_boots.jpg",
     aciklama: "Maden Kaskı baktığın yönü canlı aydınlatır, Ruby Bot düz duvarlara merdiven gibi tırmanmanı sağlar ve oyun başında verilen Rehber Kitabı tüm tarifleri içerir.",
     aciklama_en: "Miner Helmet dynamically lights your path ahead, Ruby Boots let you climb sheer walls like ladders, and the starter Guide Book lists every recipe!"
   }
 ];
+
+const SPLUS_KATEGORI_GORSEL = {
+  "Ruby & Aletler": "assets/ekran/splus_ruby_tools.jpg",
+  "Otomasyon & Depolama": "assets/ekran/splus_auto_chests.jpg",
+  "Keşif & Zırh": "assets/ekran/splus_helmet_boots.jpg",
+  "Zindanlar & Bosslar": "assets/ekran/splus_dungeon_bosses.jpg",
+  "Oynanış Kolaylıkları": "assets/ekran/banner_survival_plus.jpg"
+};
 
 const SPLUS_LISTESI = [
   {
@@ -4564,6 +4586,7 @@ const SPLUS_LISTESI = [
     kategori: "Ruby & Aletler",
     varyasyon: "1561 Dayanıklılık",
     varyasyon_en: "1561 Durability",
+    gorsel: "assets/ekran/splus_axe_wand_magnet.jpg",
     aciklama: "3 Ruby Külçesi + 2 Çubuk ile yapılır. Tüm eski ve yeni ağaçları tek vuruşta indirip yaprakları hızla temizler; eğilince tek kütük keser.",
     aciklama_en: "Crafted with 3 Ruby Ingots + 2 Sticks. Fells all vanilla & 1.21+ trees in one chop with fast leaf decay (sneak for single log)."
   },
@@ -4573,6 +4596,7 @@ const SPLUS_LISTESI = [
     kategori: "Ruby & Aletler",
     varyasyon: "4 Köşe Otomatik İnşa",
     varyasyon_en: "4-Corner Auto Build",
+    gorsel: "assets/ekran/splus_axe_wand_magnet.jpg",
     aciklama: "6 Ruby Külçesi + 1 Çubuk ile yapılır. 4 köşeye sağ tıkladığında sol elindeki veya hotbar'daki bloklarla alanı anında doldurur (Eğil+Sağ Tık: sıfırla).",
     aciklama_en: "Crafted with 6 Ruby Ingots + 1 Stick. Right-click 4 corners to auto-fill walls or floors using blocks from your inventory."
   },
@@ -4591,6 +4615,7 @@ const SPLUS_LISTESI = [
     kategori: "Otomasyon & Depolama",
     varyasyon: "Eşya & XP Çekimi",
     varyasyon_en: "Item & XP Pull",
+    gorsel: "assets/ekran/splus_axe_wand_magnet.jpg",
     aciklama: "2 Demir + 5 Ruby ile yapılır. Envanterdeyken 6×6 alandaki tüm eşyaları ve XP kürelerini sana çeker. Sağ tıkla aç/kapat, eğilince geçici durur.",
     aciklama_en: "Crafted with 2 Iron + 5 Ruby. Pulls all dropped items & XP orbs within 6×6 blocks. Right-click to toggle, sneak to pause."
   },
@@ -4775,9 +4800,10 @@ function renderSplusItems() {
     const kat = splusKatAdi(b.kategori);
     const varyasyon = pickLang(b, "varyasyon");
     const aciklama = pickLang(b, "aciklama");
+    const imgSrc = b.gorsel || SPLUS_KATEGORI_GORSEL[b.kategori] || "assets/ekran/banner_survival_plus.jpg";
     return `
       <article class="item-card">
-        <div class="item-media"><div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div></div>
+        <div class="item-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
         <div class="item-body">
           <div class="item-meta-row">
             <span class="item-cat-label">${kat}</span>
@@ -4827,9 +4853,10 @@ function renderSplusPage() {
     featGrid.innerHTML = SPLUS_ONE_CIKANLAR.map((item) => {
       const ad = pickLang(item, "ad");
       const aciklama = pickLang(item, "aciklama");
+      const imgSrc = item.gorsel || "assets/ekran/banner_survival_plus.jpg";
       return `
         <article class="featured-card">
-          <div class="featured-media"><div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div></div>
+          <div class="featured-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
           <div class="featured-body">
             <h3>${ad}</h3>
             <p>${aciklama}</p>
