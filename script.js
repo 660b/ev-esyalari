@@ -38,7 +38,7 @@ const SILAHLAR_INDIRME_ZIP_ADI = `Silahlar_v${SILAHLAR_SURUM}.zip`;
 const SILAHLAR_INDIRME_ZIP_YOLU = `indir/${SILAHLAR_INDIRME_ZIP_ADI}`;
 
 const SPLUS_SURUM = "1.0.0";
-const SPLUS_DOSYA_BOYUTU = "128 KB";
+const SPLUS_DOSYA_BOYUTU = "138 KB";
 const SPLUS_INDIRME_DOSYA_ADI = `SurvivalPlus_v${SPLUS_SURUM}.mcaddon`;
 const SPLUS_INDIRME_YOLU = `indir/${SPLUS_INDIRME_DOSYA_ADI}`;
 const SPLUS_INDIRME_ZIP_ADI = `SurvivalPlus_v${SPLUS_SURUM}.zip`;
@@ -3642,28 +3642,28 @@ const NPC_ONE_CIKANLAR = [
     ad_en: "100 Profession & Character Skins + Search",
     aciklama: "Özel Skin NPC içinde 10 kategoride 100 farklı 64x64 skin! Türkçe karakter duyarsız arama butonuyla doktor, polis, şövalye, robot, aşçı gibi skinleri saniyeler içinde bul ve uygula.",
     aciklama_en: "100 handcrafted 64x64 skins across 10 categories inside the Custom Skin NPC, complete with instant keyword search.",
-    gorsel: "assets/ekran/npc_showcase.png"
+    gorsel: "assets/ekran/banner_npc.jpg"
   },
   {
     ad: "Mesleğe Özel Gerçek Yapay Zeka",
     ad_en: "Real Profession AI Behaviors",
     aciklama: "Skinler sadece kozmetik değil! Doktor yaralıları iyileştirir, Polis/Şövalye düdükle yardıma koşar, İtfaiyeci yangın söndürür, Aşçı sıcak yemek verir, Çiftçi ekin biçer/eker, Demirci zırh & alet tamir eder.",
     aciklama_en: "Skins aren't just cosmetic! Medics heal, Guards rush to rescue with a whistle, Firefighters put out fires, Chefs serve hot meals, Farmers harvest & replant crops, and Blacksmiths repair tools & armor.",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_cinematic_rpg.jpg"
   },
   {
     ad: "Komutan Asası — Çoklu Manga Kontrolü",
     ad_en: "Commander Staff — Multi-NPC Squad Control",
     aciklama: "Tek eşyayla 8 NPC'ye kadar manga kur! Hepsine aynı anda 'Beni Takip Et', 'Hattı Tut (Savunma Dizilişi)', 'Şuraya Saldır / Hücum' veya 'Tüm Sahneleri Başlat' emri ver.",
     aciklama_en: "Link up to 8 NPCs into one squad with a single staff! Command Follow, Hold the Line (formation), Charge Target, Squad Pose, or Start All Scenes at once.",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_cinematic_rpg.jpg"
   },
   {
     ad: "Sahne / Sinematik Yönetmeni",
     ad_en: "Cinematic Scene Director",
     aciklama: "YouTuber ve harita yapımcıları için 12 adımlık aksiyon zinciri: '1. Kapıya yürü → 2. 3 saniye bekle → 3. Konuş → 4. El salla → 5. Efekt çal'. Tek tuşla veya döngüde oynat!",
     aciklama_en: "Built for YouTubers & map makers: chain up to 12 actions (Walk, Wait, Speak, Pose, Look, Particles/Sound) and play on demand or in a continuous loop.",
-    gorsel: ""
+    gorsel: "assets/ekran/banner_npc.jpg"
   }
 ];
 
@@ -3903,14 +3903,15 @@ function renderNpcPage() {
 
   const itemsGrid = document.getElementById("npc-items-grid");
   if (itemsGrid) {
-    itemsGrid.innerHTML = NPC_LISTESI.map((b) => {
+    itemsGrid.innerHTML = NPC_LISTESI.map((b, idx) => {
       const ad = pickLang(b, "ad");
       const kat = pickLang(b, "kategori");
       const varyasyon = pickLang(b, "varyasyon");
       const aciklama = pickLang(b, "aciklama");
-      const mediaHtml = b.gorsel
-        ? `<img src="${b.gorsel}" alt="${ad}" loading="lazy" decoding="async" />`
-        : `<div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div>`;
+      const imgSrc = b.gorsel && b.gorsel !== "assets/ekran/npc_showcase.png"
+        ? b.gorsel
+        : (idx % 2 === 0 ? "assets/ekran/npc_cinematic_rpg.jpg" : "assets/ekran/banner_npc.jpg");
+      const mediaHtml = `<img src="${imgSrc}" alt="${ad}" loading="lazy" decoding="async" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" />`;
       return `
         <article class="item-card">
           <div class="item-media">${mediaHtml}</div>
@@ -3999,22 +4000,33 @@ const SILAHLAR_ONE_CIKANLAR = [
   {
     ad: "Sağ Tık Nişan (ADS) & Sol Tık Ateş",
     ad_en: "Right-Click ADS & Left-Click Fire",
+    gorsel: "assets/ekran/silahlar_rifles.jpg",
     aciklama: "Sağ tıkla nişan moduna (ADS) geç, 2x/4x/6x dürbünlerle yakınlaştır; sol tıkla 3D geri tepme, sürgü hareketi, namlu alevi ve kafadan vuruş çarpanıyla ateş et.",
     aciklama_en: "Toggle ADS with right-click and zoom with 2x/4x/6x scopes; fire on left-click with 3D recoil, bolt blowback, muzzle flash, and headshot multipliers."
   },
   {
     ad: "2x Eğilme & Otomatik 3D Şarjör Yenileme",
     ad_en: "Double-Crouch & Auto 3D Reload",
+    gorsel: "assets/ekran/silahlar_melee_armor.jpg",
     aciklama: "Art arda 2 kere eğilerek istediğin anda şarjör değiştir veya son mermin bittiğinde otomatik reload devreye girsin; 3D şarjör çıkarma/takma animasyonu ve ilerleme çubuğuyla.",
     aciklama_en: "Double-crouch anytime to reload or let auto-reload kick in on an empty mag, complete with 3D magazine swap animations and an ActionBar progress bar."
   },
   {
     ad: "Envanter Çalışma Masasında 61 Varyasyon Eklenti",
     ad_en: "61 Attachment Variations in Crafting Grid",
+    gorsel: "assets/ekran/silahlar_attachments.jpg",
     aciklama: "Envanterdeki 2x2 çalışma alanında (veya 3x3 masada) silahını standart/uzatılmış şarjör, susturucu, Red Dot / 2x / 4x / 6x dürbün, lazer ve ön kabza ile dilediğin gibi birleştir.",
     aciklama_en: "Combine any weapon in the 2x2 inventory grid or 3x3 crafting table with standard/extended mags, suppressor, Red Dot / 2x / 4x / 6x scopes, laser sight, and vertical grip."
   }
 ];
+
+const SILAHLAR_KATEGORI_GORSEL = {
+  "Tabanca & 5.56mm": "assets/ekran/silahlar_rifles.jpg",
+  "7.62mm Tüfekler": "assets/ekran/silahlar_rifles.jpg",
+  "Aksesuarlar & Dürbünler": "assets/ekran/silahlar_attachments.jpg",
+  "Yakın Dövüş & Ekipman": "assets/ekran/silahlar_melee_armor.jpg",
+  "Zırh & Kask": "assets/ekran/silahlar_melee_armor.jpg"
+};
 
 const SILAHLAR_LISTESI = [
   // Tabanca & 5.56mm
@@ -4356,7 +4368,7 @@ function renderSilahlarItems() {
     const kat = silahKatAdi(b.kategori);
     const varyasyon = pickLang(b, "varyasyon");
     const aciklama = pickLang(b, "aciklama");
-    const imgSrc = b.gorsel || "assets/ekran/banner_silahlar.jpg";
+    const imgSrc = b.gorsel || SILAHLAR_KATEGORI_GORSEL[b.kategori] || "assets/ekran/banner_silahlar.jpg";
     return `
       <article class="item-card">
         <div class="item-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
@@ -4531,7 +4543,7 @@ const SPLUS_KATEGORI_GORSEL = {
   "Otomasyon & Depolama": "assets/ekran/splus_auto_chests.jpg",
   "Keşif & Zırh": "assets/ekran/splus_helmet_boots.jpg",
   "Zindanlar & Bosslar": "assets/ekran/splus_dungeon_bosses.jpg",
-  "Oynanış Kolaylıkları": "assets/ekran/banner_survival_plus.jpg"
+  "Oynanış Kolaylıkları": "assets/ekran/splus_thirst_climate.jpg"
 };
 
 const SPLUS_LISTESI = [
@@ -4541,6 +4553,7 @@ const SPLUS_LISTESI = [
     kategori: "Ruby & Aletler",
     varyasyon: "Demir Yüksekliği",
     varyasyon_en: "Iron Height",
+    gorsel: "assets/ekran/splus_ruby_ore.jpg",
     aciklama: "Y -24 ile 56 arasında demir sıklığında ve sandıklarda/kalıntılarda çıkar. Demir, Altın, Elmas veya Netherit kazmayla kırılır, fırında Ruby Külçesine pişer.",
     aciklama_en: "Spawns at iron height & frequency (Y -24 to 56) plus ruin/dungeon chests. Mine with Iron/Gold/Diamond/Netherite pickaxes and smelt into Ruby Ingots."
   },
@@ -4550,6 +4563,7 @@ const SPLUS_LISTESI = [
     kategori: "Ruby & Aletler",
     varyasyon: "64 Eşya Pişirir",
     varyasyon_en: "Smelts 64 Items",
+    gorsel: "assets/ekran/splus_ruby_ore.jpg",
     aciklama: "Ortaya 1 Kömür, etrafına 8 Ham Ruby ile yapılır. Tek parça fırında tam 64 eşya pişirir.",
     aciklama_en: "Crafted with 1 Coal surrounded by 8 Raw Ruby. A single piece smelts a full stack of 64 items."
   },
@@ -4559,6 +4573,7 @@ const SPLUS_LISTESI = [
     kategori: "Ruby & Aletler",
     varyasyon: "2×2×1 → 6×6×4",
     varyasyon_en: "2×2×1 → 6×6×4",
+    gorsel: "assets/ekran/splus_ruby_tools.jpg",
     aciklama: "Tahta, Taş, Demir, Altın, Elmas ve Netherit kazmalar şablon + Ruby Külçesi ile Nalbant Masasında yükselir. Büyü, hız, seviye ve dayanıklılık kuralları korunur.",
     aciklama_en: "Upgrade Wood through Netherite pickaxes via Smithing Table templates. Preserves enchantments, speed, tier protection, XP, Fortune & durability per block."
   },
@@ -4568,6 +4583,7 @@ const SPLUS_LISTESI = [
     kategori: "Ruby & Aletler",
     varyasyon: "2×2×1 → 6×6×4",
     varyasyon_en: "2×2×1 → 6×6×4",
+    gorsel: "assets/ekran/splus_ruby_shovels.jpg",
     aciklama: "Aynı yükseltme şablonlarıyla Nalbant Masasında yükselir. Toprak, kum, çakıl, kil, kar ve ruh kumunu alan halinde temizler (eğilince 1×1).",
     aciklama_en: "Upgraded with the same Ruby templates. Clears dirt, sand, gravel, clay, snow & soul sand in huge areas (sneak for 1×1)."
   },
@@ -4577,6 +4593,7 @@ const SPLUS_LISTESI = [
     kategori: "Ruby & Aletler",
     varyasyon: "2×2 → 6×6 Hasat",
     varyasyon_en: "2×2 → 6×6 Harvest",
+    gorsel: "assets/ekran/splus_ruby_hoes.jpg",
     aciklama: "Olgun buğday, havuç, patates, pancar ve nether yumrusunu alan halinde sağ tıkla hasat edip otomatik yeniden eker; toprağı alan halinde sürer.",
     aciklama_en: "Right-click mature wheat, carrots, potatoes, beetroot & nether wart to area-harvest and auto-replant, or till farmland in 2×2 up to 6×6."
   },
@@ -4596,7 +4613,7 @@ const SPLUS_LISTESI = [
     kategori: "Ruby & Aletler",
     varyasyon: "4 Köşe Otomatik İnşa",
     varyasyon_en: "4-Corner Auto Build",
-    gorsel: "assets/ekran/splus_axe_wand_magnet.jpg",
+    gorsel: "assets/ekran/splus_builder_wand.jpg",
     aciklama: "6 Ruby Külçesi + 1 Çubuk ile yapılır. 4 köşeye sağ tıkladığında sol elindeki veya hotbar'daki bloklarla alanı anında doldurur (Eğil+Sağ Tık: sıfırla).",
     aciklama_en: "Crafted with 6 Ruby Ingots + 1 Stick. Right-click 4 corners to auto-fill walls or floors using blocks from your inventory."
   },
@@ -4606,6 +4623,7 @@ const SPLUS_LISTESI = [
     kategori: "Otomasyon & Depolama",
     varyasyon: "27 Slot • Hotbar Korumalı",
     varyasyon_en: "27 Slots • Hotbar Safe",
+    gorsel: "assets/ekran/splus_auto_chests.jpg",
     aciklama: "Sandık + 2 Ruby + Tahta/Pişmiş Et/Demir ile yapılır. Üst envanterdeki (9–35) eşyaları otomatik toplar; yere koyup sağ tıkla 27 slotluk sandık gibi açılır.",
     aciklama_en: "Crafted with Chest + 2 Ruby + Planks/Cooked Meat/Iron. Auto-pulls from upper inventory (9–35) without touching hotbar; place & right-click to open 27 slots."
   },
@@ -4615,7 +4633,7 @@ const SPLUS_LISTESI = [
     kategori: "Otomasyon & Depolama",
     varyasyon: "Eşya & XP Çekimi",
     varyasyon_en: "Item & XP Pull",
-    gorsel: "assets/ekran/splus_axe_wand_magnet.jpg",
+    gorsel: "assets/ekran/splus_ruby_magnet.jpg",
     aciklama: "2 Demir + 5 Ruby ile yapılır. Envanterdeyken 6×6 alandaki tüm eşyaları ve XP kürelerini sana çeker. Sağ tıkla aç/kapat, eğilince geçici durur.",
     aciklama_en: "Crafted with 2 Iron + 5 Ruby. Pulls all dropped items & XP orbs within 6×6 blocks. Right-click to toggle, sneak to pause."
   },
@@ -4625,6 +4643,7 @@ const SPLUS_LISTESI = [
     kategori: "Otomasyon & Depolama",
     varyasyon: "Otomatik Çiftlik",
     varyasyon_en: "Auto Breeding",
+    gorsel: "assets/ekran/splus_farm_feeder.jpg",
     aciklama: "7 Tahta + 1 Ruby + 1 Sandık ile yapılır. İçine koyduğun buğday/havuç/tohumla 8 blok çevredeki inek, koyun, keçi, domuz ve tavukları otomatik çoğaltır.",
     aciklama_en: "Crafted with 7 Planks + 1 Ruby + 1 Chest. Automatically feeds & breeds nearby cows, sheep, goats, pigs & chickens using stored food."
   },
@@ -4634,6 +4653,7 @@ const SPLUS_LISTESI = [
     kategori: "Otomasyon & Depolama",
     varyasyon: "Eğil + Sol Tık",
     varyasyon_en: "Sneak + Left-Click",
+    gorsel: "assets/ekran/splus_quick_deposit.jpg",
     aciklama: "Herhangi bir sandık, fıçı veya shulker kutusuna Eğil + Sol Tık yaparak üst envanterindeki (9–35) tüm eşyaları tek hamlede aktar (zırh ve hotbar korunur).",
     aciklama_en: "Sneak + Left-Click any chest, barrel or shulker box to dump upper inventory (slots 9–35) instantly while keeping armor & hotbar safe."
   },
@@ -4643,6 +4663,7 @@ const SPLUS_LISTESI = [
     kategori: "Keşif & Zırh",
     varyasyon: "İz Bırakmayan Işık",
     varyasyon_en: "Zero-Trail Light",
+    gorsel: "assets/ekran/splus_helmet_boots.jpg",
     aciklama: "Deri Başlık + Meşale ile yapılan Maden Kaskı kafandayken baktığın yönü aydınlatır; ayrıca elde tutulan tüm ışık kaynakları iz bırakmadan çevreni aydınlatır.",
     aciklama_en: "Leather Helmet + Torch crafts a wearable Miner Helmet that lights ahead of you; all held light sources emit dynamic light with zero ghost trails."
   },
@@ -4652,6 +4673,7 @@ const SPLUS_LISTESI = [
     kategori: "Keşif & Zırh",
     varyasyon: "429 Dayanıklılık",
     varyasyon_en: "429 Durability",
+    gorsel: "assets/ekran/splus_helmet_boots.jpg",
     aciklama: "4 Ruby Külçesi ile yapılır. Giyiliyken herhangi bir düz duvarın yanında merdiven çıkar gibi tırmanmanı ve eğilince duvara tutunmanı sağlar.",
     aciklama_en: "Crafted with 4 Ruby Ingots. Climb straight up any solid wall like a ladder and hold Sneak to cling in place."
   },
@@ -4661,6 +4683,7 @@ const SPLUS_LISTESI = [
     kategori: "Zindanlar & Bosslar",
     varyasyon: "Köy Sıklığında",
     varyasyon_en: "Village Rarity",
+    gorsel: "assets/ekran/splus_dungeon_bosses.jpg",
     aciklama: "Alt katlarda zombi, iskelet, creeper ve cadıların bulunduğu, en üst katta boss arenası olan 3 farklı yükseklikte zindan kulesi.",
     aciklama_en: "3 tower heights packed with zombies, skeletons, creepers & witches on lower floors and a rooftop boss arena."
   },
@@ -4670,6 +4693,7 @@ const SPLUS_LISTESI = [
     kategori: "Zindanlar & Bosslar",
     varyasyon: "120 / 220 / 360 Can",
     varyasyon_en: "120 / 220 / 360 HP",
+    gorsel: "assets/ekran/splus_three_bosses.jpg",
     aciklama: "Zindan Muhafızı, Kızıl Şövalye ve Karanlık Lord bossları! Kesildiğinde Minecraft'taki tüm büyülerden ağırlıklı seçilen 1 adet Büyülü Kitap + Ruby düşürür.",
     aciklama_en: "Defeat the Tower Guardian, Crimson Knight & Dark Overlord for 1 weighted Enchanted Book from every Minecraft enchantment plus Ruby loot."
   },
@@ -4679,17 +4703,29 @@ const SPLUS_LISTESI = [
     kategori: "Zindanlar & Bosslar",
     varyasyon: "Nether & End Keşfi",
     varyasyon_en: "Nether & End",
+    gorsel: "assets/ekran/splus_nether_end.jpg",
     aciklama: "Nether'da Blaze, Wither İskeleti ve Nether Yumrusu tarlalı Mini Kaleler; End dış adalarında Shulker'lı ve Elytra şanslı Mini End Kuleleri doğal oluşur.",
     aciklama_en: "Mini Nether Fortresses (Blazes, Wither Skeletons, Nether Wart) and outer-End Mini Towers (Shulkers & Elytra chance) generate as you explore."
   },
   {
-    ad: "Kırılmaz Tarla, Çift Kapı & Can/Dayanıklılık HUD",
-    ad_en: "No-Trample, Double Doors & Combat HUD",
+    ad: "Susuzluk Barı & Soğuk/Sıcak İklim Sistemi",
+    ad_en: "Thirst Bar & Cold/Heat Climate System",
+    kategori: "Oynanış Kolaylıkları",
+    varyasyon: "Su İçme • Kask & Göğüslük",
+    varyasyon_en: "Drink Water • Helmet & Chestplate",
+    gorsel: "assets/ekran/splus_thirst_climate.jpg",
+    aciklama: "Hayatta kalmada canlı Susuzluk Barı (suya/kazana sağ tıklayarak +6 veya cam şişeyle su içerek +10 dolar), karlı/buzlu yerlerde üşüyüp donma (Göğüslük ve ateş korur) ve çölde gündüz güneş altında bulantı (Başlık/Kask, gölge ve su korur)!",
+    aciklama_en: "Live Survival Thirst Bar (right-click water/cauldrons for +6 or drink Water Bottles for +10), freezing cold in snowy areas (protected by Chestplate & fire), and desert daytime heat nausea (protected by Helmet, shade & water)!"
+  },
+  {
+    ad: "Gün, Saat, Koordinat, Kırılmaz Tarla & Çift Kapı",
+    ad_en: "Day/Time/Coords HUD, No-Trample & Double Doors",
     kategori: "Oynanış Kolaylıkları",
     varyasyon: "Otomatik Aktif",
     varyasyon_en: "Always Active",
-    aciklama: "Zıplayınca bozulmayan tarla toprağı, birlikte açılan çift kapılar, baktığın/vurduğun mobun canlı can barı, alet dayanıklılık göstergesi, %92 azaltılmış ölü yapraklar ve başlangıç Rehber Kitabı!",
-    aciklama_en: "No-trample farmland, synchronized double doors, live Mob HP & Tool Durability HUD, 92% fewer leaf litter drops, and an interactive starter Guide Book!"
+    gorsel: "assets/ekran/splus_farm_feeder.jpg",
+    aciklama: "Hotbar üstünde canlı Gün, 24 saatlik Saat, X/Y/Z Koordinatları, Mob Canı ve Alet Dayanıklılığı HUD'u; kırılmaz tarla toprağı, senkronize çift kapılar, %92 azaltılmış ölü yapraklar ve başlangıç Rehber Kitabı!",
+    aciklama_en: "Live Day, 24h Time, X/Y/Z Coordinates, Mob HP & Tool Durability HUD, no-trample farmland, synchronized double doors, 92% fewer leaf litter drops, and starter Guide Book!"
   }
 ];
 
@@ -4705,7 +4741,8 @@ const SPLUS_SURUM_NOTLARI = [
       "Blok, Yemek ve Maden Otomatik Sandıkları, Hızlı Sandık Boşaltma ve Otomatik Yemlik Bloğu eklendi.",
       "Maden Kaskı, iz bırakmayan dinamik ışıklandırma, duvar tırmanan Ruby Bot, Kırılmaz Tarla ve Çift Kapı eklendi.",
       "3/5/7 katlı Büyü Zindan Kuleleri, 3 özel Boss (Zindan Muhafızı, Kızıl Şövalye, Karanlık Lord) ve Mini Nether/End yapıları eklendi.",
-      "Oyun içi etkileşimli Survival+ Rehber Kitabı, Mob Canı & Alet Dayanıklılığı HUD'u ve ölü yaprak azaltma eklendi."
+      "Oyun içi etkileşimli Survival+ Rehber Kitabı, canlı Gün / Saat / X-Y-Z Koordinat + Mob Canı & Alet Dayanıklılığı HUD'u ve ölü yaprak azaltma eklendi.",
+      "Susuzluk Barı (suya sağ tıklayarak veya cam şişeyle su içerek dolan) ve Soğuk/Sıcak İklim Sistemi (soğukta Göğüslük, çölde Başlık/Kask koruması) ile tüm 6 kademe için Ruby Nalbant Masası menüsü eklendi."
     ],
     maddeler_en: [
       "Added Ruby Ore (iron height & frequency), Raw Ruby, Ruby Ingot, and 64-item Ruby Coal.",
@@ -4714,7 +4751,8 @@ const SPLUS_SURUM_NOTLARI = [
       "Added Block, Food & Ore Auto-Collector Chests, Quick Chest Deposit, and Auto Feeder Block.",
       "Added Miner Helmet, zero-trail dynamic lighting, wall-climbing Ruby Boots, No-Trample Farmland, and Double Doors.",
       "Added 3/5/7-floor Enchanted Dungeon Towers, 3 custom Bosses, and Mini Nether Fortress / Mini End Tower.",
-      "Added interactive starter Survival+ Guide Book, Mob HP & Tool Durability HUD, and 92% leaf litter reduction."
+      "Added interactive starter Survival+ Guide Book, live Day / Time / Coordinates + Mob HP & Tool Durability HUD, and 92% leaf litter reduction.",
+      "Added Thirst Bar (right-click water or drink Water Bottles), Cold/Heat Climate System (Chestplate for cold, Helmet for desert heat), and full 6-tier Ruby Smithing Table upgrade menu."
     ]
   }
 ];
