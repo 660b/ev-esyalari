@@ -44,6 +44,13 @@ const SPLUS_INDIRME_YOLU = `indir/${SPLUS_INDIRME_DOSYA_ADI}`;
 const SPLUS_INDIRME_ZIP_ADI = `SurvivalPlus_v${SPLUS_SURUM}.zip`;
 const SPLUS_INDIRME_ZIP_YOLU = `indir/${SPLUS_INDIRME_ZIP_ADI}`;
 
+const GOLEM_SURUM = "1.0.0";
+const GOLEM_DOSYA_BOYUTU = "63 KB";
+const GOLEM_INDIRME_DOSYA_ADI = `MinerGolems_v${GOLEM_SURUM}.mcaddon`;
+const GOLEM_INDIRME_YOLU = `indir/${GOLEM_INDIRME_DOSYA_ADI}`;
+const GOLEM_INDIRME_ZIP_ADI = `MinerGolems_v${GOLEM_SURUM}.zip`;
+const GOLEM_INDIRME_ZIP_YOLU = `indir/${GOLEM_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -240,6 +247,30 @@ const UI_TEXT = {
     splus_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Survival+ (BP)</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
     splus_step_4_title: "Rehber Kitabını Aç ve Oyna",
     splus_step_4_desc: "Dünyaya girdiğin anda envanterine gelen <strong>Survival+ Rehber Kitabı</strong>na sağ tıklayarak tüm tarifleri ve özellikleri oyun içinden hemen görebilirsin!",
+    footer_golem_brand: "SRYC — Madenci Golemler Add-On",
+    title_golem: "Madenci Golemler Add-On — SRYC",
+    nav_golem_catalog: "Golemler & Özellikler",
+    addon_golem_name: "Golemler",
+    golem_title: "Madenci Golemler Add-On",
+    golem_desc: "Minecraft Bedrock dünyaların için <strong>bakır golem tarzında 8 benzersiz 1×1 yardımcı golem!</strong> Kendi katmanına merdivenle inip şerit madenciliği yapan <strong>Taş, Demir, Elmas ve lav bağışıklı Nether Madenci Golemleri</strong>, balta ile ağaç devirip fidan diken <strong>Oduncu Golem</strong>, kendi suyunu ve 7×7 tarlasını kuran <strong>Çiftçi Golem</strong>, büyü destekli <strong>Balıkçı Golem</strong> ve yerdeki zırhı gerçek giyip kılıç tutan <strong>Muhafız Golem!</strong>",
+    golem_hero_badge: `${OYUN_SURUMU} • v${GOLEM_SURUM} • Windows & Mobil • Ücretsiz`,
+    golem_btn_download: `Ücretsiz İndir .mcaddon (v${GOLEM_SURUM})`,
+    golem_btn_download_zip: `ZIP İndir (v${GOLEM_SURUM})`,
+    golem_downloading: `${GOLEM_INDIRME_DOSYA_ADI} indiriliyor...`,
+    golem_downloading_zip: `${GOLEM_INDIRME_ZIP_ADI} indiriliyor...`,
+    golem_cta_list: "Tüm Golemleri İncele",
+    golem_video_sub: "8 benzersiz golemi, merdiven madenciliğini, otomatik tarlayı, lav bağışıklı Nether golemini ve gerçek zırhlı Muhafız golemi 3D tanıtım videosunda izleyin.",
+    golem_video_download: "Tanıtım Videosunu İndir (MP4) ⬇",
+    golem_featured_sub: "Madencilikten tarıma, ormancılıktan balıkçılığa ve gerçek zırhlı korumaya kadar tüm golem sistemleri.",
+    golem_catalog_heading: "Golem & Özellik Kataloğu",
+    golem_catalog_sub: "Kategori seçebilir veya arama yaparak 8 golemi, üretim tariflerini, katmanlarını ve ortak kontrol özelliklerini inceleyebilirsin.",
+    golem_search_ph: "Golem veya özellik ara... (ör. Elmas, Nether, Oduncu, Çiftçi, Balıkçı, Muhafız)",
+    golem_empty: "Aramanıza uygun golem veya özellik bulunamadı.",
+    golem_badge_all: (n) => `${n} Golem & Özellik`,
+    golem_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${GOLEM_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
+    golem_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Madenci Golemler (BP)</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
+    golem_step_4_title: "Golemi Üret ve Aletini Ver",
+    golem_step_4_desc: "Eşya yapma masasında golemini üretip yere koy, <strong>sağ tıklayarak</strong> sandık menüsünü aç ve gerekli kazma/balta/çapa/olta/kılıcı içine bırak!",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -428,6 +459,30 @@ const UI_TEXT = {
     splus_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Survival+ (BP)</em>. The Resource Pack links automatically.",
     splus_step_4_title: "Open the Guide Book & Play",
     splus_step_4_desc: "Right-click the <strong>Survival+ Guide Book</strong> automatically given on first join to view every crafting recipe and feature right inside Minecraft!",
+    footer_golem_brand: "SRYC — Miner Golems Add-On",
+    title_golem: "Miner Golems Add-On — SRYC",
+    nav_golem_catalog: "Golems & Features",
+    addon_golem_name: "Golems",
+    golem_title: "Miner Golems Add-On",
+    golem_desc: "<strong>8 unique 1×1 copper-golem-style helper golems</strong> for Minecraft Bedrock! Features staircase & strip-mining <strong>Stone, Iron, Diamond & fire-immune Nether Miner Golems</strong>, a tree-felling <strong>Lumberjack Golem</strong>, an auto-watered 7×7 farm-building <strong>Farmer Golem</strong>, an enchantment-aware <strong>Fisher Golem</strong>, and a <strong>Guard Golem</strong> that visibly equips real armor & swords!",
+    golem_hero_badge: `${OYUN_SURUMU} • v${GOLEM_SURUM} • Windows & Mobile • Free`,
+    golem_btn_download: `Free Download .mcaddon (v${GOLEM_SURUM})`,
+    golem_btn_download_zip: `Download ZIP (v${GOLEM_SURUM})`,
+    golem_downloading: `Downloading ${GOLEM_INDIRME_DOSYA_ADI}...`,
+    golem_downloading_zip: `Downloading ${GOLEM_INDIRME_ZIP_ADI}...`,
+    golem_cta_list: "Browse All Golems",
+    golem_video_sub: "Watch all 8 golems, staircase mining, auto-farm building, fire-immune Nether mining, and the armored Guard Golem in our 3D showcase video.",
+    golem_video_download: "Download Showcase Video (MP4) ⬇",
+    golem_featured_sub: "Mining, forestry, automated farming, fishing, and real-armor combat — all powered by 1×1 helper golems.",
+    golem_catalog_heading: "Golems & Features Catalog",
+    golem_catalog_sub: "Filter by category or search to explore all 8 golems, crafting recipes, mining depths, and shared controls.",
+    golem_search_ph: "Search golems or features... (e.g. Diamond, Nether, Lumberjack, Farmer, Fisher, Guard)",
+    golem_empty: "No golems or features matched your search.",
+    golem_badge_all: (n) => `${n} Golems & Features`,
+    golem_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${GOLEM_INDIRME_DOSYA_ADI}</code>.`,
+    golem_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Madenci Golemler (BP)</em>. The Resource Pack links automatically.",
+    golem_step_4_title: "Craft & Give a Tool",
+    golem_step_4_desc: "Craft your golem at a crafting table, place it down, <strong>right-click</strong> to open its 27-slot chest, and put in its pickaxe, axe, hoe, rod, or sword!",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -543,6 +598,21 @@ const EKLENTILER = [
     aciklama: "Ruby madeni ve 64 eşya pişiren Ruby Kömürü, 6 kademeli alan kazan Ruby Kazma/Kürek/Çapalar, tek vuruşta ağaç kesen Ruby Balta, 6×6 Ruby Mıknatıs, 4 köşeli İnşaat Asası, Blok/Yemek/Maden Sandıkları, Otomatik Yemlik, Maden Kaskı, duvar tırmanan Ruby Bot, dinamik ışık, 3 Bosslu Büyü Zindan Kuleleri, Mini Nether/End yapıları ve oyun içi Rehber Kitabı!",
     aciklama_en: "Ruby Ore & 64-item Ruby Coal, 6-tier area-mining Ruby Pickaxes/Shovels/Hoes, Timber Ruby Axe, 6×6 Ruby Magnet, 4-corner Builder's Wand, Auto-Collector Chests, Auto Feeder, Miner Helmet, wall-climbing Ruby Boots, dynamic lighting, 3-Boss Enchanted Dungeon Towers, Mini Nether/End structures, and an in-game Guide Book!",
     gorsel: "assets/ekran/banner_survival_plus.jpg",
+    ikon: "boss"
+  },
+  {
+    ad: "Madenci Golemler",
+    ad_en: "Miner Golems",
+    sayfa: "golemler.html",
+    surum: `v${GOLEM_SURUM}`,
+    surum_en: `v${GOLEM_SURUM}`,
+    oyunSurumu: OYUN_SURUMU,
+    etiket: "8 Benzersiz 1×1 Golem • Merdiven Madenciliği • Oto-Tarla • Gerçek Zırhlı Muhafız",
+    etiket_en: "8 Unique 1×1 Golems • Staircase Mining • Auto-Farm • Armored Guard",
+    durum: "yayinda",
+    aciklama: "Bakır golem tarzında 8 yardımcı golem! Kendi katmanına merdivenle inip şerit madenciliği yapan Taş (Y=48), Demir (Y=16), Elmas (Y=-45) ve lav bağışıklı Nether (Y=15) Madenci Golemleri; ağaç devirip fidan diken Oduncu, kendi suyunu & 7×7 tarlasını kuran Çiftçi, büyü destekli Balıkçı ve yerdeki zırhı gerçek giyen Muhafız Golem!",
+    aciklama_en: "8 copper-golem-style helper golems! Stone (Y=48), Iron (Y=16), Diamond (Y=-45) & fire-immune Nether (Y=15) Miners, tree-felling Lumberjack, auto-watered 7×7 Farmer, enchantment-aware Fisher, and a 1-block Guard Golem that visibly wears real armor & swords!",
+    gorsel: "assets/ekran/banner_golemler.jpg",
     ikon: "boss"
   },
   {
@@ -2018,7 +2088,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : t("title_ev"))))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : t("title_ev")))))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -2036,6 +2106,8 @@ function applyStaticTranslations() {
   if (silahlarSearch) silahlarSearch.placeholder = t("silahlar_search_ph");
   const splusSearch = document.getElementById("splus-search");
   if (splusSearch) splusSearch.placeholder = t("splus_search_ph");
+  const golemSearch = document.getElementById("golem-search");
+  if (golemSearch) golemSearch.placeholder = t("golem_search_ph");
 
   document.querySelectorAll(".lang-toggle .lang-opt").forEach((el) => {
     el.classList.toggle("active", el.dataset.lang === aktifDil);
@@ -2433,6 +2505,10 @@ function renderAll() {
   }
   if (page === "survival-plus") {
     renderSplusPage();
+    return;
+  }
+  if (page === "golemler") {
+    renderGolemPage();
     return;
   }
   setupDownloadSection();
@@ -2894,6 +2970,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (page === "survival-plus") {
     setupSplusSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "golemler") {
+    setupGolemSearch();
     setupLightbox();
     renderAll();
     return;
@@ -4929,6 +5011,392 @@ function renderSplusPage() {
   const faqList = document.getElementById("splus-faq-list");
   if (faqList) {
     faqList.innerHTML = SPLUS_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+// ============================================================
+// SRYC - Madenci Golemler Sayfası Verileri ve Render
+// ============================================================
+const GOLEM_KATEGORILER = [
+  "Tümü",
+  "Madenci Golemler",
+  "İşçi Golemler",
+  "Muhafız & Savaş",
+  "Ortak Sistemler"
+];
+
+const GOLEM_KATEGORI_ADLARI = {
+  "Tümü": { tr: "Tümü", en: "All" },
+  "Madenci Golemler": { tr: "Madenci Golemler", en: "Miner Golems" },
+  "İşçi Golemler": { tr: "İşçi Golemler", en: "Worker Golems" },
+  "Muhafız & Savaş": { tr: "Muhafız & Savaş", en: "Guard & Combat" },
+  "Ortak Sistemler": { tr: "Ortak Sistemler", en: "Core Systems" }
+};
+
+function golemKatAdi(kat) {
+  const row = GOLEM_KATEGORI_ADLARI[kat];
+  if (!row) return kat;
+  return aktifDil === "en" ? row.en : row.tr;
+}
+
+const GOLEM_ONE_CIKANLAR = [
+  {
+    ad: "8 Benzersiz 1×1 Yardımcı Golem",
+    ad_en: "8 Unique 1×1 Helper Golems",
+    gorsel: "assets/ekran/golem_roster.jpg",
+    aciklama: "Bakır golem boyutunda (1×1) sevimli modeller, özel piksel dokular ve animasyonlarla her biri kendi aletine ve görevine özel 8 farklı golem!",
+    aciklama_en: "Charming 1×1 copper-golem-sized rigs with custom pixel-art textures and animations, each powered by its own dedicated tool and task."
+  },
+  {
+    ad: "Akıllı Merdiven & Şerit Madenciliği",
+    ad_en: "Smart Staircase & Strip Mining",
+    gorsel: "assets/ekran/golem_miners.jpg",
+    aciklama: "Taş (Y=48), Demir (Y=16) ve Elmas (Y=-45) golemleri merdivenle kendi katmanına iner, yalnızca kendi madeninde kazma harcar ve hasar/dolulukta başlangıca ışınlanır.",
+    aciklama_en: "Stone (Y=48), Iron (Y=16) & Diamond (Y=-45) golems staircase down to their target ore layer, spend pickaxe durability only on their own ore, and teleport home on danger or full inventory."
+  },
+  {
+    ad: "Oduncu, Oto-Tarla Çiftçi, Balıkçı & Nether",
+    ad_en: "Lumber, Auto-Farm, Fisher & Nether",
+    gorsel: "assets/ekran/golem_lumber_farmer.jpg",
+    aciklama: "Oduncu ağacı devirip envanterdeki fidanı diker; Çiftçi suyunu ve 7×7 tarlasını kendi kurar; Balıkçı büyüleri okur; Nether golemi lav içinde Antik Kalıntı kazar!",
+    aciklama_en: "Lumberjack fells trees & replants inventory saplings; Farmer builds its own watered 7×7 farm; Fisher scales with rod enchants; Nether Miner mines Ancient Debris inside lava!"
+  },
+  {
+    ad: "Gerçek Zırhlı 1×1 Muhafız Golem",
+    ad_en: "Real-Armor 1×1 Guard Golem",
+    gorsel: "assets/ekran/golem_guard.jpg",
+    aciklama: "Kurt gibi seni takip eder, yerdeki zırhı gerçekten üzerinde giyer, envanterindeki kılıcı elinde tutar, Creeper'dan kaçar ve diğer tüm moblara saldırır!",
+    aciklama_en: "Follows you like a wolf, visibly equips dropped armor, wields any sword in its inventory, flees Creepers, and attacks all other mobs while never hurting you!"
+  }
+];
+
+const GOLEM_KATEGORI_GORSEL = {
+  "Madenci Golemler": "assets/ekran/golem_miners.jpg",
+  "İşçi Golemler": "assets/ekran/golem_lumber_farmer.jpg",
+  "Muhafız & Savaş": "assets/ekran/golem_guard.jpg",
+  "Ortak Sistemler": "assets/ekran/golem_recipes.jpg"
+};
+
+const GOLEM_LISTESI = [
+  {
+    ad: "Taş Madenci Golem",
+    ad_en: "Stone Miner Golem",
+    kategori: "Madenci Golemler",
+    varyasyon: "Y=48 • Taş Kazma",
+    varyasyon_en: "Y=48 • Stone Pickaxe",
+    gorsel: "assets/ekran/golem_miners.jpg",
+    aciklama: "Tarif: 3× Kırıktaş + 1× Oyulmuş Balkabağı. Kömür ve Bakır için Y=48 katmanına merdivenle iner; taş/toprağı eliyle kırar, kıramadığı yüksek seviye madenleri (Elmas, Altın, Obsidyen vb.) atlar.",
+    aciklama_en: "Recipe: 3× Cobblestone + 1× Carved Pumpkin. Descends by staircase to Y=48 for Coal & Copper; breaks stone by hand and skips blocks above Stone tier."
+  },
+  {
+    ad: "Demir Madenci Golem",
+    ad_en: "Iron Miner Golem",
+    kategori: "Madenci Golemler",
+    varyasyon: "Y=16 • Demir Kazma",
+    varyasyon_en: "Y=16 • Iron Pickaxe",
+    gorsel: "assets/ekran/golem_miners.jpg",
+    aciklama: "Tarif: 3× Demir Külçesi + 1× Oyulmuş Balkabağı. Y=16 katmanında Demir madenciliği yapar; yalnızca demir cevherinde kazma dayanıklılığı harcar ve zikzak şerit madenciliğiyle chunk içinde kalır.",
+    aciklama_en: "Recipe: 3× Iron Ingot + 1× Carved Pumpkin. Mines Iron at Y=16, spending pickaxe durability only on iron ore while strip-mining in a chunk-safe zig-zag."
+  },
+  {
+    ad: "Elmas Madenci Golem",
+    ad_en: "Diamond Miner Golem",
+    kategori: "Madenci Golemler",
+    varyasyon: "Y=-45 • Elmas Kazma",
+    varyasyon_en: "Y=-45 • Diamond Pickaxe",
+    gorsel: "assets/ekran/golem_diamond_hero.jpg",
+    aciklama: "Tarif: 3× Elmas + 1× Oyulmuş Balkabağı. Y=-45 katmanına inip Elmas toplar; derin kayrak taşını eliyle kırar, lav/hasar veya envanter doluluğunda anında başlangıca ışınlanır.",
+    aciklama_en: "Recipe: 3× Diamond + 1× Carved Pumpkin. Staircases down to Y=-45 for Diamonds, breaks deepslate by hand, and teleports home on damage, broken pickaxe, or full chest."
+  },
+  {
+    ad: "Nether Madenci Golemi",
+    ad_en: "Nether Miner Golem",
+    kategori: "Madenci Golemler",
+    varyasyon: "Y=15 • Lav Bağışıklı",
+    varyasyon_en: "Y=15 • Fire Immune",
+    gorsel: "assets/ekran/golem_fisher_nether.jpg",
+    aciklama: "Tarif: 3× Altın Külçesi + 1× Balkabağı. Ateşe ve lava tamamen bağışıklıdır! Elmas veya Netherite kazma ile Y=15 katmanında Antik Kalıntı, Kuvars ve Nether Altını kazar.",
+    aciklama_en: "Recipe: 3× Gold Ingot + 1× Pumpkin. Completely immune to fire & lava! Uses Diamond or Netherite Pickaxe at Y=15 for Ancient Debris, Quartz & Nether Gold."
+  },
+  {
+    ad: "Oduncu Golem",
+    ad_en: "Lumberjack Golem",
+    kategori: "İşçi Golemler",
+    varyasyon: "Balta • Fidan Diker",
+    varyasyon_en: "Axe • Replants Saplings",
+    gorsel: "assets/ekran/golem_lumber_farmer.jpg",
+    aciklama: "Tarif: 3× Herhangi Bir Kütük + 1× Balkabağı. Balta olmadan çalışmaz; 14 blok yarıçaptaki ağaçları devirip odun/elma/çubuk toplar ve yalnızca envanterindeki fidanları geri eker.",
+    aciklama_en: "Recipe: 3× Any Log + 1× Pumpkin. Requires an axe (supports Efficiency & Unbreaking); fells trees within 14 blocks and replants only saplings in its inventory."
+  },
+  {
+    ad: "Çiftçi Golem",
+    ad_en: "Farmer Golem",
+    kategori: "İşçi Golemler",
+    varyasyon: "Çapa • Oto 7×7 Tarla",
+    varyasyon_en: "Hoe • Auto 7×7 Farm",
+    gorsel: "assets/ekran/golem_lumber_farmer.jpg",
+    aciklama: "Tarif: 3× Saman Balyası + 1× Balkabağı. Çapa ve tohum/ekin verildiğinde kendi 7×7 tarlasının ortasına suyunu koyar, toprağı sürer, eker, hasat eder ve envanteri dolunca başlangıca döner.",
+    aciklama_en: "Recipe: 3× Hay Bale + 1× Pumpkin. Given a hoe & seeds/crops, places its own center water block, tills a 7×7 farm, plants, harvests, and teleports home when full."
+  },
+  {
+    ad: "Balıkçı Golem",
+    ad_en: "Fisher Golem",
+    kategori: "İşçi Golemler",
+    varyasyon: "Olta • Büyü Destekli",
+    varyasyon_en: "Rod • Enchant-Aware",
+    gorsel: "assets/ekran/golem_fisher_nether.jpg",
+    aciklama: "Tarif: 1× Olta + 1× Balkabağı. Su kenarına koyup içine olta bıraktığında balık, isim etiketi, eyer ve büyülü kitap tutar. Ayartma, Deniz Şansı ve Kırılmazlık büyüleri gerçekten etkilidir!",
+    aciklama_en: "Recipe: 1× Fishing Rod + 1× Pumpkin. Place beside water with a rod to fish loot including name tags, saddles & enchanted books. Lure, Luck of the Sea & Unbreaking all work!"
+  },
+  {
+    ad: "Muhafız Golem",
+    ad_en: "Guard Golem",
+    kategori: "Muhafız & Savaş",
+    varyasyon: "1×1 • Gerçek Zırh",
+    varyasyon_en: "1×1 • Real Armor",
+    gorsel: "assets/ekran/golem_guard.jpg",
+    aciklama: "Tarif: 1× Obsidyen + 1× Balkabağı (normal/oyulmuş). Kurt gibi takip eder, yerdeki zırhı gerçek giyer, kılıç tutar, Creeper'dan kaçar, pasifler dahil diğer tüm moblara saldırır ve sana asla vurmaz. Ölünce tüm eşyaları düşer!",
+    aciklama_en: "Recipe: 1× Obsidian + 1× Pumpkin (carved or regular). Follows you, visibly wears dropped armor, holds any sword, flees Creepers, attacks all other mobs, and never hurts you. Drops everything on death!"
+  },
+  {
+    ad: "27 Slot Sandık & Kolay Kontroller",
+    ad_en: "27-Slot Chest & Simple Controls",
+    kategori: "Ortak Sistemler",
+    varyasyon: "Sağ Tık / Eğil + Sağ Tık",
+    varyasyon_en: "Right-Click / Sneak + Right-Click",
+    gorsel: "assets/ekran/golem_recipes.jpg",
+    aciklama: "Normal sağ tık tüm golemlerde 27 slotluk envanteri açar. Eğilip sağ tık yaptığında Madenci/İşçi golemleri içindekilerle eşya olarak geri alırsın; Muhafız Golem'de ise sabit nöbet / takip modunu değiştirirsin.",
+    aciklama_en: "Right-click opens any golem's 27-slot chest. Sneak + right-click picks up miner/worker golems with all items, or toggles stay/follow mode on the Guard Golem."
+  },
+  {
+    ad: "Güvenlik, Lav Koruması & Ad Etiketi",
+    ad_en: "Safety, Lava Protection & Name Tags",
+    kategori: "Ortak Sistemler",
+    varyasyon: "Düşmanlar Saldırmaz",
+    varyasyon_en: "Mob-Safe & Nameable",
+    gorsel: "assets/ekran/golem_finale.jpg",
+    aciklama: "Düşman yaratıklar madenci/işçi golemlere saldırmaz. Lav tehlikesini sezince yön değiştirir, hasar alınca ateşi söner ve başlangıca ışınlanıp yön değiştirir. Tüm golemlere Ad Etiketi ile isim verebilirsin!",
+    aciklama_en: "Hostile mobs ignore miner & worker golems. They avoid lava hazards, extinguish and teleport home rotating 90° on damage, and every golem supports Name Tag renaming!"
+  }
+];
+
+const GOLEM_SURUM_NOTLARI = [
+  {
+    surum: `v${GOLEM_SURUM}`,
+    tarih: "Aralık 2026 — İlk Sürüm",
+    tarih_en: "December 2026 — Initial Release",
+    maddeler: [
+      "3 Madenci Golem eklendi: Taş (Y=48), Demir (Y=16) ve Elmas (Y=-45) — merdiven iniş + chunk içi 1×1 şerit madenciliği.",
+      "Lav/hasar koruması, kazma dayanıklılık tasarrufu (kendi madeninde kazma, diğer bloklarda el) ve başlangıca ışınlanma sistemi.",
+      "1×1 Muhafız Golem eklendi: kurt gibi takip, gerçek 3D zırh ve kılıç görünümü, Creeper'dan kaçma ve tüm diğer moblara saldırma.",
+      "4 yeni yardımcı golem eklendi: Oduncu, kendi suyunu ve 7×7 tarlasını kuran Çiftçi, büyü destekli Balıkçı ve lav bağışıklı Nether Madenci (Y=15).",
+      "Çift doğma / klon senkronizasyon düzeltmesi ve tüm golemlerde Türkçe dil + Ad Etiketi desteği."
+    ],
+    maddeler_en: [
+      "Added 3 Miner Golems: Stone (Y=48), Iron (Y=16) & Diamond (Y=-45) with staircase descent and chunk-safe 1×1 strip mining.",
+      "Lava/damage protection, smart pickaxe durability saving (tool on target ore only, hand on filler blocks), and home teleportation.",
+      "Added 1×1 Guard Golem with wolf-like follow, visible real 3D armor & swords, Creeper avoidance, and all-mob combat.",
+      "Added Lumberjack, auto-watered 7×7 Farmer, enchantment-aware Fisher, and fire-immune Nether Miner (Y=15).",
+      "Fixed double-spawn/clone desync, full Turkish & English localization, and Name Tag support."
+    ]
+  }
+];
+
+const GOLEM_SSS = [
+  {
+    soru: "Deneysel (Experiments) ayarlarını açmak gerekiyor mu?",
+    soru_en: "Do I need to enable Experimental toggles?",
+    cevap: "Hayır! Paket standart Script API (<code>@minecraft/server 1.15.0</code>) ve <code>1.21.0</code> formatıyla hazırlanmıştır; deneysel özellik açmadan doğrudan çalışır.",
+    cevap_en: "No! The add-on uses standard Script API (<code>@minecraft/server 1.15.0</code>) and format <code>1.21.0</code>, so it works without enabling experimental toggles."
+  },
+  {
+    soru: "Uzaklaşırsam golemler çalışmaya devam eder mi?",
+    soru_en: "Do golems keep working if I walk far away?",
+    cevap: "1 chunk dikeyde tüm dünyayı (Y=-64..319) kapsar; bu yüzden sen yüzeydeyken aşağıda kazan golemler çalışmaya devam eder. Yatayda çok uzaklaşırsan simülasyon mesafesi dışında duraklarlar, döndüğünde devam ederler.",
+    cevap_en: "A chunk covers the full vertical column (Y=-64..319), so miners keep working beneath you while you stay on the surface. If you travel far horizontally beyond simulation distance, they pause until you return."
+  },
+  {
+    soru: "Eşya olarak geri alırsam içindeki eşyalar silinir mi?",
+    soru_en: "Are stored items lost when I pick up a golem?",
+    cevap: "Hayır! Eğilip sağ tıkladığında golemin 27 slotluk envanterindeki tüm eşyalar (kazma, aletler ve toplanan madenler) sana iade edilir veya yere güvenle bırakılır.",
+    cevap_en: "No! Sneak + right-clicking returns every item inside the golem's 27-slot chest directly to your inventory (or drops overflow safely on the ground)."
+  },
+  {
+    soru: "Muhafız Golem öldüğünde zırh ve kılıç gider mi?",
+    soru_en: "Do armor and sword drop if the Guard Golem dies?",
+    cevap: "Hayır, ölünce giydiği tüm zırh parçaları ve envanterindeki kılıç + topladığı tüm eşyalar yere düşer.",
+    cevap_en: "No, when defeated it drops all worn armor pieces, its sword, and every item stored in its inventory."
+  }
+];
+
+let golemAktifKategori = "Tümü";
+let golemArama = "";
+let golemDownloadBound = false;
+
+function setupGolemSearch() {
+  const input = document.getElementById("golem-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    golemArama = input.value.trim().toLowerCase();
+    renderGolemItems();
+  });
+}
+
+function renderGolemCategoryFilters() {
+  const wrap = document.getElementById("golem-category-filters");
+  if (!wrap) return;
+  wrap.innerHTML = GOLEM_KATEGORILER.map((kat) => {
+    const active = kat === golemAktifKategori;
+    const count = kat === "Tümü"
+      ? GOLEM_LISTESI.length
+      : GOLEM_LISTESI.filter((i) => i.kategori === kat).length;
+    return `
+      <button type="button" class="filter-btn${active ? " active" : ""}" data-kat="${kat}" role="tab" aria-selected="${active}">
+        <span>${golemKatAdi(kat)}</span>
+        <span class="filter-count">${count}</span>
+      </button>
+    `;
+  }).join("");
+
+  wrap.querySelectorAll(".filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      golemAktifKategori = btn.dataset.kat;
+      renderGolemCategoryFilters();
+      renderGolemItems();
+    });
+  });
+}
+
+function renderGolemItems() {
+  const grid = document.getElementById("golem-items-grid");
+  const empty = document.getElementById("golem-items-empty");
+  const countBadge = document.getElementById("golem-count-badge");
+  if (!grid) return;
+
+  const filtered = GOLEM_LISTESI.filter((item) => {
+    const katMatch = golemAktifKategori === "Tümü" || item.kategori === golemAktifKategori;
+    if (!katMatch) return false;
+    if (!golemArama) return true;
+    const hay = `${item.ad} ${item.ad_en} ${item.aciklama} ${item.aciklama_en} ${item.varyasyon} ${item.varyasyon_en} ${item.kategori}`.toLowerCase();
+    return hay.includes(golemArama);
+  });
+
+  if (countBadge) countBadge.textContent = t("golem_badge_all")(filtered.length);
+  if (empty) empty.hidden = filtered.length > 0;
+
+  grid.innerHTML = filtered.map((b) => {
+    const ad = pickLang(b, "ad");
+    const kat = golemKatAdi(b.kategori);
+    const varyasyon = pickLang(b, "varyasyon");
+    const aciklama = pickLang(b, "aciklama");
+    const imgSrc = b.gorsel || GOLEM_KATEGORI_GORSEL[b.kategori] || "assets/ekran/banner_golemler.jpg";
+    return `
+      <article class="item-card">
+        <div class="item-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
+        <div class="item-body">
+          <div class="item-meta-row">
+            <span class="item-cat-label">${kat}</span>
+            ${varyasyon ? `<span class="item-var-label">${varyasyon}</span>` : ""}
+          </div>
+          <h3>${ad}</h3>
+          <p>${aciklama}</p>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderGolemPage() {
+  const btn = document.getElementById("golem-download-btn");
+  const btnText = document.getElementById("golem-download-btn-text");
+  const zipBtn = document.getElementById("golem-download-zip-btn");
+  const zipBtnText = document.getElementById("golem-download-zip-btn-text");
+  const metaVersion = document.getElementById("golem-meta-version");
+  const metaSize = document.getElementById("golem-meta-size");
+  const metaGame = document.getElementById("golem-meta-game");
+  const heroBadge = document.getElementById("golem-hero-badge");
+  const note = document.getElementById("golem-download-note");
+
+  if (btn) {
+    btn.setAttribute("href", GOLEM_INDIRME_YOLU);
+    btn.setAttribute("download", GOLEM_INDIRME_DOSYA_ADI);
+  }
+  if (zipBtn) {
+    zipBtn.setAttribute("href", GOLEM_INDIRME_ZIP_YOLU);
+    zipBtn.setAttribute("download", GOLEM_INDIRME_ZIP_ADI);
+  }
+  if (!golemDownloadBound) {
+    golemDownloadBound = true;
+    if (btn) btn.addEventListener("click", () => { if (note) note.textContent = t("golem_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("golem_downloading_zip"); });
+  }
+  if (btnText) btnText.textContent = t("golem_btn_download");
+  if (zipBtnText) zipBtnText.textContent = t("golem_btn_download_zip");
+  if (metaVersion) metaVersion.textContent = `v${GOLEM_SURUM}`;
+  if (metaSize) metaSize.textContent = GOLEM_DOSYA_BOYUTU;
+  if (metaGame) metaGame.textContent = OYUN_SURUMU;
+  if (heroBadge) heroBadge.textContent = t("golem_hero_badge");
+
+  const featGrid = document.getElementById("golem-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = GOLEM_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      const imgSrc = item.gorsel || "assets/ekran/banner_golemler.jpg";
+      return `
+        <article class="featured-card">
+          <div class="featured-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  renderGolemCategoryFilters();
+  renderGolemItems();
+
+  const chList = document.getElementById("golem-changelog-list");
+  if (chList) {
+    chList.innerHTML = GOLEM_SURUM_NOTLARI.map((kayit) => {
+      const tarih = pickLang(kayit, "tarih");
+      const maddeler = pickLang(kayit, "maddeler");
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${kayit.surum}</span>
+            <span class="changelog-date">${tarih}</span>
+          </div>
+          <ul class="changelog-items">
+            ${maddeler.map((m) => `<li>${m}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("golem-faq-list");
+  if (faqList) {
+    faqList.innerHTML = GOLEM_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>

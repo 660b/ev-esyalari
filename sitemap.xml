@@ -3,8 +3,14 @@
   <!-- Alan adınızı GitHub Pages'te yayınladıktan sonra güncelleyin -->
   <url>
     <loc>https://ornek-site.github.io/evesyalari/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ornek-site.github.io/evesyalari/golemler.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>
