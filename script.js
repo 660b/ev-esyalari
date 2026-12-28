@@ -37,6 +37,13 @@ const SILAHLAR_INDIRME_YOLU = `indir/${SILAHLAR_INDIRME_DOSYA_ADI}`;
 const SILAHLAR_INDIRME_ZIP_ADI = `Silahlar_v${SILAHLAR_SURUM}.zip`;
 const SILAHLAR_INDIRME_ZIP_YOLU = `indir/${SILAHLAR_INDIRME_ZIP_ADI}`;
 
+const SPLUS_SURUM = "1.0.0";
+const SPLUS_DOSYA_BOYUTU = "128 KB";
+const SPLUS_INDIRME_DOSYA_ADI = `SurvivalPlus_v${SPLUS_SURUM}.mcaddon`;
+const SPLUS_INDIRME_YOLU = `indir/${SPLUS_INDIRME_DOSYA_ADI}`;
+const SPLUS_INDIRME_ZIP_ADI = `SurvivalPlus_v${SPLUS_SURUM}.zip`;
+const SPLUS_INDIRME_ZIP_YOLU = `indir/${SPLUS_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -207,6 +214,28 @@ const UI_TEXT = {
     silahlar_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Taktik Cephanelik (BP)</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
     silahlar_step_4_title: "Şarjör Tak ve Ateş Et",
     silahlar_step_4_desc: "Envanter çalışma masasında silah + şarjör ve aksesuarları birleştir. Sağ tık ile nişan al, sol tık ile ateş et, 2 kere eğilerek şarjör değiştir!",
+    footer_splus_brand: "SRYC — Survival+ Add-On",
+    title_splus: "Survival+ Add-On — SRYC",
+    nav_splus_catalog: "Özellikler & Eşyalar",
+    addon_splus_name: "Survival+",
+    splus_title: "Survival+ Add-On",
+    splus_desc: "Hayatta kalma dengesini bozmadan ameleliği ortadan kaldıran dev Minecraft Bedrock paketi! <strong>Ruby madeni & 64 eşya pişiren Ruby Kömürü</strong>, Nalbant Masasında yükseltilen <strong>6 kademeli alan kazan Kazma/Kürek/Çapalar</strong>, tek vuruşta ağaç kesen <strong>Ruby Balta</strong>, <strong>6×6 Ruby Mıknatıs</strong>, <strong>4 köşeli İnşaat Asası</strong>, <strong>Blok/Yemek/Maden Sandıkları</strong>, <strong>Otomatik Yemlik</strong>, <strong>Maden Kaskı</strong>, duvar tırmanan <strong>Ruby Bot</strong>, <strong>3 Bosslu Büyü Zindan Kuleleri</strong> ve oyun içi <strong>Rehber Kitabı</strong>!",
+    splus_hero_badge: `${OYUN_SURUMU} • v${SPLUS_SURUM} • Windows & Mobil • Ücretsiz`,
+    splus_btn_download: `Ücretsiz İndir .mcaddon (v${SPLUS_SURUM})`,
+    splus_btn_download_zip: `ZIP İndir (v${SPLUS_SURUM})`,
+    splus_downloading: `${SPLUS_INDIRME_DOSYA_ADI} indiriliyor...`,
+    splus_downloading_zip: `${SPLUS_INDIRME_ZIP_ADI} indiriliyor...`,
+    splus_cta_list: "Tüm Özellikleri İncele",
+    splus_featured_sub: "Survival+ eklentisinin öne çıkan maden, alet, otomasyon ve boss sistemleri.",
+    splus_catalog_heading: "Özellik & Eşya Kataloğu",
+    splus_catalog_sub: "Kategori seçebilir veya arama yaparak eklentideki tüm Ruby aletlerini, sandıkları, bossları ve oynanış kolaylıklarını inceleyebilirsin.",
+    splus_search_ph: "Özellik veya eşya ara... (ör. Ruby, Kazma, Mıknatıs, Sandık, Boss, Kask)",
+    splus_empty: "Aramanıza uygun özellik veya eşya bulunamadı.",
+    splus_badge_all: (n) => `${n} Özellik & Eşya`,
+    splus_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${SPLUS_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
+    splus_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Survival+ (BP)</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
+    splus_step_4_title: "Rehber Kitabını Aç ve Oyna",
+    splus_step_4_desc: "Dünyaya girdiğin anda envanterine gelen <strong>Survival+ Rehber Kitabı</strong>na sağ tıklayarak tüm tarifleri ve özellikleri oyun içinden hemen görebilirsin!",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -369,6 +398,28 @@ const UI_TEXT = {
     silahlar_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Taktik Cephanelik (BP)</em>. The Resource Pack links automatically.",
     silahlar_step_4_title: "Attach Mag & Fire",
     silahlar_step_4_desc: "Combine your gun + magazine and attachments in the inventory crafting grid. Right-click to ADS, left-click to shoot, and double-crouch to reload!",
+    footer_splus_brand: "SRYC — Survival+ Add-On",
+    title_splus: "Survival+ Add-On — SRYC",
+    nav_splus_catalog: "Features & Items",
+    addon_splus_name: "Survival+",
+    splus_title: "Survival+ Add-On",
+    splus_desc: "A balanced Minecraft Bedrock Survival Quality-of-Life & progression add-on! Features <strong>Ruby Ore & 64-item Ruby Coal</strong>, <strong>6-tier area-mining Ruby Pickaxes, Shovels & Hoes</strong> via Smithing Table, one-chop <strong>Ruby Axe (Timber)</strong>, <strong>6×6 Ruby Magnet</strong>, <strong>4-corner Builder's Wand</strong>, <strong>Auto-Collector Chests</strong>, <strong>Auto Feeder</strong>, <strong>Miner Helmet</strong>, wall-climbing <strong>Ruby Boots</strong>, <strong>Enchanted Dungeon Towers with 3 Bosses</strong>, and an interactive in-game <strong>Guide Book</strong>!",
+    splus_hero_badge: `${OYUN_SURUMU} • v${SPLUS_SURUM} • Windows & Mobile • Free`,
+    splus_btn_download: `Free Download .mcaddon (v${SPLUS_SURUM})`,
+    splus_btn_download_zip: `Download ZIP (v${SPLUS_SURUM})`,
+    splus_downloading: `Downloading ${SPLUS_INDIRME_DOSYA_ADI}...`,
+    splus_downloading_zip: `Downloading ${SPLUS_INDIRME_ZIP_ADI}...`,
+    splus_cta_list: "Browse All Features",
+    splus_featured_sub: "Highlights of Survival+'s Ruby progression, automation, exploration, and boss systems.",
+    splus_catalog_heading: "Features & Items Catalog",
+    splus_catalog_sub: "Filter by category or search to explore all Ruby tools, auto-chests, bosses, and survival conveniences.",
+    splus_search_ph: "Search features or items... (e.g. Ruby, Pickaxe, Magnet, Chest, Boss, Helmet)",
+    splus_empty: "No features or items matched your search.",
+    splus_badge_all: (n) => `${n} Features & Items`,
+    splus_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${SPLUS_INDIRME_DOSYA_ADI}</code>.`,
+    splus_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Survival+ (BP)</em>. The Resource Pack links automatically.",
+    splus_step_4_title: "Open the Guide Book & Play",
+    splus_step_4_desc: "Right-click the <strong>Survival+ Guide Book</strong> automatically given on first join to view every crafting recipe and feature right inside Minecraft!",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -470,6 +521,21 @@ const EKLENTILER = [
     aciklama_en: "9mm Pistol plus 13 iconic 5.56mm & 7.62mm assault rifles (M16A4, M416, SCAR-L, G36C, QBZ, K2, AUG, FAMAS, AKM, Beryl M762, Mk47 Mutant, Groza, ACE32)! Right-click ADS, left-click shooting & 3D recoil, double-crouch & auto 3D reload, 2x/4x/6x scopes, suppressor, laser, foregrip, 3D melee weapons, and Lv1–3 helmets & vests.",
     gorsel: "",
     ikon: "silahlar"
+  },
+  {
+    ad: "Survival+",
+    ad_en: "Survival+",
+    sayfa: "survival-plus.html",
+    surum: `v${SPLUS_SURUM}`,
+    surum_en: `v${SPLUS_SURUM}`,
+    oyunSurumu: OYUN_SURUMU,
+    etiket: "Ruby Aletler • 6x6 Mıknatıs • Otomatik Sandıklar • 3 Boss & Kuleler",
+    etiket_en: "Ruby Tools • 6x6 Magnet • Auto Chests • 3 Bosses & Towers",
+    durum: "yayinda",
+    aciklama: "Ruby madeni ve 64 eşya pişiren Ruby Kömürü, 6 kademeli alan kazan Ruby Kazma/Kürek/Çapalar, tek vuruşta ağaç kesen Ruby Balta, 6×6 Ruby Mıknatıs, 4 köşeli İnşaat Asası, Blok/Yemek/Maden Sandıkları, Otomatik Yemlik, Maden Kaskı, duvar tırmanan Ruby Bot, dinamik ışık, 3 Bosslu Büyü Zindan Kuleleri, Mini Nether/End yapıları ve oyun içi Rehber Kitabı!",
+    aciklama_en: "Ruby Ore & 64-item Ruby Coal, 6-tier area-mining Ruby Pickaxes/Shovels/Hoes, Timber Ruby Axe, 6×6 Ruby Magnet, 4-corner Builder's Wand, Auto-Collector Chests, Auto Feeder, Miner Helmet, wall-climbing Ruby Boots, dynamic lighting, 3-Boss Enchanted Dungeon Towers, Mini Nether/End structures, and an in-game Guide Book!",
+    gorsel: "",
+    ikon: "boss"
   },
   {
     ad: "Yeni SRYC Eklentileri",
@@ -1944,7 +2010,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : t("title_ev")))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : t("title_ev"))))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -1960,6 +2026,8 @@ function applyStaticTranslations() {
   if (vehSearch) vehSearch.placeholder = t("veh_search_ph");
   const silahlarSearch = document.getElementById("silahlar-search");
   if (silahlarSearch) silahlarSearch.placeholder = t("silahlar_search_ph");
+  const splusSearch = document.getElementById("splus-search");
+  if (splusSearch) splusSearch.placeholder = t("splus_search_ph");
 
   document.querySelectorAll(".lang-toggle .lang-opt").forEach((el) => {
     el.classList.toggle("active", el.dataset.lang === aktifDil);
@@ -2353,6 +2421,10 @@ function renderAll() {
   }
   if (page === "silahlar") {
     renderSilahlarPage();
+    return;
+  }
+  if (page === "survival-plus") {
+    renderSplusPage();
     return;
   }
   setupDownloadSection();
@@ -2808,6 +2880,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (page === "silahlar") {
     setupSilahlarSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "survival-plus") {
+    setupSplusSearch();
     setupLightbox();
     renderAll();
     return;
@@ -4359,6 +4437,433 @@ function renderSilahlarPage() {
   const faqList = document.getElementById("silahlar-faq-list");
   if (faqList) {
     faqList.innerHTML = SILAHLAR_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+
+// ============================================================
+// SRYC - Survival+ Sayfası Verileri ve Render
+// ============================================================
+const SPLUS_KATEGORILER = [
+  "Tümü",
+  "Ruby & Aletler",
+  "Otomasyon & Depolama",
+  "Keşif & Zırh",
+  "Zindanlar & Bosslar",
+  "Oynanış Kolaylıkları"
+];
+
+const SPLUS_KATEGORI_ADLARI = {
+  "Tümü": { tr: "Tümü", en: "All" },
+  "Ruby & Aletler": { tr: "Ruby & Aletler", en: "Ruby & Tools" },
+  "Otomasyon & Depolama": { tr: "Otomasyon & Depolama", en: "Automation & Storage" },
+  "Keşif & Zırh": { tr: "Keşif & Zırh", en: "Exploration & Gear" },
+  "Zindanlar & Bosslar": { tr: "Zindanlar & Bosslar", en: "Dungeons & Bosses" },
+  "Oynanış Kolaylıkları": { tr: "Oynanış Kolaylıkları", en: "Quality of Life" }
+};
+
+function splusKatAdi(kat) {
+  const row = SPLUS_KATEGORI_ADLARI[kat];
+  if (!row) return kat;
+  return aktifDil === "en" ? row.en : row.tr;
+}
+
+const SPLUS_ONE_CIKANLAR = [
+  {
+    ad: "6 Kademeli Alan Kazan Ruby Aletler",
+    ad_en: "6-Tier Area-Mining Ruby Tools",
+    aciklama: "Nalbant Masasında büyü kaybetmeden yükseltilen Tahta (2×2×1), Taş (3×3×1), Demir (4×4×2), Altın/Elmas (5×5×3) ve Netherit (6×6×4) Kazma, Kürek ve Çapalar. Eğilince 1×1 kırar!",
+    aciklama_en: "Upgrade Wooden (2×2×1) to Netherite (6×6×4) Pickaxes, Shovels & Hoes at the Smithing Table while keeping all enchantments. Sneak for 1×1 precision!"
+  },
+  {
+    ad: "3 Otomatik Sandık & 6×6 Ruby Mıknatıs",
+    ad_en: "3 Auto-Collector Chests & 6×6 Ruby Magnet",
+    aciklama: "Blok, Yemek ve Maden Sandıkları üst envanterindeki (9–35) eşyaları otomatik çekerken ana 9 slota dokunmaz. 6×6 Mıknatıs yerdeki tüm eşya ve XP'leri sana çeker!",
+    aciklama_en: "Block, Food & Ore Chests auto-pull matching items from slots 9–35 while leaving your 9 hotbar slots untouched. 6×6 Magnet pulls all items & XP!"
+  },
+  {
+    ad: "Büyü Zindan Kuleleri & 3 Yeni Boss",
+    ad_en: "Enchanted Dungeon Towers & 3 Bosses",
+    aciklama: "3, 5 ve 7 katlı kulelerin zirvesinde Zindan Muhafızı, Kızıl Şövalye ve Karanlık Lord! Bossu kesince Minecraft'taki tüm büyülerden ağırlıklı 1 adet Büyülü Kitap düşer.",
+    aciklama_en: "Climb 3, 5 & 7-floor towers to battle the Tower Guardian, Crimson Knight & Dark Overlord for weighted Enchanted Books from every Minecraft enchantment!"
+  },
+  {
+    ad: "Maden Kaskı, Ruby Bot & Rehber Kitabı",
+    ad_en: "Miner Helmet, Ruby Boots & Guide Book",
+    aciklama: "Maden Kaskı baktığın yönü canlı aydınlatır, Ruby Bot düz duvarlara merdiven gibi tırmanmanı sağlar ve oyun başında verilen Rehber Kitabı tüm tarifleri içerir.",
+    aciklama_en: "Miner Helmet dynamically lights your path ahead, Ruby Boots let you climb sheer walls like ladders, and the starter Guide Book lists every recipe!"
+  }
+];
+
+const SPLUS_LISTESI = [
+  {
+    ad: "Ruby Cevheri & Külçesi",
+    ad_en: "Ruby Ore & Ingot",
+    kategori: "Ruby & Aletler",
+    varyasyon: "Demir Yüksekliği",
+    varyasyon_en: "Iron Height",
+    aciklama: "Y -24 ile 56 arasında demir sıklığında ve sandıklarda/kalıntılarda çıkar. Demir, Altın, Elmas veya Netherit kazmayla kırılır, fırında Ruby Külçesine pişer.",
+    aciklama_en: "Spawns at iron height & frequency (Y -24 to 56) plus ruin/dungeon chests. Mine with Iron/Gold/Diamond/Netherite pickaxes and smelt into Ruby Ingots."
+  },
+  {
+    ad: "Ruby Kömürü (Süper Yakıt)",
+    ad_en: "Ruby Coal (Super Fuel)",
+    kategori: "Ruby & Aletler",
+    varyasyon: "64 Eşya Pişirir",
+    varyasyon_en: "Smelts 64 Items",
+    aciklama: "Ortaya 1 Kömür, etrafına 8 Ham Ruby ile yapılır. Tek parça fırında tam 64 eşya pişirir.",
+    aciklama_en: "Crafted with 1 Coal surrounded by 8 Raw Ruby. A single piece smelts a full stack of 64 items."
+  },
+  {
+    ad: "6 Kademeli Ruby Kazmalar",
+    ad_en: "6-Tier Ruby Pickaxes",
+    kategori: "Ruby & Aletler",
+    varyasyon: "2×2×1 → 6×6×4",
+    varyasyon_en: "2×2×1 → 6×6×4",
+    aciklama: "Tahta, Taş, Demir, Altın, Elmas ve Netherit kazmalar şablon + Ruby Külçesi ile Nalbant Masasında yükselir. Büyü, hız, seviye ve dayanıklılık kuralları korunur.",
+    aciklama_en: "Upgrade Wood through Netherite pickaxes via Smithing Table templates. Preserves enchantments, speed, tier protection, XP, Fortune & durability per block."
+  },
+  {
+    ad: "6 Kademeli Ruby Kürekler",
+    ad_en: "6-Tier Ruby Shovels",
+    kategori: "Ruby & Aletler",
+    varyasyon: "2×2×1 → 6×6×4",
+    varyasyon_en: "2×2×1 → 6×6×4",
+    aciklama: "Aynı yükseltme şablonlarıyla Nalbant Masasında yükselir. Toprak, kum, çakıl, kil, kar ve ruh kumunu alan halinde temizler (eğilince 1×1).",
+    aciklama_en: "Upgraded with the same Ruby templates. Clears dirt, sand, gravel, clay, snow & soul sand in huge areas (sneak for 1×1)."
+  },
+  {
+    ad: "6 Kademeli Ruby Çapalar",
+    ad_en: "6-Tier Ruby Hoes",
+    kategori: "Ruby & Aletler",
+    varyasyon: "2×2 → 6×6 Hasat",
+    varyasyon_en: "2×2 → 6×6 Harvest",
+    aciklama: "Olgun buğday, havuç, patates, pancar ve nether yumrusunu alan halinde sağ tıkla hasat edip otomatik yeniden eker; toprağı alan halinde sürer.",
+    aciklama_en: "Right-click mature wheat, carrots, potatoes, beetroot & nether wart to area-harvest and auto-replant, or till farmland in 2×2 up to 6×6."
+  },
+  {
+    ad: "Ruby Balta (Tek Vuruşta Ağaç Kesme)",
+    ad_en: "Ruby Axe (Timber)",
+    kategori: "Ruby & Aletler",
+    varyasyon: "1561 Dayanıklılık",
+    varyasyon_en: "1561 Durability",
+    aciklama: "3 Ruby Külçesi + 2 Çubuk ile yapılır. Tüm eski ve yeni ağaçları tek vuruşta indirip yaprakları hızla temizler; eğilince tek kütük keser.",
+    aciklama_en: "Crafted with 3 Ruby Ingots + 2 Sticks. Fells all vanilla & 1.21+ trees in one chop with fast leaf decay (sneak for single log)."
+  },
+  {
+    ad: "Ruby İnşaat Asası",
+    ad_en: "Ruby Builder's Wand",
+    kategori: "Ruby & Aletler",
+    varyasyon: "4 Köşe Otomatik İnşa",
+    varyasyon_en: "4-Corner Auto Build",
+    aciklama: "6 Ruby Külçesi + 1 Çubuk ile yapılır. 4 köşeye sağ tıkladığında sol elindeki veya hotbar'daki bloklarla alanı anında doldurur (Eğil+Sağ Tık: sıfırla).",
+    aciklama_en: "Crafted with 6 Ruby Ingots + 1 Stick. Right-click 4 corners to auto-fill walls or floors using blocks from your inventory."
+  },
+  {
+    ad: "Blok, Yemek & Maden Sandıkları",
+    ad_en: "Block, Food & Ore Auto-Chests",
+    kategori: "Otomasyon & Depolama",
+    varyasyon: "27 Slot • Hotbar Korumalı",
+    varyasyon_en: "27 Slots • Hotbar Safe",
+    aciklama: "Sandık + 2 Ruby + Tahta/Pişmiş Et/Demir ile yapılır. Üst envanterdeki (9–35) eşyaları otomatik toplar; yere koyup sağ tıkla 27 slotluk sandık gibi açılır.",
+    aciklama_en: "Crafted with Chest + 2 Ruby + Planks/Cooked Meat/Iron. Auto-pulls from upper inventory (9–35) without touching hotbar; place & right-click to open 27 slots."
+  },
+  {
+    ad: "Ruby Mıknatıs (6×6)",
+    ad_en: "Ruby Magnet (6×6)",
+    kategori: "Otomasyon & Depolama",
+    varyasyon: "Eşya & XP Çekimi",
+    varyasyon_en: "Item & XP Pull",
+    aciklama: "2 Demir + 5 Ruby ile yapılır. Envanterdeyken 6×6 alandaki tüm eşyaları ve XP kürelerini sana çeker. Sağ tıkla aç/kapat, eğilince geçici durur.",
+    aciklama_en: "Crafted with 2 Iron + 5 Ruby. Pulls all dropped items & XP orbs within 6×6 blocks. Right-click to toggle, sneak to pause."
+  },
+  {
+    ad: "Otomatik Yemlik Bloğu",
+    ad_en: "Auto Feeder Block",
+    kategori: "Otomasyon & Depolama",
+    varyasyon: "Otomatik Çiftlik",
+    varyasyon_en: "Auto Breeding",
+    aciklama: "7 Tahta + 1 Ruby + 1 Sandık ile yapılır. İçine koyduğun buğday/havuç/tohumla 8 blok çevredeki inek, koyun, keçi, domuz ve tavukları otomatik çoğaltır.",
+    aciklama_en: "Crafted with 7 Planks + 1 Ruby + 1 Chest. Automatically feeds & breeds nearby cows, sheep, goats, pigs & chickens using stored food."
+  },
+  {
+    ad: "Hızlı Sandık Boşaltma",
+    ad_en: "Quick Chest Deposit",
+    kategori: "Otomasyon & Depolama",
+    varyasyon: "Eğil + Sol Tık",
+    varyasyon_en: "Sneak + Left-Click",
+    aciklama: "Herhangi bir sandık, fıçı veya shulker kutusuna Eğil + Sol Tık yaparak üst envanterindeki (9–35) tüm eşyaları tek hamlede aktar (zırh ve hotbar korunur).",
+    aciklama_en: "Sneak + Left-Click any chest, barrel or shulker box to dump upper inventory (slots 9–35) instantly while keeping armor & hotbar safe."
+  },
+  {
+    ad: "Maden Kaskı & Dinamik Işık",
+    ad_en: "Miner Helmet & Dynamic Lighting",
+    kategori: "Keşif & Zırh",
+    varyasyon: "İz Bırakmayan Işık",
+    varyasyon_en: "Zero-Trail Light",
+    aciklama: "Deri Başlık + Meşale ile yapılan Maden Kaskı kafandayken baktığın yönü aydınlatır; ayrıca elde tutulan tüm ışık kaynakları iz bırakmadan çevreni aydınlatır.",
+    aciklama_en: "Leather Helmet + Torch crafts a wearable Miner Helmet that lights ahead of you; all held light sources emit dynamic light with zero ghost trails."
+  },
+  {
+    ad: "Ruby Bot (Duvar Tırmanma)",
+    ad_en: "Ruby Boots (Wall Climb)",
+    kategori: "Keşif & Zırh",
+    varyasyon: "429 Dayanıklılık",
+    varyasyon_en: "429 Durability",
+    aciklama: "4 Ruby Külçesi ile yapılır. Giyiliyken herhangi bir düz duvarın yanında merdiven çıkar gibi tırmanmanı ve eğilince duvara tutunmanı sağlar.",
+    aciklama_en: "Crafted with 4 Ruby Ingots. Climb straight up any solid wall like a ladder and hold Sneak to cling in place."
+  },
+  {
+    ad: "Büyü Zindan Kuleleri (3 / 5 / 7 Kat)",
+    ad_en: "Enchanted Dungeon Towers (3/5/7 Floors)",
+    kategori: "Zindanlar & Bosslar",
+    varyasyon: "Köy Sıklığında",
+    varyasyon_en: "Village Rarity",
+    aciklama: "Alt katlarda zombi, iskelet, creeper ve cadıların bulunduğu, en üst katta boss arenası olan 3 farklı yükseklikte zindan kulesi.",
+    aciklama_en: "3 tower heights packed with zombies, skeletons, creepers & witches on lower floors and a rooftop boss arena."
+  },
+  {
+    ad: "3 Yeni Boss & Büyülü Kitap Ödülü",
+    ad_en: "3 Custom Bosses & Enchanted Book Loot",
+    kategori: "Zindanlar & Bosslar",
+    varyasyon: "120 / 220 / 360 Can",
+    varyasyon_en: "120 / 220 / 360 HP",
+    aciklama: "Zindan Muhafızı, Kızıl Şövalye ve Karanlık Lord bossları! Kesildiğinde Minecraft'taki tüm büyülerden ağırlıklı seçilen 1 adet Büyülü Kitap + Ruby düşürür.",
+    aciklama_en: "Defeat the Tower Guardian, Crimson Knight & Dark Overlord for 1 weighted Enchanted Book from every Minecraft enchantment plus Ruby loot."
+  },
+  {
+    ad: "Mini Nether Kalesi & Mini End Kulesi",
+    ad_en: "Mini Nether Fortress & Mini End Tower",
+    kategori: "Zindanlar & Bosslar",
+    varyasyon: "Nether & End Keşfi",
+    varyasyon_en: "Nether & End",
+    aciklama: "Nether'da Blaze, Wither İskeleti ve Nether Yumrusu tarlalı Mini Kaleler; End dış adalarında Shulker'lı ve Elytra şanslı Mini End Kuleleri doğal oluşur.",
+    aciklama_en: "Mini Nether Fortresses (Blazes, Wither Skeletons, Nether Wart) and outer-End Mini Towers (Shulkers & Elytra chance) generate as you explore."
+  },
+  {
+    ad: "Kırılmaz Tarla, Çift Kapı & Can/Dayanıklılık HUD",
+    ad_en: "No-Trample, Double Doors & Combat HUD",
+    kategori: "Oynanış Kolaylıkları",
+    varyasyon: "Otomatik Aktif",
+    varyasyon_en: "Always Active",
+    aciklama: "Zıplayınca bozulmayan tarla toprağı, birlikte açılan çift kapılar, baktığın/vurduğun mobun canlı can barı, alet dayanıklılık göstergesi, %92 azaltılmış ölü yapraklar ve başlangıç Rehber Kitabı!",
+    aciklama_en: "No-trample farmland, synchronized double doors, live Mob HP & Tool Durability HUD, 92% fewer leaf litter drops, and an interactive starter Guide Book!"
+  }
+];
+
+const SPLUS_SURUM_NOTLARI = [
+  {
+    surum: `v${SPLUS_SURUM}`,
+    tarih: "28 Aralık 2026",
+    tarih_en: "December 28, 2026",
+    maddeler: [
+      "Ruby Cevheri (demir yüksekliği ve sıklığında), Ham Ruby, Ruby Külçesi ve 64 eşya pişiren Ruby Kömürü eklendi.",
+      "Nalbant Masasında yükseltilen 6 kademeli Ruby Kazma, Ruby Kürek ve Ruby Çapalar eklendi (2×2×1 → 6×6×4).",
+      "Tek vuruşta ağaç kesen Ruby Balta, 6×6 Ruby Mıknatıs ve 4 köşeli Ruby İnşaat Asası eklendi.",
+      "Blok, Yemek ve Maden Otomatik Sandıkları, Hızlı Sandık Boşaltma ve Otomatik Yemlik Bloğu eklendi.",
+      "Maden Kaskı, iz bırakmayan dinamik ışıklandırma, duvar tırmanan Ruby Bot, Kırılmaz Tarla ve Çift Kapı eklendi.",
+      "3/5/7 katlı Büyü Zindan Kuleleri, 3 özel Boss (Zindan Muhafızı, Kızıl Şövalye, Karanlık Lord) ve Mini Nether/End yapıları eklendi.",
+      "Oyun içi etkileşimli Survival+ Rehber Kitabı, Mob Canı & Alet Dayanıklılığı HUD'u ve ölü yaprak azaltma eklendi."
+    ],
+    maddeler_en: [
+      "Added Ruby Ore (iron height & frequency), Raw Ruby, Ruby Ingot, and 64-item Ruby Coal.",
+      "Added 6-tier Smithing Table Ruby Pickaxes, Shovels, and Hoes (2×2×1 up to 6×6×4).",
+      "Added Timber Ruby Axe, 6×6 Ruby Magnet, and 4-corner Ruby Builder's Wand.",
+      "Added Block, Food & Ore Auto-Collector Chests, Quick Chest Deposit, and Auto Feeder Block.",
+      "Added Miner Helmet, zero-trail dynamic lighting, wall-climbing Ruby Boots, No-Trample Farmland, and Double Doors.",
+      "Added 3/5/7-floor Enchanted Dungeon Towers, 3 custom Bosses, and Mini Nether Fortress / Mini End Tower.",
+      "Added interactive starter Survival+ Guide Book, Mob HP & Tool Durability HUD, and 92% leaf litter reduction."
+    ]
+  }
+];
+
+const SPLUS_SSS = [
+  {
+    soru: "Deneysel (Experimental) ayarları açmam gerekir mi?",
+    soru_en: "Do I need to enable Experimental toggles?",
+    cevap: "Hayır! Survival+ tamamen kararlı <code>@minecraft/server 1.15.0</code> ve <code>@minecraft/server-ui 1.3.0</code> API'leri ile çalışır, hiçbir deneysel ayar gerektirmez.",
+    cevap_en: "No! Survival+ runs on the stable <code>@minecraft/server 1.15.0</code> and <code>@minecraft/server-ui 1.3.0</code> APIs with no experimental toggles required."
+  },
+  {
+    soru: "Büyülü kazma/kürek/çapamı Ruby ile yükseltince büyülerim silinir mi?",
+    soru_en: "Will upgrading my enchanted tool with Ruby erase enchantments?",
+    cevap: "Hayır! Nalbant Masası dönüşümü (Smithing Transform) kullandığı için üzerindeki Verimlilik, Kırılmazlık, Servet ve Tamir gibi tüm büyüler eksiksiz aktarılır.",
+    cevap_en: "No! Because it uses native Smithing Table transforms, all enchantments like Efficiency, Unbreaking, Fortune, and Mending are preserved."
+  },
+  {
+    soru: "Tüm tarifleri oyunda nereden görebilirim?",
+    soru_en: "Where can I see all recipes in-game?",
+    cevap: "Dünyaya girdiğin anda envanterine otomatik olarak <strong>Survival+ Rehber Kitabı</strong> gelir. Sağ tıklayarak tüm tarifleri ve kullanım ipuçlarını kategoriler halinde okuyabilirsin (kaybedersen 1 Kitap + 1 Kırıktaş ile tekrar yapabilirsin).",
+    cevap_en: "You automatically receive the <strong>Survival+ Guide Book</strong> on first join. Right-click it anytime to browse all recipes and mechanics (re-craft with 1 Book + 1 Cobblestone if lost)."
+  }
+];
+
+let splusAktifKategori = "Tümü";
+let splusArama = "";
+let splusDownloadBound = false;
+
+function setupSplusSearch() {
+  const input = document.getElementById("splus-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    splusArama = input.value.trim().toLowerCase();
+    renderSplusItems();
+  });
+}
+
+function renderSplusCategoryFilters() {
+  const wrap = document.getElementById("splus-category-filters");
+  if (!wrap) return;
+  wrap.innerHTML = SPLUS_KATEGORILER.map((kat) => {
+    const active = kat === splusAktifKategori;
+    const count = kat === "Tümü"
+      ? SPLUS_LISTESI.length
+      : SPLUS_LISTESI.filter((i) => i.kategori === kat).length;
+    return `
+      <button type="button" class="cat-btn${active ? " active" : ""}" data-kat="${kat}" role="tab" aria-selected="${active}">
+        <span>${splusKatAdi(kat)}</span>
+        <span class="cat-count">${count}</span>
+      </button>
+    `;
+  }).join("");
+
+  wrap.querySelectorAll(".cat-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      splusAktifKategori = btn.dataset.kat;
+      renderSplusCategoryFilters();
+      renderSplusItems();
+    });
+  });
+}
+
+function renderSplusItems() {
+  const grid = document.getElementById("splus-items-grid");
+  const empty = document.getElementById("splus-items-empty");
+  const countBadge = document.getElementById("splus-count-badge");
+  if (!grid) return;
+
+  const filtered = SPLUS_LISTESI.filter((item) => {
+    const katMatch = splusAktifKategori === "Tümü" || item.kategori === splusAktifKategori;
+    if (!katMatch) return false;
+    if (!splusArama) return true;
+    const hay = `${item.ad} ${item.ad_en} ${item.aciklama} ${item.aciklama_en} ${item.varyasyon} ${item.varyasyon_en} ${item.kategori}`.toLowerCase();
+    return hay.includes(splusArama);
+  });
+
+  if (countBadge) countBadge.textContent = t("splus_badge_all")(filtered.length);
+  if (empty) empty.hidden = filtered.length > 0;
+
+  grid.innerHTML = filtered.map((b) => {
+    const ad = pickLang(b, "ad");
+    const kat = splusKatAdi(b.kategori);
+    const varyasyon = pickLang(b, "varyasyon");
+    const aciklama = pickLang(b, "aciklama");
+    return `
+      <article class="item-card">
+        <div class="item-media"><div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div></div>
+        <div class="item-body">
+          <div class="item-meta-row">
+            <span class="item-cat-label">${kat}</span>
+            ${varyasyon ? `<span class="item-var-label">${varyasyon}</span>` : ""}
+          </div>
+          <h3>${ad}</h3>
+          <p>${aciklama}</p>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderSplusPage() {
+  const btn = document.getElementById("splus-download-btn");
+  const btnText = document.getElementById("splus-download-btn-text");
+  const zipBtn = document.getElementById("splus-download-zip-btn");
+  const zipBtnText = document.getElementById("splus-download-zip-btn-text");
+  const metaVersion = document.getElementById("splus-meta-version");
+  const metaSize = document.getElementById("splus-meta-size");
+  const metaGame = document.getElementById("splus-meta-game");
+  const heroBadge = document.getElementById("splus-hero-badge");
+  const note = document.getElementById("splus-download-note");
+
+  if (btn) {
+    btn.setAttribute("href", SPLUS_INDIRME_YOLU);
+    btn.setAttribute("download", SPLUS_INDIRME_DOSYA_ADI);
+  }
+  if (zipBtn) {
+    zipBtn.setAttribute("href", SPLUS_INDIRME_ZIP_YOLU);
+    zipBtn.setAttribute("download", SPLUS_INDIRME_ZIP_ADI);
+  }
+  if (!splusDownloadBound) {
+    splusDownloadBound = true;
+    if (btn) btn.addEventListener("click", () => { if (note) note.textContent = t("splus_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("splus_downloading_zip"); });
+  }
+  if (btnText) btnText.textContent = t("splus_btn_download");
+  if (zipBtnText) zipBtnText.textContent = t("splus_btn_download_zip");
+  if (metaVersion) metaVersion.textContent = `v${SPLUS_SURUM}`;
+  if (metaSize) metaSize.textContent = SPLUS_DOSYA_BOYUTU;
+  if (metaGame) metaGame.textContent = OYUN_SURUMU;
+  if (heroBadge) heroBadge.textContent = t("splus_hero_badge");
+
+  const featGrid = document.getElementById("splus-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = SPLUS_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      return `
+        <article class="featured-card">
+          <div class="featured-media"><div class="item-placeholder">${getPlaceholderSvg("yakinda")}</div></div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  renderSplusCategoryFilters();
+  renderSplusItems();
+
+  const chList = document.getElementById("splus-changelog-list");
+  if (chList) {
+    chList.innerHTML = SPLUS_SURUM_NOTLARI.map((kayit) => {
+      const tarih = pickLang(kayit, "tarih");
+      const maddeler = pickLang(kayit, "maddeler");
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${kayit.surum}</span>
+            <span class="changelog-date">${tarih}</span>
+          </div>
+          <ul class="changelog-items">
+            ${maddeler.map((m) => `<li>${m}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("splus-faq-list");
+  if (faqList) {
+    faqList.innerHTML = SPLUS_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>
