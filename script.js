@@ -459,7 +459,7 @@ const EKLENTILER = [
     durum: "yayinda",
     aciklama: "Etkileşimli mobilyalar, birleşen koltuk-halı-perde-tezgah-TV ünitesi sistemleri, bilgisayar masaları, akıllı renkli lambalar, anahtarlı kasa, kahve makinesi, mikrodalga, çöp kutusu, akıllı telefon, güvenlik kamerası ve banyo seti.",
     aciklama_en: "Interactive furniture, connecting sofas, rugs, curtains, counters & TV stands, computer desks, smart RGB lamps, steel safe, coffee maker, microwave, trash can, smartphone, security cameras, and bathroom set.",
-    gorsel: "assets/ekran/ekran_salon.jpg",
+    gorsel: "assets/ekran/banner_evesyalari.jpg",
     ikon: "ev_esyalari"
   },
   {
@@ -474,7 +474,7 @@ const EKLENTILER = [
     durum: "yayinda",
     aciklama: "Farklı saldırı şekillerine sahip özel 3D modellenmiş bosslar! Üstte boss can barı ve her boss oyuncuyu gördüğünde kendine özel korkunç boss müziği çalar.",
     aciklama_en: "Custom 3D-modeled bosses with unique attack patterns, top boss health bars, and unique scary music that starts when each boss spots you.",
-    gorsel: "assets/ekran/boss_mutant_steve.jpg",
+    gorsel: "assets/ekran/banner_boss.jpg",
     ikon: "boss"
   },
   {
@@ -489,7 +489,7 @@ const EKLENTILER = [
     durum: "yayinda",
     aciklama: "Motor, tekerlek ve koltuğu sökülüp takılabilen 26 kara, deniz, hava ve raylı araç! Merdivenli & bagajlı Yolcu Uçağı, Karavan (yatak, fırın, çalışma masası), geniş yol & otomatik trafik lambası blokları, 3B tabelalar, benzin istasyonu ve 8 renk boya.",
     aciklama_en: "26 land, sea, air, and rail vehicles with removable engines, wheels, and seats! Includes Passenger Airliner (boarding stairs & cargo hold), Camper RV (bed, furnace, workbench), auto-wide road & traffic light blocks, 3D signs, fuel stations, and 8 paint colors.",
-    gorsel: "assets/ekran/veh_showcase.jpg",
+    gorsel: "assets/ekran/banner_vehicles.jpg",
     ikon: "vehicles"
   },
   {
@@ -504,7 +504,7 @@ const EKLENTILER = [
     durum: "yayinda",
     aciklama: "10 farklı NPC karakteri, 100 meslek/karakter skini ve canlı arama! Doktor, polis, itfaiyeci, aşçı, çiftçi ve demirci için gerçek yapay zeka; diyalog, dükkan, görev, ekipman giydirme, devriye rotası, Komutan Asası ile çoklu manga kontrolü ve Sinematik Sahne Yönetmeni.",
     aciklama_en: "10 NPC types, 100 profession & character skins with live search! Real AI for Medics, Guards, Firefighters, Chefs, Farmers & Blacksmiths; plus Dialogue, Shops, Quests, Armor/Equipment, Patrol Routes, Squad Commander Staff, and Cinematic Scene Director.",
-    gorsel: "assets/ekran/npc_showcase.png",
+    gorsel: "assets/ekran/banner_npc.jpg",
     ikon: "npc"
   },
   {
@@ -519,7 +519,7 @@ const EKLENTILER = [
     durum: "yayinda",
     aciklama: "9mm Tabanca ve 13 efsanevi 5.56mm / 7.62mm taarruz tüfeği (M16A4, M416, SCAR-L, G36C, QBZ, K2, AUG, FAMAS, AKM, Beryl M762, Mk47 Mutant, Groza, ACE32)! Sağ tık nişan (ADS), sol tık ateş + geri tepme, 2x eğilme & otomatik 3D reload, 2x/4x/6x dürbün, susturucu, lazer, ön kabza, 3D bıçak/tava/sopa ve Seviye 1–3 kask & zırh yelekleri.",
     aciklama_en: "9mm Pistol plus 13 iconic 5.56mm & 7.62mm assault rifles (M16A4, M416, SCAR-L, G36C, QBZ, K2, AUG, FAMAS, AKM, Beryl M762, Mk47 Mutant, Groza, ACE32)! Right-click ADS, left-click shooting & 3D recoil, double-crouch & auto 3D reload, 2x/4x/6x scopes, suppressor, laser, foregrip, 3D melee weapons, and Lv1–3 helmets & vests.",
-    gorsel: "",
+    gorsel: "assets/ekran/banner_silahlar.jpg",
     ikon: "silahlar"
   },
   {
@@ -534,7 +534,7 @@ const EKLENTILER = [
     durum: "yayinda",
     aciklama: "Ruby madeni ve 64 eşya pişiren Ruby Kömürü, 6 kademeli alan kazan Ruby Kazma/Kürek/Çapalar, tek vuruşta ağaç kesen Ruby Balta, 6×6 Ruby Mıknatıs, 4 köşeli İnşaat Asası, Blok/Yemek/Maden Sandıkları, Otomatik Yemlik, Maden Kaskı, duvar tırmanan Ruby Bot, dinamik ışık, 3 Bosslu Büyü Zindan Kuleleri, Mini Nether/End yapıları ve oyun içi Rehber Kitabı!",
     aciklama_en: "Ruby Ore & 64-item Ruby Coal, 6-tier area-mining Ruby Pickaxes/Shovels/Hoes, Timber Ruby Axe, 6×6 Ruby Magnet, 4-corner Builder's Wand, Auto-Collector Chests, Auto Feeder, Miner Helmet, wall-climbing Ruby Boots, dynamic lighting, 3-Boss Enchanted Dungeon Towers, Mini Nether/End structures, and an in-game Guide Book!",
-    gorsel: "",
+    gorsel: "assets/ekran/banner_survival_plus.jpg",
     ikon: "boss"
   },
   {
@@ -2942,7 +2942,7 @@ const VEHICLES_ONE_CIKANLAR = [
     ad_en: "Land, Sea, Air & Rail Fleet",
     aciklama: "Arabalar, konteyner tırı, tank, formula, motosiklet, bisiklet, scooter, uçabilen planör, helikopter, tren vagonları, teleferik ve güvertesinde yürünüp gezilebilen yolcu gemisi.",
     aciklama_en: "Cars, container truck, tank, formula racer, motorcycle, bicycle, scooter, flyable glider, helicopter, linked train cars, cable car, and a walkable passenger ship.",
-    gorsel: "assets/ekran/veh_showcase.jpg",
+    gorsel: "assets/ekran/banner_vehicles.jpg",
     ikon: "vehicles"
   }
 ];
