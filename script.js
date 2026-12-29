@@ -3724,28 +3724,28 @@ const NPC_ONE_CIKANLAR = [
     ad_en: "100 Profession & Character Skins + Search",
     aciklama: "Özel Skin NPC içinde 10 kategoride 100 farklı 64x64 skin! Türkçe karakter duyarsız arama butonuyla doktor, polis, şövalye, robot, aşçı gibi skinleri saniyeler içinde bul ve uygula.",
     aciklama_en: "100 handcrafted 64x64 skins across 10 categories inside the Custom Skin NPC, complete with instant keyword search.",
-    gorsel: "assets/ekran/banner_npc.jpg"
+    gorsel: "assets/ekran/npc_characters.jpg"
   },
   {
     ad: "Mesleğe Özel Gerçek Yapay Zeka",
     ad_en: "Real Profession AI Behaviors",
     aciklama: "Skinler sadece kozmetik değil! Doktor yaralıları iyileştirir, Polis/Şövalye düdükle yardıma koşar, İtfaiyeci yangın söndürür, Aşçı sıcak yemek verir, Çiftçi ekin biçer/eker, Demirci zırh & alet tamir eder.",
     aciklama_en: "Skins aren't just cosmetic! Medics heal, Guards rush to rescue with a whistle, Firefighters put out fires, Chefs serve hot meals, Farmers harvest & replant crops, and Blacksmiths repair tools & armor.",
-    gorsel: "assets/ekran/npc_cinematic_rpg.jpg"
+    gorsel: "assets/ekran/npc_jobs_ai.jpg"
   },
   {
     ad: "Komutan Asası — Çoklu Manga Kontrolü",
     ad_en: "Commander Staff — Multi-NPC Squad Control",
     aciklama: "Tek eşyayla 8 NPC'ye kadar manga kur! Hepsine aynı anda 'Beni Takip Et', 'Hattı Tut (Savunma Dizilişi)', 'Şuraya Saldır / Hücum' veya 'Tüm Sahneleri Başlat' emri ver.",
     aciklama_en: "Link up to 8 NPCs into one squad with a single staff! Command Follow, Hold the Line (formation), Charge Target, Squad Pose, or Start All Scenes at once.",
-    gorsel: "assets/ekran/npc_cinematic_rpg.jpg"
+    gorsel: "assets/ekran/npc_commander_squad.jpg"
   },
   {
     ad: "Sahne / Sinematik Yönetmeni",
     ad_en: "Cinematic Scene Director",
     aciklama: "YouTuber ve harita yapımcıları için 12 adımlık aksiyon zinciri: '1. Kapıya yürü → 2. 3 saniye bekle → 3. Konuş → 4. El salla → 5. Efekt çal'. Tek tuşla veya döngüde oynat!",
     aciklama_en: "Built for YouTubers & map makers: chain up to 12 actions (Walk, Wait, Speak, Pose, Look, Particles/Sound) and play on demand or in a continuous loop.",
-    gorsel: "assets/ekran/banner_npc.jpg"
+    gorsel: "assets/ekran/npc_cinematic_rpg.jpg"
   }
 ];
 
@@ -3759,7 +3759,7 @@ const NPC_LISTESI = [
     varyasyon_en: "Male 1-3, Female 1-2, Villager, Steve, Alex, Zombie, Custom",
     aciklama: "Her biri kendi Yaratıcı Envanter yumurtasına sahip 10 NPC! İnce kollu (Alex/Kadın) ve standart modeller, güneşten yanmayan dost Zombi NPC ve 100 skinli Özel Skin NPC.",
     aciklama_en: "10 spawnable NPCs with dedicated Creative spawn eggs, slim & classic humanoid models, sun-safe friendly Zombie NPC, and the 100-skin Custom NPC.",
-    gorsel: "assets/ekran/npc_showcase.png"
+    gorsel: "assets/ekran/npc_characters.jpg"
   },
   {
     ad: "Doktor & İtfaiyeci & Aşçı & Çiftçi & Demirci & Polis AI",
@@ -3770,7 +3770,7 @@ const NPC_LISTESI = [
     varyasyon_en: "6 Real Professions",
     aciklama: "Özel Skin NPC'de meslek skini seçtiğinde otomatik aktifleşir veya tüm 10 NPC'de menüden manuel açılabilir. İyileştirme, yangın söndürme, yemek ikramı, hasat/ekim, tamir ve koruma!",
     aciklama_en: "Auto-activates when picking matching profession skins or manually assignable on all 10 NPCs: healing, firefighting, cooking, farming, blacksmith repair, and guard rescue.",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_jobs_ai.jpg"
   },
   {
     ad: "Komutan Asası (Manga Sistemi)",
@@ -3781,7 +3781,7 @@ const NPC_LISTESI = [
     varyasyon_en: "Up to 8 NPCs",
     aciklama: "NPC'ye sağ tıkla mangaya ekle/çıkar; havaya sağ tıkla komut menüsünü aç; Shift + bloğa sağ tıkla anında hızlı hücum emri ver!",
     aciklama_en: "Right-click NPCs to add/remove from squad; right-click air/block for command menu; Shift + right-click a block for an instant charge order!",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_commander_squad.jpg"
   },
   {
     ad: "Sahne / Sinematik Yönetmeni",
@@ -3792,7 +3792,7 @@ const NPC_LISTESI = [
     varyasyon_en: "12 Steps + Loop",
     aciklama: "Yürü, Bekle, Konuş, Poz Yap, Yöne Bak ve Efekt/Ses adımlarını sıraya diz. Tek NPC'de veya Komutan Asası ile tüm mangada eşzamanlı başlat!",
     aciklama_en: "Sequence Walk, Wait, Say, Pose, Look, and FX/Sound steps. Trigger per NPC or synchronize an entire squad via the Commander Staff!",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_cinematic_rpg.jpg"
   },
   {
     ad: "Diyalog, Dükkan & Görev (Quest) Sistemi",
@@ -3803,7 +3803,7 @@ const NPC_LISTESI = [
     varyasyon_en: "Choices + 10 Trades + Collect/Kill Quests",
     aciklama: "Karşılama metni + 4 konuşma seçeneği, 10 adede kadar özel eşya takası ve Eşya Getir / Canavar Öldür görevleri (otomatik sayaç ve ödül teslimi).",
     aciklama_en: "Custom greetings + 4 dialogue choices, up to 10 custom item trades, and Collect or Kill quests with automatic progress tracking and rewards.",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_shop_quest.jpg"
   },
   {
     ad: "Saldırganlık Modları (5 Mod)",
@@ -3814,7 +3814,7 @@ const NPC_LISTESI = [
     varyasyon_en: "Passive / Neutral / Hostile",
     aciklama: "Pasif (Köylü gibi), Tarafsız (Zombi Domuz Adam gibi vurulunca karşılık verir), Saldırgan Oyunculara, Saldırgan Canavarlara (Koruma) veya Herkese!",
     aciklama_en: "Passive (Villager), Neutral (Zombified Piglin retaliation), Hostile to Players, Hostile to Monsters (Guard), or Hostile to All.",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_combat_modes.jpg"
   },
   {
     ad: "Konum Gösterici & Devriye Rotası",
@@ -3825,7 +3825,7 @@ const NPC_LISTESI = [
     varyasyon_en: "Single Point or 2–6 Waypoint Patrol",
     aciklama: "Beni Takip Et, Rastgele Dolaş, Sabit Kal, Konum Gösterici ile istediğin noktaya yürütme veya 2–6 noktalı sürekli muhafız devriyesi.",
     aciklama_en: "Follow Me, Wander Randomly, Stay Still, send to any marked coordinate via Location Marker, or set a 2–6 point continuous patrol route.",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_patrol_route.jpg"
   },
   {
     ad: "Ekipman & Zırh Giydirme + Pozlar",
@@ -3836,7 +3836,7 @@ const NPC_LISTESI = [
     varyasyon_en: "6 Slots + 7 Animated Poses",
     aciklama: "Sağ el, sol el, kask, göğüslük, pantolon ve bot giydir (görünür attachable destekli). Oturma, El Sallama, Uyuma, Dans, Selam ve Savaş Duruşu pozları!",
     aciklama_en: "Equip mainhand, offhand, and full armor visibly on the NPC. Choose from Sitting, Waving, Sleeping, Dancing, Saluting, and Combat Stance poses!",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_armor_poses.jpg"
   },
   {
     ad: "Can, Boyut, Hasar, Hız & Yönetim Araçları",
@@ -3847,7 +3847,7 @@ const NPC_LISTESI = [
     varyasyon_en: "Lock • Clone • Delete • Invulnerable",
     aciklama: "20–500 Can, 3–20 Hasar, 5 Boyut (Çok Küçük → Dev), 4 Hız, Ölümsüzlük kilidi, tüm ayarlarla tek tık Klonlama ve Oyuncu Modu kilidi (Shift + Sağ Tık ile düzenleme).",
     aciklama_en: "20–500 HP, 3–20 Attack, 5 Scales (Tiny to Giant), 4 Speeds, Invulnerability toggle, full-settings Clone, and Player Mode Lock (Shift + Right-Click to edit).",
-    gorsel: ""
+    gorsel: "assets/ekran/npc_admin_scale.jpg"
   }
 ];
 
@@ -4645,7 +4645,7 @@ const SPLUS_LISTESI = [
     kategori: "Ruby & Aletler",
     varyasyon: "64 Eşya Pişirir",
     varyasyon_en: "Smelts 64 Items",
-    gorsel: "assets/ekran/splus_ruby_ore.jpg",
+    gorsel: "assets/ekran/splus_ruby_coal.jpg",
     aciklama: "Ortaya 1 Kömür, etrafına 8 Ham Ruby ile yapılır. Tek parça fırında tam 64 eşya pişirir.",
     aciklama_en: "Crafted with 1 Coal surrounded by 8 Raw Ruby. A single piece smelts a full stack of 64 items."
   },
@@ -4755,7 +4755,7 @@ const SPLUS_LISTESI = [
     kategori: "Keşif & Zırh",
     varyasyon: "429 Dayanıklılık",
     varyasyon_en: "429 Durability",
-    gorsel: "assets/ekran/splus_helmet_boots.jpg",
+    gorsel: "assets/ekran/splus_ruby_boots.jpg",
     aciklama: "4 Ruby Külçesi ile yapılır. Giyiliyken herhangi bir düz duvarın yanında merdiven çıkar gibi tırmanmanı ve eğilince duvara tutunmanı sağlar.",
     aciklama_en: "Crafted with 4 Ruby Ingots. Climb straight up any solid wall like a ladder and hold Sneak to cling in place."
   },
@@ -4805,7 +4805,7 @@ const SPLUS_LISTESI = [
     kategori: "Oynanış Kolaylıkları",
     varyasyon: "Otomatik Aktif",
     varyasyon_en: "Always Active",
-    gorsel: "assets/ekran/splus_farm_feeder.jpg",
+    gorsel: "assets/ekran/splus_hud_doors.jpg",
     aciklama: "Hotbar üstünde canlı Gün, 24 saatlik Saat, X/Y/Z Koordinatları, Mob Canı ve Alet Dayanıklılığı HUD'u; kırılmaz tarla toprağı, senkronize çift kapılar, %92 azaltılmış ölü yapraklar ve başlangıç Rehber Kitabı!",
     aciklama_en: "Live Day, 24h Time, X/Y/Z Coordinates, Mob HP & Tool Durability HUD, no-trample farmland, synchronized double doors, 92% fewer leaf litter drops, and starter Guide Book!"
   }
