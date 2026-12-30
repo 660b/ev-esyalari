@@ -51,6 +51,13 @@ const GOLEM_INDIRME_YOLU = `indir/${GOLEM_INDIRME_DOSYA_ADI}`;
 const GOLEM_INDIRME_ZIP_ADI = `MinerGolems_v${GOLEM_SURUM}.zip`;
 const GOLEM_INDIRME_ZIP_YOLU = `indir/${GOLEM_INDIRME_ZIP_ADI}`;
 
+const GUVENLIK_SURUM = "1.0.0";
+const GUVENLIK_DOSYA_BOYUTU = "183 KB";
+const GUVENLIK_INDIRME_DOSYA_ADI = `Guvenlik_v${GUVENLIK_SURUM}.mcaddon`;
+const GUVENLIK_INDIRME_YOLU = `indir/${GUVENLIK_INDIRME_DOSYA_ADI}`;
+const GUVENLIK_INDIRME_ZIP_ADI = `Guvenlik_v${GUVENLIK_SURUM}.zip`;
+const GUVENLIK_INDIRME_ZIP_YOLU = `indir/${GUVENLIK_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -83,7 +90,7 @@ const UI_TEXT = {
     home_cta_about: "SRYC Hakkında",
     addons_heading: "Eklentiler",
     addons_sub: "İncelemek ve indirmek istediğin eklenti kartına tıkla.",
-    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC, Silahlar)",
+    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC, Silahlar, Survival+, Golemler, Güvenlik)",
     addons_empty: "Aramanıza uygun eklenti bulunamadı.",
     addons_live_badge: (n) => `${n} Yayında`,
     addon_open_cta: "Eklenti Sayfasına Git & İndir →",
@@ -271,6 +278,29 @@ const UI_TEXT = {
     golem_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Madenci Golemler (BP)</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
     golem_step_4_title: "Golemi Üret ve Aletini Ver",
     golem_step_4_desc: "Eşya yapma masasında golemini üretip yere koy, <strong>sağ tıklayarak</strong> sandık menüsünü aç ve gerekli kazma/balta/çapa/olta/kılıcı içine bırak!",
+    footer_guvenlik_brand: "SRYC — Güvenlik Eklentisi Add-On",
+    title_guvenlik: "Güvenlik Eklentisi Add-On — SRYC",
+    nav_guvenlik_catalog: "Sistemler & Eşyalar",
+    addon_guvenlik_name: "Güvenlik",
+    guvenlik_title: "Güvenlik Eklentisi Add-On",
+    guvenlik_desc: "Minecraft Bedrock dünyaların için eksiksiz <strong>güvenlik, banka ve polis roleplay eklentisi!</strong> Kablo &amp; düğme bağlantılı <strong>yatay/dikey lazer ağı</strong>, canlı <strong>CCTV kamera &amp; bilgisayar menüsü</strong>, dönen altın dümenli <strong>3×3 zırhlı banka kapısı</strong>, 4 haneli <strong>şifreli kasa</strong>, kişiye özel <strong>kartlı sandık/kapı &amp; yüz tanıma kilidi</strong>, <strong>döner turnike &amp; X-Ray metal kapısı</strong>, 360° <strong>otomatik taret</strong>, oda ihlal <strong>alarmı &amp; çakar</strong>, yol <strong>bariyerleri</strong> ve <strong>3D şok tabancası, kelepçe, 3D polis kalkanı &amp; üniforma seti!</strong>",
+    guvenlik_hero_badge: `${OYUN_SURUMU} • v${GUVENLIK_SURUM} • Windows & Mobil • Ücretsiz`,
+    guvenlik_btn_download: `Ücretsiz İndir .mcaddon (v${GUVENLIK_SURUM})`,
+    guvenlik_btn_download_zip: `ZIP İndir (v${GUVENLIK_SURUM})`,
+    guvenlik_downloading: `${GUVENLIK_INDIRME_DOSYA_ADI} indiriliyor...`,
+    guvenlik_downloading_zip: `${GUVENLIK_INDIRME_ZIP_ADI} indiriliyor...`,
+    guvenlik_cta_list: "Tüm Sistemleri İncele",
+    guvenlik_video_sub: "Lazerleri, CCTV kameraları, 3×3 banka kapısını, akıllı geçiş sistemlerini, otomatik tareti, bariyerleri ve 3D polis setini tanıtım videosunda izleyin.",
+    guvenlik_featured_sub: "Üs savunmasından banka kasalarına, akıllı geçişlerden polis roleplay ekipmanlarına tüm öne çıkan sistemler.",
+    guvenlik_catalog_heading: "Güvenlik & Roleplay Kataloğu",
+    guvenlik_catalog_sub: "Kategori seçebilir veya arama yaparak eklentideki tüm blokları, makineleri, silahları, bariyerleri ve 3D polis ekipmanlarını inceleyebilirsin.",
+    guvenlik_search_ph: "Sistem veya eşya ara... (ör. lazer, kamera, banka, taret, turnike, taser, kalkan)",
+    guvenlik_empty: "Aramanıza uygun güvenlik sistemi veya eşya bulunamadı.",
+    guvenlik_badge_all: (n) => `${n} Sistem & Eşya`,
+    guvenlik_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${GUVENLIK_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
+    guvenlik_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Güvenlik Eklentisi</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
+    guvenlik_step_4_title: "Kablo Bağla ve Sistemleri Kur",
+    guvenlik_step_4_desc: "<strong>Yaratıcı Envanter</strong>'den güvenlik bloklarını al; <strong>Elektrik Kablosu</strong> ile düğmeleri lazer, kamera, alarm ve taretlere bağlayıp hemen kullanmaya başla!",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -483,6 +513,29 @@ const UI_TEXT = {
     golem_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Madenci Golemler (BP)</em>. The Resource Pack links automatically.",
     golem_step_4_title: "Craft & Give a Tool",
     golem_step_4_desc: "Craft your golem at a crafting table, place it down, <strong>right-click</strong> to open its 27-slot chest, and put in its pickaxe, axe, hoe, rod, or sword!",
+    footer_guvenlik_brand: "SRYC — Security Add-On",
+    title_guvenlik: "Security Add-On — SRYC",
+    nav_guvenlik_catalog: "Systems & Gear",
+    addon_guvenlik_name: "Security",
+    guvenlik_title: "Security Add-On",
+    guvenlik_desc: "The complete <strong>security, bank vault, and police roleplay add-on</strong> for Minecraft Bedrock! Includes cable- &amp; button-linked <strong>horizontal/vertical laser grids</strong>, live <strong>CCTV cameras &amp; PC terminal</strong>, spinning-wheel <strong>3×3 armored vault door</strong>, 4-digit <strong>PIN safe</strong>, unique <strong>keycard chests/doors &amp; face-recognition locks</strong>, <strong>turnstile &amp; X-Ray metal archway</strong>, 360° <strong>auto turret</strong>, room-intrusion <strong>alarm &amp; police strobe</strong>, road <strong>barriers</strong>, and a <strong>3D taser, handcuffs, 3D riot shield &amp; police uniform set!</strong>",
+    guvenlik_hero_badge: `${OYUN_SURUMU} • v${GUVENLIK_SURUM} • Windows & Mobile • Free`,
+    guvenlik_btn_download: `Free Download .mcaddon (v${GUVENLIK_SURUM})`,
+    guvenlik_btn_download_zip: `Download ZIP (v${GUVENLIK_SURUM})`,
+    guvenlik_downloading: `Downloading ${GUVENLIK_INDIRME_DOSYA_ADI}...`,
+    guvenlik_downloading_zip: `Downloading ${GUVENLIK_INDIRME_ZIP_ADI}...`,
+    guvenlik_cta_list: "Browse All Systems",
+    guvenlik_video_sub: "Watch the laser grids, CCTV cameras, 3×3 bank vault door, smart access doors, auto turret, barriers, and 3D police kit in the showcase video.",
+    guvenlik_featured_sub: "From base defense and bank vaults to smart access control and 3D police roleplay gear.",
+    guvenlik_catalog_heading: "Security & Roleplay Catalog",
+    guvenlik_catalog_sub: "Filter by category or search to explore every block, device, weapon, barrier, and 3D police item included in the pack.",
+    guvenlik_search_ph: "Search systems or gear... (e.g. laser, camera, vault, turret, turnstile, taser, shield)",
+    guvenlik_empty: "No security systems or items matched your search.",
+    guvenlik_badge_all: (n) => `${n} Systems & Items`,
+    guvenlik_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${GUVENLIK_INDIRME_DOSYA_ADI}</code>.`,
+    guvenlik_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Güvenlik Eklentisi</em>. The Resource Pack links automatically.",
+    guvenlik_step_4_title: "Wire Cables & Build Security",
+    guvenlik_step_4_desc: "Grab the security blocks from the <strong>Creative Inventory</strong>, then use the <strong>Electric Cable</strong> to connect buttons to lasers, cameras, alarms, and turrets!",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -614,6 +667,21 @@ const EKLENTILER = [
     aciklama_en: "8 copper-golem-style helper golems! Stone (Y=48), Iron (Y=16), Diamond (Y=-45) & fire-immune Nether (Y=15) Miners, tree-felling Lumberjack, auto-watered 7×7 Farmer, enchantment-aware Fisher, and a 1-block Guard Golem that visibly wears real armor & swords!",
     gorsel: "assets/ekran/banner_golemler.jpg",
     ikon: "boss"
+  },
+  {
+    ad: "Güvenlik Eklentisi",
+    ad_en: "Security Add-On",
+    sayfa: "guvenlik.html",
+    surum: `v${GUVENLIK_SURUM}`,
+    surum_en: `v${GUVENLIK_SURUM}`,
+    oyunSurumu: OYUN_SURUMU,
+    etiket: "Lazer • CCTV • Banka Kapısı • 360° Taret • 3D Polis Seti",
+    etiket_en: "Lasers • CCTV • Bank Vault • 360° Turret • 3D Police Gear",
+    durum: "yayinda",
+    aciklama: "Üs güvenliği, banka ve polis roleplay paketi! Kablo & düğmeli lazer ağı, canlı CCTV kamera & PC, dönen dümenli 3×3 banka kapısı, şifreli kasa, kartlı/yüz tanıma kapısı, turnike, X-Ray metal geçidi, 360° otomatik taret, oda alarmı, çakar, bariyerler, 3D şok tabancası, kelepçe, 3D polis kalkanı ve üniforma seti!",
+    aciklama_en: "Complete base security, bank vault & police roleplay pack! Wired laser grids, live CCTV & PC terminal, spinning-wheel 3×3 vault door, PIN safe, keycard/face-recognition doors, turnstile, X-Ray archway, 360° auto turret, room alarm, strobe, road barriers, 3D taser, handcuffs, 3D riot shield & police uniform set!",
+    gorsel: "assets/ekran/banner_guvenlik.jpg",
+    ikon: "silahlar"
   },
   {
     ad: "Yeni SRYC Eklentileri",
@@ -2088,7 +2156,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : t("title_ev")))))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : t("title_ev"))))))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -2108,6 +2176,8 @@ function applyStaticTranslations() {
   if (splusSearch) splusSearch.placeholder = t("splus_search_ph");
   const golemSearch = document.getElementById("golem-search");
   if (golemSearch) golemSearch.placeholder = t("golem_search_ph");
+  const guvenlikSearch = document.getElementById("guvenlik-search");
+  if (guvenlikSearch) guvenlikSearch.placeholder = t("guvenlik_search_ph");
 
   document.querySelectorAll(".lang-toggle .lang-opt").forEach((el) => {
     el.classList.toggle("active", el.dataset.lang === aktifDil);
@@ -2509,6 +2579,10 @@ function renderAll() {
   }
   if (page === "golemler") {
     renderGolemPage();
+    return;
+  }
+  if (page === "guvenlik") {
+    renderGuvenlikPage();
     return;
   }
   setupDownloadSection();
@@ -2976,6 +3050,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (page === "golemler") {
     setupGolemSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "guvenlik") {
+    setupGuvenlikSearch();
     setupLightbox();
     renderAll();
     return;
@@ -4118,6 +4198,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Tabanca & 5.56mm",
     varyasyon: "9mm • 12/20 Mermi • 75 Blok Menzil",
     varyasyon_en: "9mm • 12/20 Rounds • 75m Range",
+    gorsel: "assets/ekran/silah_pistol.jpg",
     aciklama: "Kompakt 3D taktik tabanca. Standart (12) ve Uzatılmış (20) şarjör, susturucu, tüm dürbünler, lazer ve ön kabza ile uyumlu.",
     aciklama_en: "Compact 3D tactical pistol supporting 12/20-round magazines, suppressor, all scopes, laser sight, and foregrip."
   },
@@ -4127,6 +4208,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Tabanca & 5.56mm",
     varyasyon: "5.56mm • 30/40 Mermi • 115 Blok Menzil",
     varyasyon_en: "5.56mm • 30/40 Rounds • 115m Range",
+    gorsel: "assets/ekran/silah_m16a4.jpg",
     aciklama: "Taşıma kolu, üçgen A2 arpacık, uzun nervürlü el kundağı ve sabit dipçikli klasik 5.56mm taarruz tüfeği. Yüksek menzil ve 1.8x kafa hasarı.",
     aciklama_en: "Classic carry-handle 5.56mm rifle with triangular A2 front sight, long barrel, fixed stock, 115-block range, and 1.8x headshot multiplier."
   },
@@ -4136,6 +4218,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Tabanca & 5.56mm",
     varyasyon: "5.56mm • 30/40 Mermi • 105 Blok Menzil",
     varyasyon_en: "5.56mm • 30/40 Rounds • 105m Range",
+    gorsel: "assets/ekran/silahlar_rifles.jpg",
     aciklama: "Taktik raylı üst gövde, ayarlanabilir dipçik ve 2 tick hızlı atış tepkisiyle her mesafede dengeli modern taarruz tüfeği.",
     aciklama_en: "Versatile modern quad-rail 5.56mm rifle with collapsible stock and rapid 2-tick fire responsiveness."
   },
@@ -4145,6 +4228,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Tabanca & 5.56mm",
     varyasyon: "5.56mm • 30/40 Mermi • Çöl Rengi (FDE)",
     varyasyon_en: "5.56mm • 30/40 Rounds • Desert Tan (FDE)",
+    gorsel: "assets/ekran/silah_scarl.jpg",
     aciklama: "İkonik çöl rengi gövde, SCAR dipçiği ve çok düşük dağılımla yüksek isabetli 5.56mm taarruz tüfeği (8 gövde hasarı).",
     aciklama_en: "Iconic FDE tan monolithic receiver, SCAR boot stock, low spread, and 8 base damage."
   },
@@ -4190,6 +4274,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Tabanca & 5.56mm",
     varyasyon: "5.56mm • Bullpup • Hızlı Atış",
     varyasyon_en: "5.56mm • Bullpup • High Fire Rate",
+    gorsel: "assets/ekran/silah_famas.jpg",
     aciklama: "İkonik uzun üst taşıma köprüsü, kompakt Fransız bullpup gövde ve seri yakın-orta mesafe performansı.",
     aciklama_en: "Iconic long French carry-handle bridge, bullpup rear magazine, and snappy close-to-mid combat rate."
   },
@@ -4201,6 +4286,7 @@ const SILAHLAR_LISTESI = [
     kategori: "7.62mm Tüfekler",
     varyasyon: "7.62mm • 9.5 Hasar • Ahşap Gövde",
     varyasyon_en: "7.62mm • 9.5 Damage • Wood Furniture",
+    gorsel: "assets/ekran/silah_akm.jpg",
     aciklama: "Ahşap dipçik & el kundağı, çelik gövde, kavisli muz şarjör ve 9.5 gövde / 17 kafa hasarıyla klasik 7.62mm gücü.",
     aciklama_en: "Classic stamped steel receiver, warm wood stock & handguard, curved banana mag, and heavy 9.5 body / 17 headshot damage."
   },
@@ -4248,6 +4334,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Aksesuarlar & Dürbünler",
     varyasyon: "4 Kademe Zoom • ADS İsabet Artışı",
     varyasyon_en: "4 Zoom Levels • Tighter ADS Spread",
+    gorsel: "assets/ekran/silahlar_attachments.jpg",
     aciklama: "Kırmızı Nokta (1x), 2x Dürbün, 4x ACOG ve 6x Keskin Nişancı Dürbünü! Sağ tık nişan (ADS) modunda kademeli yakınlaştırma ve keskin isabet sağlar.",
     aciklama_en: "Red Dot (1x), 2x Scope, 4x ACOG, and 6x Sniper Scope! Provides progressive ADS zoom and tighter bullet spread."
   },
@@ -4257,6 +4344,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Aksesuarlar & Dürbünler",
     varyasyon: "Sessiz Atış • -%20 Dağılım",
     varyasyon_en: "Muffled Audio • -20% Spread",
+    gorsel: "assets/ekran/silah_suppressor.jpg",
     aciklama: "Silahın atış sesini boğuklaştırır, namlu alevi yerine hafif duman çıkarır ve mermi dağılımını %20 azaltır.",
     aciklama_en: "Muffles gunshot audio, replaces muzzle flame with subtle smoke, and reduces spread by 20%."
   },
@@ -4266,6 +4354,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Aksesuarlar & Dürbünler",
     varyasyon: "Canlı Kırmızı Nokta • -%50 Hip-Fire",
     varyasyon_en: "Live Red Dot • -50% Hip-Fire Spread",
+    gorsel: "assets/ekran/silah_laser.jpg",
     aciklama: "Nişan aldığın hedef veya blok üzerinde 64 bloğa kadar canlı kırmızı lazer noktası gösterir ve nişansız dağılımı yarıya indirir.",
     aciklama_en: "Projects a live red laser dot up to 64 blocks on targets/surfaces and cuts hip-fire spread by 50%."
   },
@@ -4275,6 +4364,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Aksesuarlar & Dürbünler",
     varyasyon: "-%30 Genel Dağılım",
     varyasyon_en: "-30% Overall Spread",
+    gorsel: "assets/ekran/silah_foregrip.jpg",
     aciklama: "Hem kalçadan (hip-fire) hem nişan (ADS) atışlarında mermi dağılımını %30 azaltarak kontrolü artırır.",
     aciklama_en: "Reduces bullet spread by 30% in both hip-fire and ADS stances for superior stability."
   },
@@ -4284,6 +4374,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Aksesuarlar & Dürbünler",
     varyasyon: "Standart & Uzatılmış Şarjörler",
     varyasyon_en: "Standard & Extended Mags",
+    gorsel: "assets/ekran/silah_mags_ammo.jpg",
     aciklama: "9mm (12/20), 5.56mm (30/40) ve 7.62mm (30/40) standart/uzatılmış şarjörler ve bol çıkışlı mermi tarifleri.",
     aciklama_en: "Standard & extended magazines for 9mm (12/20), 5.56mm (30/40), and 7.62mm (30/40) plus generous ammo crafting recipes."
   },
@@ -4295,6 +4386,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Yakın Dövüş & Ekipman",
     varyasyon: "3D Model • 7–9 Hasar",
     varyasyon_en: "3D Model • 7–9 Damage",
+    gorsel: "assets/ekran/silah_knife_machete.jpg",
     aciklama: "CS:GO M9 Bayonet tarzı sırt dişli 3D taktik bıçak ve ağır 3D pala; keskin vuruş sesi ve yüksek dayanıklılık.",
     aciklama_en: "CS:GO-style serrated 3D M9 Bayonet tactical knife and heavy 3D machete with crisp slash sound effects."
   },
@@ -4304,6 +4396,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Yakın Dövüş & Ekipman",
     varyasyon: "3D Model • %40 Mermi Bloğu • Çınlama",
     varyasyon_en: "3D Model • 40% Bullet Block • Clang",
+    gorsel: "assets/ekran/silah_pan.jpg",
     aciklama: "İkonik 3D döküm demir tava! Vuruşta yüksek metal çınlama sesi çıkarır ve eldeyken gelen mermi hasarının %40'ını bloklar.",
     aciklama_en: "Iconic 3D cast-iron pan! Delivers a loud metallic CLANG on hit and blocks 40% of incoming gunfire damage when held."
   },
@@ -4313,6 +4406,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Yakın Dövüş & Ekipman",
     varyasyon: "3D Model • Güçlü Savurma",
     varyasyon_en: "3D Model • Heavy Knockback",
+    gorsel: "assets/ekran/silah_bat_crowbar.jpg",
     aciklama: "Düşmanları uzağa fırlatan 3D beyzbol sopası ve yüksek dayanıklılıklı kırmızı çelik 3D levye.",
     aciklama_en: "3D wooden baseball bat with heavy knockback and a durable red-steel 3D crowbar."
   },
@@ -4322,6 +4416,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Yakın Dövüş & Ekipman",
     varyasyon: "Sağ Tık Kullanım • Can & Hız",
     varyasyon_en: "Right-Click Use • Heal & Boost",
+    gorsel: "assets/ekran/silah_medkit.jpg",
     aciklama: "İlk Yardım Çantası anında +5 kalp iyileştirir; Enerji İçeceği 15 saniye Hız I + Yenilenme II verir.",
     aciklama_en: "Medkit instantly restores +5 hearts; Energy Drink grants 15 seconds of Speed I + Regeneration II."
   },
@@ -4333,6 +4428,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Zırh & Kask",
     varyasyon: "3D Giyilebilir • %25–%65 Kafa Koruması",
     varyasyon_en: "3D Wearable • 25%–65% Headshot Block",
+    gorsel: "assets/ekran/silahlar_melee_armor.jpg",
     aciklama: "Seviye 1 Taktik, Seviye 2 Askeri ve zırhlı vizörlü Seviye 3 Spetsnaz Kask! Kafadan vuruş mermi hasarını %65'e kadar azaltır.",
     aciklama_en: "Level 1 Tactical, Level 2 Military, and armored-visor Level 3 Spetsnaz Helmet reducing headshot damage by up to 65%."
   },
@@ -4342,6 +4438,7 @@ const SILAHLAR_LISTESI = [
     kategori: "Zırh & Kask",
     varyasyon: "3D Kolsuz Yelek • %20–%55 Mermi Koruması",
     varyasyon_en: "3D Sleeveless Vest • 20%–55% Bullet Block",
+    gorsel: "assets/ekran/silah_vests.jpg",
     aciklama: "Seviye 1 Polis, Seviye 2 Askeri ve Seviye 3 Ağır Zırh Yeleği! Kolsuz temiz 3D görünüm ve %55'e kadar gövde mermi koruması.",
     aciklama_en: "Level 1 Police, Level 2 Military, and Level 3 Heavy Ballistic Vest with clean sleeveless 3D look and up to 55% bullet damage reduction."
   }
@@ -5397,6 +5494,558 @@ function renderGolemPage() {
   const faqList = document.getElementById("golem-faq-list");
   if (faqList) {
     faqList.innerHTML = GOLEM_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+
+// ============================================================
+// SRYC - Güvenlik Eklentisi Sayfası Verileri ve Render
+// ============================================================
+const GUVENLIK_KATEGORILER = [
+  "Tümü",
+  "Lazer & Kamera",
+  "Banka & Kasa",
+  "Akıllı Geçiş",
+  "Taret & Alarm",
+  "Bariyer & Polis"
+];
+
+const GUVENLIK_KATEGORI_ADLARI = {
+  "Tümü": { tr: "Tümü", en: "All" },
+  "Lazer & Kamera": { tr: "Lazer & Kamera", en: "Lasers & CCTV" },
+  "Banka & Kasa": { tr: "Banka & Kasa", en: "Vault & Safe" },
+  "Akıllı Geçiş": { tr: "Akıllı Geçiş", en: "Access Control" },
+  "Taret & Alarm": { tr: "Taret & Alarm", en: "Turret & Alarm" },
+  "Bariyer & Polis": { tr: "Bariyer & Polis", en: "Barriers & Police" }
+};
+
+function guvenlikKatAdi(kat) {
+  const row = GUVENLIK_KATEGORI_ADLARI[kat];
+  if (!row) return kat;
+  return aktifDil === "en" ? row.en : row.tr;
+}
+
+const GUVENLIK_ONE_CIKANLAR = [
+  {
+    ad: "Kablolu Lazer Ağı & Canlı CCTV",
+    ad_en: "Wired Laser Grids & Live CCTV",
+    gorsel: "assets/ekran/guvenlik_lazer.jpg",
+    aciklama: "6 yöne yerleşen lazerler önüne blok çıkana kadar uzanır, elektrik kablosuyla düğmeye bağlanıp açılıp kapanır ve içinden geçene sürekli hasar verir.",
+    aciklama_en: "6-face lasers extend until hitting a solid block, connect to buttons with electric cables, and deal continuous damage to intruders."
+  },
+  {
+    ad: "3×3 Banka Kapısı & Şifreli Kasa",
+    ad_en: "3×3 Bank Vault Door & PIN Safe",
+    gorsel: "assets/ekran/guvenlik_banka.jpg",
+    aciklama: "4 haneli şifre girildiğinde ortadaki altın dümen 2 tur döner, sürgüler geri çekilir ve dev zırhlı kapak açılır. Yanına 27 slotlu şifreli kasa ekleyebilirsin!",
+    aciklama_en: "Enter the 4-digit PIN and watch the golden wheel spin twice, steel bolts retract, and the heavy armored vault swing open. Pair it with the 27-slot PIN safe!"
+  },
+  {
+    ad: "360° Taret, Oda Alarmı & Çakar",
+    ad_en: "360° Turret, Room Alarm & Strobe",
+    gorsel: "assets/ekran/guvenlik_taret.jpg",
+    aciklama: "Dost listesinde olmayan oyunculara ve düşman yaratıklara ateş eden otomatik taret, oda duvarlarını tarayan ihlal alarmı ve mavi-kırmızı polis çakarı!",
+    aciklama_en: "Auto-tracking 360° turret that skips whitelisted friends, wall-bounded room intrusion alarm, and flashing red-blue police strobe beacon!"
+  },
+  {
+    ad: "Bariyerler & 3D Polis Roleplay Seti",
+    ad_en: "Barriers & 3D Police Roleplay Gear",
+    gorsel: "assets/ekran/guvenlik_polis.jpg",
+    aciklama: "Yukarı açılan kollu bariyer, duba, varil, kasis, polis şeridi ve dikenli telin yanında gerçek 3D şok tabancası, kelepçe, 3D POLİS kalkanı ve giyilebilir üniforma!",
+    aciklama_en: "Lifting boom barrier, cone, drum, speed bump, police tape & barbed wire alongside a 3D taser, handcuffs, 3D riot shield, and wearable police uniform!"
+  }
+];
+
+const GUVENLIK_KATEGORI_GORSEL = {
+  "Lazer & Kamera": "assets/ekran/guvenlik_kamera.jpg",
+  "Banka & Kasa": "assets/ekran/guvenlik_kasa.jpg",
+  "Akıllı Geçiş": "assets/ekran/guvenlik_erisim.jpg",
+  "Taret & Alarm": "assets/ekran/guvenlik_taret.jpg",
+  "Bariyer & Polis": "assets/ekran/guvenlik_bariyer.jpg"
+};
+
+const GUVENLIK_LISTESI = [
+  {
+    ad: "Lazer Bloğu",
+    ad_en: "Laser Emitter",
+    kategori: "Lazer & Kamera",
+    varyasyon: "Yatay & Dikey • 64 Blok",
+    varyasyon_en: "Horizontal & Vertical • 64 Blocks",
+    gorsel: "assets/ekran/guvenlik_lazer.jpg",
+    aciklama: "İşaret feneri gibi önüne blok çıkana kadar 64 blok uzanan ışın fırlatır; kesişen lazerler 3D ızgara oluşturur ve geçene sürekli hasar verir.",
+    aciklama_en: "Fires a glowing beam up to 64 blocks until blocked; crossing beams merge into 3D grids and deal continuous damage."
+  },
+  {
+    ad: "Güvenlik Düğmesi",
+    ad_en: "Security Button",
+    kategori: "Lazer & Kamera",
+    varyasyon: "6 Yüz • Çoklu Bağlantı",
+    varyasyon_en: "6-Face • Multi-Link",
+    gorsel: "assets/ekran/guvenlik_lazer.jpg",
+    aciklama: "Elektrik kablosu ile lazer, alarm, çakar, diken ve taretlere bağlanarak tek tıkla hepsini açıp kapatmanı sağlar.",
+    aciklama_en: "Links via electric cable to lasers, alarms, strobes, spikes, and turrets so one press toggles them all."
+  },
+  {
+    ad: "Elektrik Kablosu",
+    ad_en: "Electric Cable",
+    kategori: "Lazer & Kamera",
+    varyasyon: "Bağlantı Aracı",
+    varyasyon_en: "Wiring Tool",
+    gorsel: "assets/ekran/guvenlik_lazer.jpg",
+    aciklama: "Düğme veya bilgisayarı cihazlara bağlamak/ayırmak için kullanılır; elde tutulduğunda mevcut bağlantıları parçacıkla gösterir.",
+    aciklama_en: "Connects or unlinks buttons and PCs to devices; holding it previews active connections with particles."
+  },
+  {
+    ad: "Güvenlik Kamerası (CCTV)",
+    ad_en: "Security Camera (CCTV)",
+    kategori: "Lazer & Kamera",
+    varyasyon: "Duvar • Tavan • Zemin",
+    varyasyon_en: "Wall • Ceiling • Floor",
+    gorsel: "assets/ekran/guvenlik_kamera.jpg",
+    aciklama: "Duvar, tavan veya zemine yerleşir; elektrik kablosuyla bilgisayara bağlanarak canlı olarak 360° etrafa bakmanı sağlar.",
+    aciklama_en: "Mounts on walls, ceilings, or floors and links to PC terminals so you can look around freely in 360°."
+  },
+  {
+    ad: "Güvenlik Bilgisayarı (PC)",
+    ad_en: "Security PC Terminal",
+    kategori: "Lazer & Kamera",
+    varyasyon: "Menü & Yeniden Adlandırma",
+    varyasyon_en: "Menu & Rename",
+    gorsel: "assets/ekran/guvenlik_kamera.jpg",
+    aciklama: "Bağlı tüm kameraları menüde listeler ve isimlendirmeni sağlar. İzlerken karakter hareket etmez; eğilerek bilgisayar başına dönersin.",
+    aciklama_en: "Lists and renames all linked cameras. Locks movement while viewing; sneak anytime to return right back to your desk."
+  },
+  {
+    ad: "3×3 Banka Kapısı",
+    ad_en: "3×3 Bank Vault Door",
+    kategori: "Banka & Kasa",
+    varyasyon: "4 Haneli PIN • Dönen Dümen",
+    varyasyon_en: "4-Digit PIN • Spinning Wheel",
+    gorsel: "assets/ekran/guvenlik_banka.jpg",
+    aciklama: "Kırılmaya ve patlamaya dayanıklı 3×3 zırhlı kasa kapısı! Şifre girildiğinde altın dümen döner, sürgüler çekilir ve kapak akıcı biçimde açılır.",
+    aciklama_en: "Break- and blast-resistant 3×3 armored vault door with 2-turn spinning golden wheel, retracting bolts, and smooth door swing."
+  },
+  {
+    ad: "Şifreli Kasa",
+    ad_en: "PIN Safe",
+    kategori: "Banka & Kasa",
+    varyasyon: "27 Slot • 4 Haneli Şifre",
+    varyasyon_en: "27 Slots • 4-Digit PIN",
+    gorsel: "assets/ekran/guvenlik_kasa.jpg",
+    aciklama: "Değerli eşyalarını saklayabileceğin 4 haneli şifre korumalı, patlamaya dayanıklı 27 slotluk kişisel çelik kasa.",
+    aciklama_en: "Blast-resistant 27-slot steel safe protected by a personal 4-digit PIN code."
+  },
+  {
+    ad: "Kartlı Sandık",
+    ad_en: "Keycard Chest",
+    kategori: "Banka & Kasa",
+    varyasyon: "27 Slot • Özel Kart",
+    varyasyon_en: "27 Slots • Unique Card",
+    gorsel: "assets/ekran/guvenlik_kasa.jpg",
+    aciklama: "Yerleştirildiğinde kendine özel benzersiz güvenlik kartı verir; yalnızca eşleşen kartla açılır ve yedek kart üretilebilir.",
+    aciklama_en: "Issues a unique matched keycard when placed; opens only with its own card and supports spare card printing."
+  },
+  {
+    ad: "Kartlı Kapı",
+    ad_en: "Keycard Door",
+    kategori: "Akıllı Geçiş",
+    varyasyon: "Kişiye Özel Kart",
+    varyasyon_en: "Unique Keycard",
+    gorsel: "assets/ekran/guvenlik_erisim.jpg",
+    aciklama: "Kapıyı yerleştirdiğinde özel kartını verir; doğru kartı okuttuğunda yeşil yanıp otomatik açılıp kapanır.",
+    aciklama_en: "Automatically issues its matched keycard on placement; flashes green and opens only when tapped with the right card."
+  },
+  {
+    ad: "Güvenlik Kartı",
+    ad_en: "Security Keycard",
+    kategori: "Akıllı Geçiş",
+    varyasyon: "Eşleşmiş RFID",
+    varyasyon_en: "Matched RFID",
+    gorsel: "assets/ekran/guvenlik_kasa.jpg",
+    aciklama: "Kartlı sandık, kartlı kapı ve döner turnike erişimi için benzersiz kimlik koduna sahip güvenlik kartı.",
+    aciklama_en: "Uniquely coded access card for keycard chests, doors, and RFID turnstiles."
+  },
+  {
+    ad: "Yüz Tanıma Kapısı",
+    ad_en: "Face Recognition Door",
+    kategori: "Akıllı Geçiş",
+    varyasyon: "Biyometrik • Dost Listesi",
+    varyasyon_en: "Biometric • Whitelist",
+    gorsel: "assets/ekran/guvenlik_erisim.jpg",
+    aciklama: "Yalnızca koyan kişi ve menüden izin verilen oyunculara açılan biyometrik güvenlik kapısı.",
+    aciklama_en: "Biometric door that unlocks solely for its owner and players approved inside the whitelist menu."
+  },
+  {
+    ad: "Döner Turnike",
+    ad_en: "RFID Turnstile",
+    kategori: "Akıllı Geçiş",
+    varyasyon: "Tek Kişilik Geçiş",
+    varyasyon_en: "Single-Person Entry",
+    gorsel: "assets/ekran/guvenlik_turnike.jpg",
+    aciklama: "Banka, karakol veya site girişleri için; kart okutulduğunda kolları dönüp tek kişilik geçiş verir ve ardından kilitlenir.",
+    aciklama_en: "Rotates open for one person after a valid keycard scan, then automatically re-locks."
+  },
+  {
+    ad: "Metal Dedektör Kapısı",
+    ad_en: "X-Ray Metal Detector Gate",
+    kategori: "Akıllı Geçiş",
+    varyasyon: "Kırmızı / Yeşil Uyarı",
+    varyasyon_en: "Red / Green Alert",
+    gorsel: "assets/ekran/guvenlik_turnike.jpg",
+    aciklama: "İçinden geçen kişinin üzerinde metal eşya veya silah varsa kırmızı yanıp öter, temizse yeşil yanar.",
+    aciklama_en: "Walk-through archway that flashes red and beeps on metal items or weapons, glowing green when clear."
+  },
+  {
+    ad: "Otomatik Güvenlik Tareti",
+    ad_en: "Auto Security Turret",
+    kategori: "Taret & Alarm",
+    varyasyon: "360° • Dost Koruması",
+    varyasyon_en: "360° • Whitelist Safe",
+    gorsel: "assets/ekran/guvenlik_taret.jpg",
+    aciklama: "Listede olmayan oyunculara ve düşman yaratıklara kilitlenip lazer/mermi atan 360° dönen taret; düğmeyle kapatılabilir.",
+    aciklama_en: "360° rotating turret targeting hostiles and non-whitelisted players; can be toggled off via cable and button."
+  },
+  {
+    ad: "Oda İhlal Alarmı",
+    ad_en: "Room Intrusion Alarm",
+    kategori: "Taret & Alarm",
+    varyasyon: "40×40 Duvar Algılama",
+    varyasyon_en: "40×40 Wall Scan",
+    gorsel: "assets/ekran/guvenlik_taret.jpg",
+    aciklama: "Bulunduğu odanın duvar sınırlarını otomatik algılar; içeri izinsiz biri girerse yüksek sesle alarm çalar.",
+    aciklama_en: "Automatically detects room walls up to 40×40 and triggers a loud siren whenever someone enters."
+  },
+  {
+    ad: "Polis Çakarı",
+    ad_en: "Police Strobe Beacon",
+    kategori: "Taret & Alarm",
+    varyasyon: "Mavi / Kırmızı",
+    varyasyon_en: "Red / Blue Flash",
+    gorsel: "assets/ekran/guvenlik_taret.jpg",
+    aciklama: "Mavi-kırmızı yanıp sönen ışıklı çakar bloğu; tek başına veya kablo ile düğmeye/alarma bağlanarak çalışır.",
+    aciklama_en: "Alternating red-blue flashing police strobe beacon; works standalone or wired to buttons and alarms."
+  },
+  {
+    ad: "Güvenlik Dikenleri",
+    ad_en: "Security Floor Spikes",
+    kategori: "Taret & Alarm",
+    varyasyon: "Açılır / Kapanır",
+    varyasyon_en: "Retractable",
+    gorsel: "assets/ekran/guvenlik_turnike.jpg",
+    aciklama: "Üzerinde durana magma bloğu gibi düzenli hasar verir; düğmeye bağlanarak zemine indirilebilir.",
+    aciklama_en: "Deals steady magma-like damage to anyone standing on them; button-retractable into the floor."
+  },
+  {
+    ad: "Dikenli Tel",
+    ad_en: "Barbed Wire",
+    kategori: "Taret & Alarm",
+    varyasyon: "Yavaşlatır & Hasar Verir",
+    varyasyon_en: "Slows & Damages",
+    gorsel: "assets/ekran/guvenlik_bariyer.jpg",
+    aciklama: "Çitlerin üstüne veya yere konur; içinden geçeni örümcek ağı gibi yavaşlatıp hasar verir.",
+    aciklama_en: "Mounts atop fences or ground; slows trespassers like cobwebs while dealing damage."
+  },
+  {
+    ad: "Kollu Bariyer",
+    ad_en: "Boom Barrier",
+    kategori: "Bariyer & Polis",
+    varyasyon: "Animasyonlu Geçiş",
+    varyasyon_en: "Animated Gate",
+    gorsel: "assets/ekran/guvenlik_bariyer.jpg",
+    aciklama: "Sağ tıklayarak veya düğmeyle kırmızı-beyaz kolu yukarı kaldırıp araçlara geçiş veren animasyonlu otopark bariyeri.",
+    aciklama_en: "Animated road gate that swings its striped arm upward on right-click or button press to let vehicles pass."
+  },
+  {
+    ad: "Duba, Varil & Kasis",
+    ad_en: "Cone, Drum & Speed Bump",
+    kategori: "Bariyer & Polis",
+    varyasyon: "Trafik Seti",
+    varyasyon_en: "Traffic Set",
+    gorsel: "assets/ekran/guvenlik_bariyer.jpg",
+    aciklama: "İki modlu turuncu duba/dikme bariyer, lambası açılıp kapanan varil bariyer ve alçak profilli yol kasisi.",
+    aciklama_en: "Two-mode traffic cone/bollard, lamp-toggleable road drum, and low-profile asphalt speed bump."
+  },
+  {
+    ad: "Polis Şeridi",
+    ad_en: "Police Crime Scene Tape",
+    kategori: "Bariyer & Polis",
+    varyasyon: "Sarı-Siyah Uyarı",
+    varyasyon_en: "Caution Barrier",
+    gorsel: "assets/ekran/guvenlik_bariyer.jpg",
+    aciklama: "Olay yeri veya inşaat çevresi için iki direk ya da duvar arasına çekilen sarı-siyah şerit.",
+    aciklama_en: "Yellow-and-black caution tape strung between posts or walls for crime scenes and RP checkpoints."
+  },
+  {
+    ad: "3D Şok Tabancası (Taser)",
+    ad_en: "3D Taser (Stun Gun)",
+    kategori: "Bariyer & Polis",
+    varyasyon: "4.5 sn Şok • Öldürmez",
+    varyasyon_en: "4.5s Stun • Non-Lethal",
+    gorsel: "assets/ekran/guvenlik_polis.jpg",
+    aciklama: "Özel 3D modeliyle hedefi öldürmeden 4.5 saniye elektrik efektiyle dondurup etkisiz hâle getirir.",
+    aciklama_en: "Custom 3D stun gun that freezes players or mobs in place with electric sparks for 4.5 seconds without killing them."
+  },
+  {
+    ad: "Kelepçe",
+    ad_en: "Handcuffs",
+    kategori: "Bariyer & Polis",
+    varyasyon: "Tutukla & Arkandan Yürüt",
+    varyasyon_en: "Restrain & Escort",
+    gorsel: "assets/ekran/guvenlik_polis.jpg",
+    aciklama: "Yakalanan oyuncu veya NPC'yi kelepçeleyip hareketini kısıtlamanı ve arkandan yürütmeni sağlar.",
+    aciklama_en: "Restrain captured players or NPCs and escort them behind you for police roleplay."
+  },
+  {
+    ad: "3D Polis Kalkanı",
+    ad_en: "3D Tactical Riot Shield",
+    kategori: "Bariyer & Polis",
+    varyasyon: "Vizörlü 3D • Bloklama",
+    varyasyon_en: "Visor 3D • Blocking",
+    gorsel: "assets/ekran/guvenlik_polis.jpg",
+    aciklama: "Şeffaf mavi vizörlü ve POLİS plakalı 3D kalkan; ana elde ve ikinci elde eğilerek bloklama pozisyonuna geçer.",
+    aciklama_en: "3D armored riot shield with transparent visor and POLİS plate; supports crouch-blocking in either hand."
+  },
+  {
+    ad: "El Tipi Metal Dedektör",
+    ad_en: "Handheld Metal Detector",
+    kategori: "Bariyer & Polis",
+    varyasyon: "3×3 Alan Taraması",
+    varyasyon_en: "3×3 Scan Radius",
+    gorsel: "assets/ekran/guvenlik_turnike.jpg",
+    aciklama: "Elinde tuttuğunda çevrendeki 3×3 alanda metal blok veya eşya varsa sesli uyarı verir.",
+    aciklama_en: "Pulses and beeps whenever metal blocks or items are detected within a 3×3 area around you."
+  },
+  {
+    ad: "Polis Üniforma Seti",
+    ad_en: "Police Uniform Armor Set",
+    kategori: "Bariyer & Polis",
+    varyasyon: "Şapka • Yelek • Pantolon • Bot",
+    varyasyon_en: "Cap • Vest • Pants • Boots",
+    gorsel: "assets/ekran/guvenlik_polis.jpg",
+    aciklama: "Gerçek 3D giyilebilir 4 parçalı polis zırh seti: Polis Şapkası, Taktik Yelek, Pantolon ve Bot!",
+    aciklama_en: "Wearable 4-piece 3D police uniform armor set including Cap, Tactical Vest, Pants, and Boots!"
+  }
+];
+
+const GUVENLIK_SURUM_NOTLARI = [
+  {
+    surum: `v${GUVENLIK_SURUM}`,
+    tarih: "Aralık 2026 — Mega Güvenlik & Roleplay Sürümü",
+    tarih_en: "December 2026 — Mega Security & Roleplay Release",
+    maddeler: [
+      "Lazer & Elektrik sistemi: 6 yönlü yatay/dikey lazer ızgarası, sürekli hasar ve düğme/elektrik kablosu bağlantı altyapısı.",
+      "CCTV Kamera & Güvenlik Bilgisayarı: Menüden kamera seçip yeniden adlandırma, 360° serbest bakış ve eğilerek geri dönme.",
+      "3×3 Banka Kapısı & Şifreli Kasa: Dönen altın dümen, sürgü animasyonu, 4 haneli PIN ve patlamaya dayanıklı 27 slotlu depo.",
+      "Kartlı Sandık/Kapı, Yüz Tanıma Kapısı, Döner Turnike ve kırmızı/yeşil X-Ray Metal Dedektör Kapısı eklendi.",
+      "360° Otomatik Taret (dost listeli), 40×40 oda ihlal alarmı, mavi-kırmızı çakar, güvenlik dikenleri ve dikenli tel eklendi.",
+      "Kollu bariyer, duba, varil, kasis, polis şeridi ve 3D polis seti (3D Şok Tabancası, Kelepçe, 3D Polis Kalkanı, 4 parça üniforma) eklendi."
+    ],
+    maddeler_en: [
+      "Lasers & Wiring: 6-face horizontal/vertical laser grids with continuous damage and button/cable control.",
+      "CCTV Cameras & PC Terminal: Camera menu with rename, 360° seated freelook, and sneak-to-return.",
+      "3×3 Bank Vault Door & PIN Safe: Spinning golden wheel, retracting bolts, 4-digit PIN, and blast-resistant 27-slot safe.",
+      "Added Keycard Chest/Door, Face Recognition Door, RFID Turnstile, and red/green X-Ray Metal Detector Archway.",
+      "Added 360° Auto Turret (whitelist-safe), 40×40 room intrusion alarm, red-blue strobe beacon, floor spikes, and barbed wire.",
+      "Added boom barrier, cone, drum, speed bump, police tape, and full 3D police kit (3D Taser, Handcuffs, 3D Riot Shield & 4-piece uniform)."
+    ]
+  }
+];
+
+const GUVENLIK_SSS = [
+  {
+    soru: "Deneysel (Experiments) ayarlarını açmam gerekiyor mu?",
+    soru_en: "Do I need to enable Experimental toggles?",
+    cevap: "Hayır! Eklenti <code>@minecraft/server 2.11.0</code> ve <code>@minecraft/server-ui 2.0.0</code> ile standart olarak çalışır; yalnızca Davranış Paketini etkinleştirmen yeterlidir.",
+    cevap_en: "No! It runs on standard <code>@minecraft/server 2.11.0</code> and <code>@minecraft/server-ui 2.0.0</code>; just activate the Behavior Pack."
+  },
+  {
+    soru: "Otomatik taret bana veya arkadaşlarıma ateş eder mi?",
+    soru_en: "Will the auto turret shoot me or my friends?",
+    cevap: "Hayır! Taret kendi sahibini ve yüz tanıma/dost listesinden eklediğin oyuncuları asla hedef almaz; yalnızca yabancı oyunculara ve düşman yaratıklara ateş eder.",
+    cevap_en: "No! The turret never targets its owner or players added to its whitelist; it only engages intruders and hostile mobs."
+  },
+  {
+    soru: "Bilgisayardan kamera izlerken nasıl geri dönerim?",
+    soru_en: "How do I return to my PC while viewing a camera?",
+    cevap: "Kameradan izlerken karakterin hareket etmez, fare/dokunmatik ile 360° etrafa bakabilirsin. Eğilme (Sneak) tuşuna bastığında anında bilgisayar başına geri ışınlanırsın.",
+    cevap_en: "Your character stays locked while looking around in 360°. Press Sneak anytime to teleport instantly back to the PC terminal."
+  },
+  {
+    soru: "Banka kapısı veya kasanın şifresini unutursam ne olur?",
+    soru_en: "What if I forget the vault door or safe PIN?",
+    cevap: "Kapı/kasa sahibi olarak yönetim menüsünden şifreyi değiştirebilir veya erişimi sıfırlayabilirsin. Yabancı oyuncular şifreyi bilmeden kıramaz ve patlatamaz.",
+    cevap_en: "As the owner you can manage or update the PIN from the control menu, while intruders cannot break or blast it open."
+  }
+];
+
+let guvenlikAktifKategori = "Tümü";
+let guvenlikArama = "";
+let guvenlikDownloadBound = false;
+
+function setupGuvenlikSearch() {
+  const input = document.getElementById("guvenlik-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    guvenlikArama = input.value.trim().toLowerCase();
+    renderGuvenlikItems();
+  });
+}
+
+function renderGuvenlikCategoryFilters() {
+  const wrap = document.getElementById("guvenlik-category-filters");
+  if (!wrap) return;
+  wrap.innerHTML = GUVENLIK_KATEGORILER.map((kat) => {
+    const active = kat === guvenlikAktifKategori;
+    const count = kat === "Tümü"
+      ? GUVENLIK_LISTESI.length
+      : GUVENLIK_LISTESI.filter((i) => i.kategori === kat).length;
+    return `
+      <button type="button" class="filter-btn${active ? " active" : ""}" data-kat="${kat}" role="tab" aria-selected="${active}">
+        <span>${guvenlikKatAdi(kat)}</span>
+        <span class="filter-count">${count}</span>
+      </button>
+    `;
+  }).join("");
+
+  wrap.querySelectorAll(".filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      guvenlikAktifKategori = btn.dataset.kat;
+      renderGuvenlikCategoryFilters();
+      renderGuvenlikItems();
+    });
+  });
+}
+
+function renderGuvenlikItems() {
+  const grid = document.getElementById("guvenlik-items-grid");
+  const empty = document.getElementById("guvenlik-items-empty");
+  const countBadge = document.getElementById("guvenlik-count-badge");
+  if (!grid) return;
+
+  const filtered = GUVENLIK_LISTESI.filter((item) => {
+    const katMatch = guvenlikAktifKategori === "Tümü" || item.kategori === guvenlikAktifKategori;
+    if (!katMatch) return false;
+    if (!guvenlikArama) return true;
+    const hay = `${item.ad} ${item.ad_en} ${item.aciklama} ${item.aciklama_en} ${item.varyasyon} ${item.varyasyon_en} ${item.kategori}`.toLowerCase();
+    return hay.includes(guvenlikArama);
+  });
+
+  if (countBadge) countBadge.textContent = t("guvenlik_badge_all")(filtered.length);
+  if (empty) empty.hidden = filtered.length > 0;
+
+  grid.innerHTML = filtered.map((b) => {
+    const ad = pickLang(b, "ad");
+    const kat = guvenlikKatAdi(b.kategori);
+    const varyasyon = pickLang(b, "varyasyon");
+    const aciklama = pickLang(b, "aciklama");
+    const imgSrc = b.gorsel || GUVENLIK_KATEGORI_GORSEL[b.kategori] || "assets/ekran/banner_guvenlik.jpg";
+    return `
+      <article class="item-card">
+        <div class="item-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
+        <div class="item-body">
+          <div class="item-meta-row">
+            <span class="item-cat-label">${kat}</span>
+            ${varyasyon ? `<span class="item-var-label">${varyasyon}</span>` : ""}
+          </div>
+          <h3>${ad}</h3>
+          <p>${aciklama}</p>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderGuvenlikPage() {
+  const btn = document.getElementById("guvenlik-download-btn");
+  const btnText = document.getElementById("guvenlik-download-btn-text");
+  const zipBtn = document.getElementById("guvenlik-download-zip-btn");
+  const zipBtnText = document.getElementById("guvenlik-download-zip-btn-text");
+  const metaVersion = document.getElementById("guvenlik-meta-version");
+  const metaSize = document.getElementById("guvenlik-meta-size");
+  const metaGame = document.getElementById("guvenlik-meta-game");
+  const heroBadge = document.getElementById("guvenlik-hero-badge");
+  const note = document.getElementById("guvenlik-download-note");
+
+  if (btn) {
+    btn.setAttribute("href", GUVENLIK_INDIRME_YOLU);
+    btn.setAttribute("download", GUVENLIK_INDIRME_DOSYA_ADI);
+  }
+  if (zipBtn) {
+    zipBtn.setAttribute("href", GUVENLIK_INDIRME_ZIP_YOLU);
+    zipBtn.setAttribute("download", GUVENLIK_INDIRME_ZIP_ADI);
+  }
+  if (!guvenlikDownloadBound) {
+    guvenlikDownloadBound = true;
+    if (btn) btn.addEventListener("click", () => { if (note) note.textContent = t("guvenlik_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("guvenlik_downloading_zip"); });
+  }
+  if (btnText) btnText.textContent = t("guvenlik_btn_download");
+  if (zipBtnText) zipBtnText.textContent = t("guvenlik_btn_download_zip");
+  if (metaVersion) metaVersion.textContent = `v${GUVENLIK_SURUM}`;
+  if (metaSize) metaSize.textContent = GUVENLIK_DOSYA_BOYUTU;
+  if (metaGame) metaGame.textContent = OYUN_SURUMU;
+  if (heroBadge) heroBadge.textContent = t("guvenlik_hero_badge");
+
+  const featGrid = document.getElementById("guvenlik-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = GUVENLIK_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      const imgSrc = item.gorsel || "assets/ekran/banner_guvenlik.jpg";
+      return `
+        <article class="featured-card">
+          <div class="featured-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  renderGuvenlikCategoryFilters();
+  renderGuvenlikItems();
+
+  const chList = document.getElementById("guvenlik-changelog-list");
+  if (chList) {
+    chList.innerHTML = GUVENLIK_SURUM_NOTLARI.map((kayit) => {
+      const tarih = pickLang(kayit, "tarih");
+      const maddeler = pickLang(kayit, "maddeler");
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${kayit.surum}</span>
+            <span class="changelog-date">${tarih}</span>
+          </div>
+          <ul class="changelog-items">
+            ${maddeler.map((m) => `<li>${m}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("guvenlik-faq-list");
+  if (faqList) {
+    faqList.innerHTML = GUVENLIK_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>
