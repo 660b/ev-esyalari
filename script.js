@@ -91,8 +91,24 @@ const UI_TEXT = {
     title_home: "SRYC — Minecraft Bedrock Eklentileri",
     title_ev: "Ev Eşyaları Add-On — SRYC",
     nav_addons: "Eklentiler",
+    nav_textures: "Textureler",
+    nav_maps: "Haritalar",
     nav_about: "Hakkında",
+    nav_search: "Ara",
+    nav_search_ph: "Eklenti, texture veya harita ara...",
+    nav_search_empty: "Aramanızla eşleşen içerik bulunamadı.",
+    nav_all_show: "← Tümünü Göster",
+    section_all_heading: "Tüm İçerikler",
+    section_addons_heading: "Eklentiler",
+    section_textures_heading: "Textureler",
+    section_maps_heading: "Haritalar",
+    cat_eklenti: "Eklenti",
+    cat_texture: "Texture",
+    cat_harita: "Harita",
+    maps_soon_title: "Yeni SRYC Haritaları",
+    maps_soon_desc: "Minecraft Bedrock için özel macera, survival ve şehir haritaları çok yakında burada yayınlanacak.",
     nav_back: "← Eklentiler",
+    nav_back_textures: "← Textureler",
     nav_video: "Video",
     nav_featured: "Öne Çıkanlar",
     nav_gallery: "Galeri",
@@ -109,7 +125,7 @@ const UI_TEXT = {
     home_cta_about: "SRYC Hakkında",
     addons_heading: "Eklentiler",
     addons_sub: "İncelemek ve indirmek istediğin eklenti kartına tıkla.",
-    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC, Silahlar, Survival+, Golemler, Güvenlik, Hayvanlar, Texture)",
+    search_addon_ph: "Eklenti, texture veya harita ara... (ör. Boss, Vehicles, Shader)",
     addons_empty: "Aramanıza uygun eklenti bulunamadı.",
     addons_live_badge: (n) => `${n} Yayında`,
     addon_open_cta: "Eklenti Sayfasına Git & İndir →",
@@ -385,8 +401,24 @@ const UI_TEXT = {
     title_home: "SRYC — Minecraft Bedrock Add-Ons",
     title_ev: "Home Furniture Add-On — SRYC",
     nav_addons: "Add-Ons",
+    nav_textures: "Textures",
+    nav_maps: "Maps",
     nav_about: "About",
+    nav_search: "Search",
+    nav_search_ph: "Search add-ons, textures, or maps...",
+    nav_search_empty: "No matching content found.",
+    nav_all_show: "← Show All",
+    section_all_heading: "All Content",
+    section_addons_heading: "Add-Ons",
+    section_textures_heading: "Textures",
+    section_maps_heading: "Maps",
+    cat_eklenti: "Add-On",
+    cat_texture: "Texture",
+    cat_harita: "Map",
+    maps_soon_title: "New SRYC Maps",
+    maps_soon_desc: "Custom adventure, survival, and city maps for Minecraft Bedrock will be published here soon.",
     nav_back: "← Add-Ons",
+    nav_back_textures: "← Textures",
     nav_video: "Video",
     nav_featured: "Highlights",
     nav_gallery: "Gallery",
@@ -403,7 +435,7 @@ const UI_TEXT = {
     home_cta_about: "About SRYC",
     addons_heading: "Add-Ons",
     addons_sub: "Click any add-on card to open its page and download.",
-    search_addon_ph: "Search add-ons... (e.g. Home Furniture, Boss, Vehicles, NPC, Security, Animals, Texture)",
+    search_addon_ph: "Search add-ons, textures, or maps... (e.g. Boss, Vehicles, Shader)",
     addons_empty: "No add-ons matched your search.",
     addons_live_badge: (n) => `${n} Live`,
     addon_open_cta: "Open Add-On Page & Download →",
@@ -703,6 +735,7 @@ const EKLENTILER = [
   {
     ad: "Ev Eşyaları",
     ad_en: "Home Furniture",
+    tur: "eklenti",
     sayfa: "ev-esyalari.html",
     surum: `v${SURUM}`,
     surum_en: `v${SURUM}`,
@@ -718,6 +751,7 @@ const EKLENTILER = [
   {
     ad: "Boss",
     ad_en: "Boss",
+    tur: "eklenti",
     sayfa: "boss.html",
     surum: `v${BOSS_SURUM}`,
     surum_en: `v${BOSS_SURUM}`,
@@ -733,6 +767,7 @@ const EKLENTILER = [
   {
     ad: "Vehicles",
     ad_en: "Vehicles",
+    tur: "eklenti",
     sayfa: "vehicles.html",
     surum: `v${VEHICLES_SURUM}`,
     surum_en: `v${VEHICLES_SURUM}`,
@@ -748,6 +783,7 @@ const EKLENTILER = [
   {
     ad: "NPC",
     ad_en: "NPC",
+    tur: "eklenti",
     sayfa: "npc.html",
     surum: `v${NPC_SURUM}`,
     surum_en: `v${NPC_SURUM}`,
@@ -763,6 +799,7 @@ const EKLENTILER = [
   {
     ad: "Silahlar",
     ad_en: "Weapons",
+    tur: "eklenti",
     sayfa: "silahlar.html",
     surum: `v${SILAHLAR_SURUM}`,
     surum_en: `v${SILAHLAR_SURUM}`,
@@ -778,6 +815,7 @@ const EKLENTILER = [
   {
     ad: "Survival+",
     ad_en: "Survival+",
+    tur: "eklenti",
     sayfa: "survival-plus.html",
     surum: `v${SPLUS_SURUM}`,
     surum_en: `v${SPLUS_SURUM}`,
@@ -793,6 +831,7 @@ const EKLENTILER = [
   {
     ad: "Madenci Golemler",
     ad_en: "Miner Golems",
+    tur: "eklenti",
     sayfa: "golemler.html",
     surum: `v${GOLEM_SURUM}`,
     surum_en: `v${GOLEM_SURUM}`,
@@ -808,6 +847,7 @@ const EKLENTILER = [
   {
     ad: "Güvenlik Eklentisi",
     ad_en: "Security Add-On",
+    tur: "eklenti",
     sayfa: "guvenlik.html",
     surum: `v${GUVENLIK_SURUM}`,
     surum_en: `v${GUVENLIK_SURUM}`,
@@ -823,6 +863,7 @@ const EKLENTILER = [
   {
     ad: "Hayvanlar Modu",
     ad_en: "Animals Mod",
+    tur: "eklenti",
     sayfa: "hayvanlar.html",
     surum: `v${HAYVANLAR_SURUM}`,
     surum_en: `v${HAYVANLAR_SURUM}`,
@@ -838,6 +879,7 @@ const EKLENTILER = [
   {
     ad: "SRYC Shader (Texture)",
     ad_en: "SRYC Shader (Texture)",
+    tur: "texture",
     sayfa: "texture.html",
     surum: `v${TEXTURE_SURUM}`,
     surum_en: `v${TEXTURE_SURUM}`,
@@ -851,8 +893,25 @@ const EKLENTILER = [
     ikon: "ev_esyalari"
   },
   {
+    ad: "Yeni SRYC Haritaları",
+    ad_en: "New SRYC Maps",
+    tur: "harita",
+    sayfa: "",
+    surum: "Yakında",
+    surum_en: "Soon",
+    oyunSurumu: "Minecraft Bedrock",
+    etiket: "Geliştirme Aşamasında",
+    etiket_en: "In Development",
+    durum: "yakinda",
+    aciklama: "Minecraft Bedrock için özel macera, survival ve şehir haritaları çok yakında burada yayınlanacak.",
+    aciklama_en: "Custom adventure, survival, and city maps for Minecraft Bedrock will be published here soon.",
+    gorsel: "",
+    ikon: "yakinda"
+  },
+  {
     ad: "Yeni SRYC Eklentileri",
     ad_en: "New SRYC Add-Ons",
+    tur: "eklenti",
     sayfa: "",
     surum: "Yakında",
     surum_en: "Soon",
@@ -2311,9 +2370,187 @@ function getPlaceholderSvg(tip) {
 }
 
 // ============================================================
-// SRYC Ana Sayfa (Eklentiler Listesi)
+// SRYC Ana Sayfa (Eklentiler, Textureler & Haritalar)
 // ============================================================
 let eklentiArama = "";
+let aktifTur = "tumu"; // "tumu" | "eklenti" | "texture" | "harita"
+
+function getNavActiveCategory() {
+  const page = document.body?.dataset?.page;
+  if (page === "home") return aktifTur;
+  if (page === "texture") return "texture";
+  return "eklenti";
+}
+
+function updateNavActiveState() {
+  const activeCat = getNavActiveCategory();
+  document.querySelectorAll(".nav-links [data-nav-cat]").forEach((el) => {
+    const isMatch = el.dataset.navCat === activeCat;
+    el.classList.toggle("active", isMatch);
+    if (isMatch) el.setAttribute("aria-current", "page");
+    else el.removeAttribute("aria-current");
+  });
+}
+
+function syncNavSearchPlaceholder() {
+  const navInput = document.getElementById("nav-search-input");
+  if (navInput) navInput.placeholder = t("nav_search_ph");
+  const navBtn = document.getElementById("nav-search-toggle");
+  if (navBtn) navBtn.setAttribute("aria-label", t("nav_search"));
+}
+
+function renderNavSearchResults(rawQuery) {
+  const resultsEl = document.getElementById("nav-search-results");
+  if (!resultsEl) return;
+  const page = document.body?.dataset?.page;
+  const q = rawQuery.trim().toLocaleLowerCase(aktifDil === "en" ? "en-US" : "tr-TR");
+  if (page === "home" || !q) {
+    resultsEl.innerHTML = "";
+    resultsEl.hidden = true;
+    return;
+  }
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const matches = EKLENTILER.filter((e) => e.durum === "yayinda" && e.sayfa).filter((e) => {
+    const hay = `${e.ad} ${e.ad_en || ""} ${e.tur || ""} ${e.etiket} ${e.etiket_en || ""} ${e.aciklama} ${e.aciklama_en || ""}`.toLocaleLowerCase(locale);
+    return hay.includes(q);
+  });
+
+  if (matches.length === 0) {
+    resultsEl.innerHTML = `<p class="nav-search-empty">${t("nav_search_empty")}</p>`;
+    resultsEl.hidden = false;
+    return;
+  }
+
+  resultsEl.innerHTML = matches.map((item) => {
+    const ad = pickLang(item, "ad");
+    const catLabel = t(`cat_${item.tur || "eklenti"}`);
+    const thumb = item.gorsel ? `<img class="nav-search-thumb" src="${item.gorsel}" alt="${ad}" loading="lazy" />` : "";
+    return `
+      <a class="nav-search-item" href="${item.sayfa}">
+        ${thumb}
+        <div class="nav-search-meta">
+          <span class="nav-search-title">${ad}</span>
+          <span class="nav-search-sub">${catLabel} • ${pickLang(item, "surum")}</span>
+        </div>
+      </a>
+    `;
+  }).join("");
+  resultsEl.hidden = false;
+}
+
+function setupGlobalNav() {
+  const page = document.body?.dataset?.page;
+  const toggleBtn = document.getElementById("nav-search-toggle");
+  const panel = document.getElementById("nav-search-panel");
+  const input = document.getElementById("nav-search-input");
+  const closeBtn = document.getElementById("nav-search-close");
+  const form = document.getElementById("nav-search-form");
+
+  if (page === "home") {
+    const params = new URLSearchParams(window.location.search);
+    const kat = params.get("kategori");
+    if (kat === "eklenti" || kat === "texture" || kat === "harita") {
+      aktifTur = kat;
+    }
+    const qParam = params.get("q");
+    if (qParam) {
+      eklentiArama = qParam;
+      const addonInput = document.getElementById("addon-search");
+      if (addonInput) addonInput.value = qParam;
+      if (input) input.value = qParam;
+    }
+
+    document.querySelectorAll(".nav-links [data-nav-cat]").forEach((link) => {
+      link.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        const cat = link.dataset.navCat;
+        aktifTur = cat;
+        const url = new URL(window.location.href);
+        url.searchParams.set("kategori", cat);
+        url.hash = "eklentiler";
+        window.history.replaceState({}, "", url.toString());
+        renderAddons();
+        updateNavActiveState();
+        document.getElementById("eklentiler")?.scrollIntoView({ behavior: "smooth" });
+      });
+    });
+
+    const resetBtn = document.getElementById("addons-reset-btn");
+    if (resetBtn) {
+      resetBtn.addEventListener("click", () => {
+        aktifTur = "tumu";
+        const url = new URL(window.location.href);
+        url.searchParams.delete("kategori");
+        window.history.replaceState({}, "", url.toString());
+        renderAddons();
+        updateNavActiveState();
+      });
+    }
+  }
+
+  const openSearch = () => {
+    if (!panel || !toggleBtn) return;
+    panel.hidden = false;
+    toggleBtn.setAttribute("aria-expanded", "true");
+    if (input) {
+      input.focus();
+      input.select();
+    }
+  };
+
+  const closeSearch = () => {
+    if (!panel || !toggleBtn) return;
+    panel.hidden = true;
+    toggleBtn.setAttribute("aria-expanded", "false");
+    const resultsEl = document.getElementById("nav-search-results");
+    if (resultsEl) resultsEl.hidden = true;
+  };
+
+  if (toggleBtn && panel) {
+    toggleBtn.addEventListener("click", () => {
+      if (panel.hidden) openSearch();
+      else closeSearch();
+    });
+  }
+  if (closeBtn) closeBtn.addEventListener("click", closeSearch);
+
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape" && panel && !panel.hidden) closeSearch();
+  });
+
+  if (input) {
+    input.addEventListener("input", () => {
+      const val = input.value;
+      if (page === "home") {
+        eklentiArama = val;
+        const addonInput = document.getElementById("addon-search");
+        if (addonInput && addonInput.value !== val) addonInput.value = val;
+        if (val.trim() && aktifTur !== "tumu") aktifTur = "tumu";
+        renderAddons();
+        updateNavActiveState();
+      } else {
+        renderNavSearchResults(val);
+      }
+    });
+  }
+
+  if (form) {
+    form.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const val = input ? input.value.trim() : "";
+      if (page === "home") {
+        eklentiArama = val;
+        aktifTur = "tumu";
+        renderAddons();
+        updateNavActiveState();
+        document.getElementById("eklentiler")?.scrollIntoView({ behavior: "smooth" });
+      } else if (val) {
+        window.location.href = `index.html?q=${encodeURIComponent(val)}#eklentiler`;
+      }
+    });
+  }
+}
 
 function pickLang(obj, field) {
   if (aktifDil === "en" && obj[`${field}_en`] !== undefined) return obj[`${field}_en`];
@@ -2353,6 +2590,8 @@ function applyStaticTranslations() {
   document.querySelectorAll(".lang-toggle .lang-opt").forEach((el) => {
     el.classList.toggle("active", el.dataset.lang === aktifDil);
   });
+  syncNavSearchPlaceholder();
+  updateNavActiveState();
 }
 
 function setupLanguageToggle() {
@@ -2369,19 +2608,37 @@ function renderAddons() {
   const grid = document.getElementById("addons-grid");
   const empty = document.getElementById("addons-empty");
   const badge = document.getElementById("addons-count-badge");
+  const headingEl = document.getElementById("addons-heading-text");
+  const resetBtn = document.getElementById("addons-reset-btn");
   if (!grid) return;
+
+  const headingKey =
+    aktifTur === "eklenti" ? "section_addons_heading" :
+    aktifTur === "texture" ? "section_textures_heading" :
+    aktifTur === "harita" ? "section_maps_heading" :
+    "section_all_heading";
+  if (headingEl) headingEl.textContent = t(headingKey);
+  if (resetBtn) {
+    resetBtn.hidden = aktifTur === "tumu";
+    resetBtn.textContent = t("nav_all_show");
+  }
 
   const locale = aktifDil === "en" ? "en-US" : "tr-TR";
   const q = eklentiArama.trim().toLocaleLowerCase(locale);
   const filtered = EKLENTILER.filter((e) => {
+    if (aktifTur === "tumu") {
+      if (e.tur === "harita" && e.durum === "yakinda" && !q) return false;
+    } else if (e.tur !== aktifTur) {
+      return false;
+    }
     if (!q) return true;
-    const hay = `${e.ad} ${e.ad_en || ""} ${e.surum} ${e.oyunSurumu} ${e.etiket} ${e.etiket_en || ""} ${e.aciklama} ${e.aciklama_en || ""}`.toLocaleLowerCase(locale);
+    const hay = `${e.ad} ${e.ad_en || ""} ${e.tur || ""} ${e.surum} ${e.oyunSurumu} ${e.etiket} ${e.etiket_en || ""} ${e.aciklama} ${e.aciklama_en || ""}`.toLocaleLowerCase(locale);
     return hay.includes(q);
   });
 
-  const activeCount = EKLENTILER.filter((e) => e.durum === "yayinda").length;
+  const activeCount = EKLENTILER.filter((e) => e.durum === "yayinda" && (aktifTur === "tumu" || e.tur === aktifTur)).length;
   if (badge) {
-    badge.textContent = t("addons_live_badge")(activeCount);
+    badge.textContent = activeCount > 0 ? t("addons_live_badge")(activeCount) : (aktifDil === "en" ? "Soon" : "Yakında");
   }
 
   if (filtered.length === 0) {
@@ -2445,6 +2702,12 @@ function setupAddonSearch() {
   if (!input) return;
   input.addEventListener("input", () => {
     eklentiArama = input.value;
+    const navInput = document.getElementById("nav-search-input");
+    if (navInput && navInput.value !== input.value) navInput.value = input.value;
+    if (input.value.trim() && aktifTur !== "tumu") {
+      aktifTur = "tumu";
+      updateNavActiveState();
+    }
     renderAddons();
   });
 }
@@ -3203,6 +3466,7 @@ function renderBossPage() {
 
 document.addEventListener("DOMContentLoaded", () => {
   setupLanguageToggle();
+  setupGlobalNav();
   const page = document.body?.dataset?.page;
   if (page === "home") {
     setupAddonSearch();

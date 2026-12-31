@@ -32,29 +32,48 @@
 <body data-page="home">
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="brand" aria-label="SRYC">
-        <span class="brand-cube" aria-hidden="true"></span>
+      <a href="index.html" class="brand" aria-label="SRYC Ana Sayfa">
+        <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="5" fill="#1e1915" stroke="#4a4136" stroke-width="1"/>
+          <polygon points="12,4 19,8 12,12 5,8" fill="#e06d3b"/>
+          <polygon points="5,8 12,12 12,20 5,16" fill="#9c4824"/>
+          <polygon points="19,8 12,12 12,20 19,16" fill="#d4a853"/>
+        </svg>
         <span class="brand-name">SRYC</span>
       </a>
       <nav class="nav-links" aria-label="Ana Menü">
-        <a href="#eklentiler" data-i18n="nav_addons">Eklentiler</a>
+        <a href="index.html?kategori=eklenti#eklentiler" data-nav-cat="eklenti" data-i18n="nav_addons">Eklentiler</a>
+        <a href="index.html?kategori=texture#eklentiler" data-nav-cat="texture" data-i18n="nav_textures">Textureler</a>
+        <a href="index.html?kategori=harita#eklentiler" data-nav-cat="harita" data-i18n="nav_maps">Haritalar</a>
         <a href="#hakkinda" data-i18n="nav_about">Hakkında</a>
-        <a href="ev-esyalari.html" class="nav-cta" data-i18n="addon_evesyalari_name">Ev Eşyaları</a>
-        <a href="boss.html" class="nav-cta" data-i18n="addon_boss_name">Boss</a>
-        <a href="vehicles.html" class="nav-cta" data-i18n="addon_vehicles_name">Vehicles</a>
-        <a href="npc.html" class="nav-cta" data-i18n="addon_npc_name">NPC</a>
-        <a href="silahlar.html" class="nav-cta" data-i18n="addon_silahlar_name">Silahlar</a>
-        <a href="survival-plus.html" class="nav-cta" data-i18n="addon_splus_name">Survival+</a>
-        <a href="golemler.html" class="nav-cta" data-i18n="addon_golem_name">Golemler</a>
-        <a href="guvenlik.html" class="nav-cta" data-i18n="addon_guvenlik_name">Güvenlik</a>
-        <a href="hayvanlar.html" class="nav-cta" data-i18n="addon_hayvanlar_name">Hayvanlar</a>
-        <a href="texture.html" class="nav-cta" data-i18n="addon_texture_name">Texture</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="nav-search-toggle" class="nav-search-btn" aria-expanded="false" aria-controls="nav-search-panel" aria-label="Ara">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <span data-i18n="nav_search">Ara</span>
+        </button>
         <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Dil değiştir / Switch language">
           <span class="lang-opt" data-lang="tr">TR</span>
           <span class="lang-sep">|</span>
           <span class="lang-opt" data-lang="en">EN</span>
         </button>
-      </nav>
+      </div>
+    </div>
+    <div id="nav-search-panel" class="nav-search-panel" hidden>
+      <div class="container nav-search-panel-inner">
+        <form id="nav-search-form" class="nav-search-form" role="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Eklenti, texture veya harita ara..." autocomplete="off" />
+          <button type="button" id="nav-search-close" class="nav-search-close" aria-label="Kapat">×</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" hidden></div>
+      </div>
     </div>
   </header>
 
@@ -78,7 +97,7 @@
     <section class="section section-alt" id="eklentiler">
       <div class="container">
         <div class="section-head">
-          <h2><span data-i18n="addons_heading">Eklentiler</span> <span id="addons-count-badge" class="count-badge"></span></h2>
+          <h2><span id="addons-heading-text" data-i18n="section_all_heading">Tüm İçerikler</span> <span id="addons-count-badge" class="count-badge"></span> <button type="button" id="addons-reset-btn" class="section-reset-link" hidden>← Tümünü Göster</button></h2>
           <p data-i18n="addons_sub">İncelemek ve indirmek istediğin eklenti kartına tıkla.</p>
         </div>
 
@@ -89,7 +108,7 @@
               type="search"
               id="addon-search"
               class="search-input"
-              placeholder="Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC, Silahlar, Survival+, Golemler, Güvenlik, Hayvanlar, Texture)"
+              placeholder="Eklenti, texture veya harita ara... (ör. Boss, Vehicles, Shader)"
               autocomplete="off"
             />
           </div>

@@ -33,27 +33,62 @@
 <body data-page="guvenlik">
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="brand" aria-label="SRYC">
-        <span class="brand-cube" aria-hidden="true"></span>
+      <a href="index.html" class="brand" aria-label="SRYC Ana Sayfa">
+        <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="5" fill="#1e1915" stroke="#4a4136" stroke-width="1"/>
+          <polygon points="12,4 19,8 12,12 5,8" fill="#e06d3b"/>
+          <polygon points="5,8 12,12 12,20 5,16" fill="#9c4824"/>
+          <polygon points="19,8 12,12 12,20 19,16" fill="#d4a853"/>
+        </svg>
         <span class="brand-name">SRYC</span>
       </a>
-      <nav class="nav-links" aria-label="Eklenti Menüsü">
-        <a href="index.html#eklentiler" class="nav-back" data-i18n="nav_back">← Eklentiler</a>
-        <a href="#tanitim-videosu" data-i18n="nav_video">Video</a>
-        <a href="#one-cikanlar" data-i18n="nav_featured">Öne Çıkanlar</a>
-        <a href="#katalog" data-i18n="nav_guvenlik_catalog">Sistemler &amp; Eşyalar</a>
-        <a href="#surum-notlari" data-i18n="nav_changelog">Neler Yeni</a>
-        <a href="#kurulum" data-i18n="nav_install">Kurulum</a>
-        <a href="#sss" data-i18n="nav_faq">SSS</a>
-        <a href="#indir" class="nav-cta" data-i18n="nav_download">İndir</a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="index.html?kategori=eklenti#eklentiler" data-nav-cat="eklenti" class="active" aria-current="page" data-i18n="nav_addons">Eklentiler</a>
+        <a href="index.html?kategori=texture#eklentiler" data-nav-cat="texture" data-i18n="nav_textures">Textureler</a>
+        <a href="index.html?kategori=harita#eklentiler" data-nav-cat="harita" data-i18n="nav_maps">Haritalar</a>
+        <a href="index.html#hakkinda" data-i18n="nav_about">Hakkında</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="nav-search-toggle" class="nav-search-btn" aria-expanded="false" aria-controls="nav-search-panel" aria-label="Ara">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <span data-i18n="nav_search">Ara</span>
+        </button>
         <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Dil değiştir / Switch language">
           <span class="lang-opt" data-lang="tr">TR</span>
           <span class="lang-sep">|</span>
           <span class="lang-opt" data-lang="en">EN</span>
         </button>
-      </nav>
+      </div>
+    </div>
+    <div id="nav-search-panel" class="nav-search-panel" hidden>
+      <div class="container nav-search-panel-inner">
+        <form id="nav-search-form" class="nav-search-form" role="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Eklenti, texture veya harita ara..." autocomplete="off" />
+          <button type="button" id="nav-search-close" class="nav-search-close" aria-label="Kapat">×</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" hidden></div>
+      </div>
     </div>
   </header>
+  <nav class="page-subnav" aria-label="Sayfa Bölümleri">
+    <div class="container page-subnav-inner">
+      <a href="index.html#eklentiler" class="subnav-back" data-i18n="nav_back">← Eklentiler</a>
+      <a href="#tanitim-videosu" data-i18n="nav_video">Video</a>
+      <a href="#one-cikanlar" data-i18n="nav_featured">Öne Çıkanlar</a>
+      <a href="#katalog" data-i18n="nav_guvenlik_catalog">Sistemler &amp; Eşyalar</a>
+      <a href="#surum-notlari" data-i18n="nav_changelog">Neler Yeni</a>
+      <a href="#kurulum" data-i18n="nav_install">Kurulum</a>
+      <a href="#sss" data-i18n="nav_faq">SSS</a>
+      <a href="#indir" class="subnav-cta" data-i18n="nav_download">İndir</a>
+    </div>
+  </nav>
 
   <div class="ad-slot ad-slot-top" data-ad-slot="top" aria-hidden="true"></div>
 
