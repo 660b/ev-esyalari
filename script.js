@@ -77,6 +77,22 @@ const TEXTURE_AND_DOSYA_ADI = "SRYC_Shader_Android_128x_v3.1.mcpack";
 const TEXTURE_AND_YOLU = `indir/${TEXTURE_AND_DOSYA_ADI}`;
 const TEXTURE_YT_ID = "jl7H-v4Ndws";
 
+// SRYC FPS Boost Texture Pack — YouTube linki geldiğinde sadece FPS_YT_ID içine video kimliğini yazın
+const FPS_SURUM = "1.0.0";
+const FPS_OYUN_SURUMU = "Minecraft Bedrock 1.20+";
+const FPS_DOSYA_BOYUTU = "226 KB";
+const FPS_DOSYA_ADI = "SRYC_FPS_Boost_v1.0.mcpack";
+const FPS_YOLU = `indir/${FPS_DOSYA_ADI}`;
+const FPS_YT_ID = "";
+
+// SRYC Zoom Behavior Pack — YouTube linki geldiğinde sadece ZOOM_YT_ID içine video kimliğini yazın
+const ZOOM_SURUM = "1.0.0";
+const ZOOM_OYUN_SURUMU = "Minecraft Bedrock 1.21.100+";
+const ZOOM_DOSYA_BOYUTU = "16.5 KB";
+const ZOOM_DOSYA_ADI = "SRYC_Zoom_BP_v1.0.mcpack";
+const ZOOM_YOLU = `indir/${ZOOM_DOSYA_ADI}`;
+const ZOOM_YT_ID = "";
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -395,6 +411,67 @@ const UI_TEXT = {
     texture_step_3_desc: "<strong>Ayarlar → Genel Kaynaklar</strong> (veya dünya Kaynak Paketleri) bölümünden <em>SRYC Shader v3.1</em> paketini en üste taşıyıp etkinleştir.",
     texture_step_4_title: "Vibrant Visuals veya RTX Aç",
     texture_step_4_desc: "<strong>Ayarlar → Video → Grafik Modu</strong>'ndan <em>Vibrant Visuals</em> (Windows RTX kartta <em>Ray Tracing</em>) seç. <strong>Shadow Quality: High/Ultra</strong> önerilir.",
+    title_fps: "SRYC FPS Boost — Optimizasyon Texture Pack — SRYC",
+    footer_fps_brand: "SRYC — SRYC FPS Boost Texture Pack",
+    fps_nav_compare: "16× / 8× Karşılaştır",
+    fps_nav_catalog: "Optimizasyonlar",
+    addon_fps_name: "SRYC FPS Boost",
+    fps_title: "SRYC FPS Boost — Texture Pack",
+    fps_desc: "Android ve Windows Minecraft Bedrock için tasarlanmış <strong>hafif, başarım dostu optimizasyon paketi!</strong> Tek <code>.mcpack</code> içinde seçilebilir <strong>2 profil (subpack)</strong> sunar: <strong>Dengeli Lite (16×16)</strong> ve <strong>Ultra FPS (8×8)</strong>. <strong>208 sadeleştirilmiş blok dokusu</strong>, <strong>42 adede kadar kapalı ağır parçacık</strong> (<code>max_particles: 0</code>), opak hızlı yapraklar, <strong>statik su/lav/ateş/portal</strong>, <strong>Low Fire</strong>, temiz cam, şeffaf balkabağı kaplaması ve hafif sis ile yalnızca <strong>226 KB</strong>!",
+    fps_hero_badge: `${FPS_OYUN_SURUMU} • v${FPS_SURUM} • Android & Windows • Ücretsiz`,
+    fps_btn_download: "Ücretsiz İndir .mcpack (Android & Windows)",
+    fps_pair_zoom: "+ SRYC Zoom (BP)",
+    fps_downloading: `${FPS_DOSYA_ADI} indiriliyor...`,
+    fps_cta_compare: "16× / 8× Karşılaştır",
+    fps_video_sub: "Dengeli Lite (16×16) ve Ultra FPS (8×8) profilleri, kapalı parçacıklar ve opak yaprak optimizasyonunun tanıtım videosu yakında burada olacak.",
+    fps_video_soon_badge: "YOUTUBE VİDEOSU BEKLENİYOR",
+    fps_video_soon_title: "Tanıtım Videosu Çok Yakında",
+    fps_video_soon_desc: "Tanıtım videosu çekilip YouTube'a yüklendiğinde doğrudan burada oynatılacak. O zamana kadar aşağıdaki 16×16 / 8×8 doku karşılaştırmasını deneyebilirsin!",
+    fps_compare_heading: "Dengeli Lite (16×16) / Ultra FPS (8×8)",
+    fps_compare_sub: "Ortadaki çubuğu sürükleyerek paketteki gerçek 16×16 ve 8×8 blok dokularını yan yana karşılaştırın.",
+    fps_ba_before: "DENGELİ 16×16",
+    fps_ba_after: "ULTRA FPS 8×8",
+    fps_cap_balanced: "Dengeli Lite (16×16) Dokular",
+    fps_cap_ultra: "Ultra FPS (8×8) Dokular",
+    fps_featured_sub: "Hem Android hem Windows'ta maksimum uyumluluk ve düşük çizim yükü için tasarlanan optimizasyonlar.",
+    fps_catalog_heading: "Optimizasyon Kataloğu",
+    fps_catalog_sub: "Kategori seçebilir veya arama yaparak kapalı parçacıkları, sade dokuları ve çevre optimizasyonlarını inceleyebilirsin.",
+    fps_search_label: "Optimizasyon ara",
+    fps_search_ph: "Ara... (ör. parçacık, yaprak, ateş, su, cam, bulut, subpack)",
+    fps_empty: "Aramanıza uygun optimizasyon bulunamadı.",
+    fps_badge_all: (n) => `${n} Özellik & Grup`,
+    fps_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak tek <code>${FPS_DOSYA_ADI}</code> dosyasını (${FPS_DOSYA_BOYUTU}) indir.`,
+    fps_step_3_title: "Profilini Seç (Subpack)",
+    fps_step_3_desc: "<strong>Ayarlar → Genel Kaynaklar</strong> bölümünden paketi etkinleştirip yanındaki <strong>dişli simgesiyle</strong> <em>Ultra FPS (8×8)</em> veya <em>Dengeli Lite (16×16)</em> seç.",
+    fps_step_4_title: "Ek Oyun İçi FPS Ayarları",
+    fps_step_4_desc: "Maksimum FPS için <strong>Süslü Grafikler, Bulutlar ve Yumuşak Işıklandırma</strong>'yı kapat; Android'de <strong>Simülasyon Mesafesi</strong>ni 4 chunk tut. <em>SRYC Shader</em> ile aynı anda açma.",
+    title_zoom: "SRYC Zoom (BP) — Dürbünsüz Zoom Add-On — SRYC",
+    footer_zoom_brand: "SRYC — SRYC Zoom Behavior Pack",
+    zoom_nav_catalog: "Özellikler & Komutlar",
+    addon_zoom_name: "SRYC Zoom",
+    zoom_title: "SRYC Zoom — Behavior Pack",
+    zoom_desc: "Dürbün (Spyglass) gerektirmeden <strong>OptiFine tarzı yumuşak zoom!</strong> Android ve Windows'ta hızlıca <strong>2 kez eğilerek</strong> (<code>Shift ×2</code> / <code>Eğil ×2</code>) <strong>25° FOV (~2.8×)</strong> yakınlaştır; tekrar çift eğildiğinde <code>fov_clear</code> ile <strong>kendi kişisel FOV ayarına</strong> akıcı biçimde (<code>0.16s out_cubic</code>) geri döner. Ayrıca komut blokları ve makrolar için <code>/scriptevent sryc:zoom</code> desteği içerir!",
+    zoom_hero_badge: `${ZOOM_OYUN_SURUMU} • v${ZOOM_SURUM} • Android & Windows • Ücretsiz`,
+    zoom_btn_download: "Ücretsiz İndir .mcpack (Android & Windows)",
+    zoom_pair_fps: "+ SRYC FPS Boost (RP)",
+    zoom_downloading: `${ZOOM_DOSYA_ADI} indiriliyor...`,
+    zoom_cta_list: "Özellikleri İncele",
+    zoom_video_sub: "Çift eğilme ile dürbünsüz 2.8× yakınlaştırma ve yumuşak kamera geçişlerinin tanıtım videosu yakında burada olacak.",
+    zoom_video_soon_badge: "YOUTUBE VİDEOSU BEKLENİYOR",
+    zoom_video_soon_title: "Tanıtım Videosu Çok Yakında",
+    zoom_video_soon_desc: "Tanıtım videosu çekilip YouTube'a yüklendiğinde doğrudan burada oynatılacak. Aşağıdan çift eğilme kullanımını ve /scriptevent komutlarını hemen inceleyebilirsin!",
+    zoom_featured_sub: "Sıfır performans yüküyle hem mobilde hem bilgisayarda çalışan akıcı kamera zoom sistemi.",
+    zoom_catalog_heading: "Özellikler & Kullanım",
+    zoom_catalog_sub: "Kategori seçebilir veya arama yaparak çift eğilme kontrollerini, kamera ayarlarını ve /scriptevent komutlarını inceleyebilirsin.",
+    zoom_search_label: "Özellik veya komut ara",
+    zoom_search_ph: "Ara... (ör. çift eğilme, fov, android, shift, scriptevent, makro)",
+    zoom_empty: "Aramanıza uygun özellik veya komut bulunamadı.",
+    zoom_badge_all: (n) => `${n} Özellik & Komut`,
+    zoom_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${ZOOM_DOSYA_ADI}</code> dosyasını (${ZOOM_DOSYA_BOYUTU}) indir.`,
+    zoom_step_3_title: "Behavior Pack'i Etkinleştir",
+    zoom_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>SRYC Zoom (BP) v1.0</em> paketini etkinleştir.",
+    zoom_step_4_title: "Çift Eğilerek Kullan",
+    zoom_step_4_desc: "Windows'ta <strong>Shift ×2</strong>, Android'de <strong>Eğil ×2</strong> (toggle modda aç→kapa→aç) yaparak zoom'u açıp kapat!",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -705,6 +782,67 @@ const UI_TEXT = {
     texture_step_3_desc: "Open <strong>Settings → Global Resources</strong> (or world Resource Packs), move <em>SRYC Shader v3.1</em> to the top, and activate it.",
     texture_step_4_title: "Enable Vibrant Visuals or RTX",
     texture_step_4_desc: "Go to <strong>Settings → Video → Graphics Mode</strong> and pick <em>Vibrant Visuals</em> (or <em>Ray Tracing</em> on RTX Windows GPUs). <strong>Shadow Quality: High/Ultra</strong> recommended.",
+    title_fps: "SRYC FPS Boost — Optimization Texture Pack — SRYC",
+    footer_fps_brand: "SRYC — SRYC FPS Boost Texture Pack",
+    fps_nav_compare: "16× / 8× Compare",
+    fps_nav_catalog: "Optimizations",
+    addon_fps_name: "SRYC FPS Boost",
+    fps_title: "SRYC FPS Boost — Texture Pack",
+    fps_desc: "A <strong>lightweight, achievement-safe optimization pack</strong> built for Android &amp; Windows Minecraft Bedrock! Ships <strong>2 selectable subpacks</strong> inside a single <code>.mcpack</code>: <strong>Balanced Lite (16×16)</strong> and <strong>Ultra FPS (8×8)</strong>. Features <strong>208 simplified block textures</strong>, up to <strong>42 disabled heavy particles</strong> (<code>max_particles: 0</code>), opaque fast leaves, <strong>static liquids/fire/portal</strong>, <strong>Low Fire</strong>, clean glass, transparent pumpkin blur, and light fog in just <strong>226 KB</strong>!",
+    fps_hero_badge: `${FPS_OYUN_SURUMU} • v${FPS_SURUM} • Android & Windows • Free`,
+    fps_btn_download: "Free Download .mcpack (Android & Windows)",
+    fps_pair_zoom: "+ SRYC Zoom (BP)",
+    fps_downloading: `Downloading ${FPS_DOSYA_ADI}...`,
+    fps_cta_compare: "Compare 16× / 8×",
+    fps_video_sub: "The showcase video for Balanced Lite (16×16), Ultra FPS (8×8), disabled particles, and fast leaves is coming soon.",
+    fps_video_soon_badge: "YOUTUBE VIDEO PENDING",
+    fps_video_soon_title: "Showcase Video Coming Soon",
+    fps_video_soon_desc: "Once uploaded to YouTube, the showcase video will play right here. Meanwhile, try the interactive 16×16 / 8×8 texture slider below!",
+    fps_compare_heading: "Balanced Lite (16×16) / Ultra FPS (8×8)",
+    fps_compare_sub: "Drag the center handle to compare the real 16×16 and 8×8 block textures included in the pack.",
+    fps_ba_before: "BALANCED 16×16",
+    fps_ba_after: "ULTRA FPS 8×8",
+    fps_cap_balanced: "Balanced Lite (16×16) Textures",
+    fps_cap_ultra: "Ultra FPS (8×8) Textures",
+    fps_featured_sub: "Optimizations crafted for maximum compatibility and lower GPU fillrate on Android and Windows.",
+    fps_catalog_heading: "Optimization Catalog",
+    fps_catalog_sub: "Filter by category or search to explore disabled particles, simplified textures, and environment tweaks.",
+    fps_search_label: "Search optimizations",
+    fps_search_ph: "Search... (e.g. particle, leaves, fire, water, glass, cloud, subpack)",
+    fps_empty: "No optimizations matched your search.",
+    fps_badge_all: (n) => `${n} Features & Groups`,
+    fps_step_1_desc: `Click the <strong>Download</strong> button above to get the single <code>${FPS_DOSYA_ADI}</code> file (${FPS_DOSYA_BOYUTU}).`,
+    fps_step_3_title: "Pick Your Profile (Subpack)",
+    fps_step_3_desc: "Enable the pack under <strong>Settings → Global Resources</strong>, then tap its <strong>gear icon</strong> to choose <em>Ultra FPS (8×8)</em> or <em>Balanced Lite (16×16)</em>.",
+    fps_step_4_title: "Bonus In-Game FPS Settings",
+    fps_step_4_desc: "Turn off <strong>Fancy Graphics, Clouds, and Smooth Lighting</strong>; keep <strong>Simulation Distance</strong> at 4 chunks on Android. Do not combine with <em>SRYC Shader</em>.",
+    title_zoom: "SRYC Zoom (BP) — Spyglass-Free Zoom Add-On — SRYC",
+    footer_zoom_brand: "SRYC — SRYC Zoom Behavior Pack",
+    zoom_nav_catalog: "Features & Commands",
+    addon_zoom_name: "SRYC Zoom",
+    zoom_title: "SRYC Zoom — Behavior Pack",
+    zoom_desc: "<strong>OptiFine-style smooth zoom</strong> without needing a spyglass! Quickly <strong>double-sneak</strong> (<code>Shift ×2</code> / <code>Crouch ×2</code>) on Android &amp; Windows to zoom to <strong>25° FOV (~2.8×)</strong>; double-sneak again to smoothly return (<code>0.16s out_cubic</code>) to your <strong>personal FOV setting</strong> via <code>fov_clear</code>. Also includes <code>/scriptevent sryc:zoom</code> for command blocks &amp; macros!",
+    zoom_hero_badge: `${ZOOM_OYUN_SURUMU} • v${ZOOM_SURUM} • Android & Windows • Free`,
+    zoom_btn_download: "Free Download .mcpack (Android & Windows)",
+    zoom_pair_fps: "+ SRYC FPS Boost (RP)",
+    zoom_downloading: `Downloading ${ZOOM_DOSYA_ADI}...`,
+    zoom_cta_list: "Explore Features",
+    zoom_video_sub: "The showcase video demonstrating double-sneak 2.8× zoom and smooth camera transitions is coming soon.",
+    zoom_video_soon_badge: "YOUTUBE VIDEO PENDING",
+    zoom_video_soon_title: "Showcase Video Coming Soon",
+    zoom_video_soon_desc: "Once uploaded to YouTube, the showcase video will play right here. Check out controls and /scriptevent commands below!",
+    zoom_featured_sub: "Smooth camera zoom running on both mobile and PC with virtually zero performance overhead.",
+    zoom_catalog_heading: "Features & Usage",
+    zoom_catalog_sub: "Filter by category or search to explore double-sneak controls, camera transitions, and /scriptevent commands.",
+    zoom_search_label: "Search features or commands",
+    zoom_search_ph: "Search... (e.g. double sneak, fov, android, shift, scriptevent, macro)",
+    zoom_empty: "No features or commands matched your search.",
+    zoom_badge_all: (n) => `${n} Features & Commands`,
+    zoom_step_1_desc: `Click the <strong>Download</strong> button above to download <code>${ZOOM_DOSYA_ADI}</code> (${ZOOM_DOSYA_BOYUTU}).`,
+    zoom_step_3_title: "Enable Behavior Pack",
+    zoom_step_3_desc: "In your world settings under <strong>Behavior Packs</strong>, activate <em>SRYC Zoom (BP) v1.0</em>.",
+    zoom_step_4_title: "Double-Sneak to Zoom",
+    zoom_step_4_desc: "Press <strong>Shift ×2</strong> on Windows or <strong>Crouch ×2</strong> on Android (on→off→on in toggle mode) to toggle zoom!",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -890,6 +1028,38 @@ const EKLENTILER = [
     aciklama: "Blok formlarını koruyan gerçekçi PBR shader paketi! Belirgin serin gölgeler, oval güneş & 8 evreli yuvarlak ay, dikişsiz 3D kümülüs bulutlu gökyüzü, kristal kostikli su, ayna metaller, kendinden parlayan bloklar ve 82 biyoma özel ACES renk düzenleme!",
     aciklama_en: "Vanilla-form realistic PBR shader pack! Deep crisp cool shadows, oval sun & 8-phase round moon, seamless 3D cumulus cloud skybox, crystal caustic water, mirror metals, emissive blocks, and ACES color grading for 82 biomes!",
     gorsel: "assets/ekran/banner_texture.jpg",
+    ikon: "ev_esyalari"
+  },
+  {
+    ad: "SRYC FPS Boost (Texture)",
+    ad_en: "SRYC FPS Boost (Texture)",
+    tur: "texture",
+    sayfa: "fps-boost.html",
+    surum: `v${FPS_SURUM}`,
+    surum_en: `v${FPS_SURUM}`,
+    oyunSurumu: FPS_OYUN_SURUMU,
+    etiket: "8×8 & 16×16 Subpack • 42 Kapalı Parçacık • Opak Yaprak • Low Fire",
+    etiket_en: "8×8 & 16×16 Subpacks • 42 Disabled Particles • Fast Leaves • Low Fire",
+    durum: "yayinda",
+    aciklama: "Android ve Windows için hafif optimizasyon paketi! Tek .mcpack içinde Dengeli Lite (16×16) ve Ultra FPS (8×8) subpack profilleri, 208 sade blok dokusu, max_particles: 0 ile kapalı ağır parçacıklar, opak hızlı yapraklar, statik su/lav/ateş/portal ve Low Fire — sadece 226 KB!",
+    aciklama_en: "Lightweight Android & Windows optimization pack! Single .mcpack with Balanced Lite (16×16) & Ultra FPS (8×8) subpacks, 208 clean block textures, disabled heavy particles (max_particles: 0), opaque fast leaves, static fluids/fire/portal & Low Fire — only 226 KB!",
+    gorsel: "assets/ekran/banner_fps_boost.jpg",
+    ikon: "ev_esyalari"
+  },
+  {
+    ad: "SRYC Zoom (Add-On)",
+    ad_en: "SRYC Zoom (Add-On)",
+    tur: "eklenti",
+    sayfa: "zoom.html",
+    surum: `v${ZOOM_SURUM}`,
+    surum_en: `v${ZOOM_SURUM}`,
+    oyunSurumu: ZOOM_OYUN_SURUMU,
+    etiket: "Çift Eğilme • Dürbünsüz 2.8× • Yumuşak FOV • Android & Windows",
+    etiket_en: "Double-Sneak • Spyglass-Free 2.8× • Smooth FOV • Android & Windows",
+    durum: "yayinda",
+    aciklama: "Dürbün olmadan OptiFine tarzı yumuşak zoom! PC'de Shift ×2, Android'de Eğil ×2 ile 25° FOV (~2.8×) yakınlaştır; tekrar çift eğilince kişisel FOV ayarına akıcı biçimde geri döner. /scriptevent sryc:zoom desteğiyle komut bloğu ve makro uyumlu!",
+    aciklama_en: "OptiFine-style smooth spyglass-free zoom! Double-sneak (Shift ×2 / Crouch ×2) to toggle 25° FOV (~2.8×) and smoothly restore your personal FOV via fov_clear. Includes /scriptevent sryc:zoom support for macros & command blocks!",
+    gorsel: "assets/ekran/banner_zoom.jpg",
     ikon: "ev_esyalari"
   },
   {
@@ -2378,7 +2548,7 @@ let aktifTur = "tumu"; // "tumu" | "eklenti" | "texture" | "harita"
 function getNavActiveCategory() {
   const page = document.body?.dataset?.page;
   if (page === "home") return aktifTur;
-  if (page === "texture") return "texture";
+  if (page === "texture" || page === "fps-boost") return "texture";
   return "eklenti";
 }
 
@@ -2560,7 +2730,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : (page === "texture" ? t("title_texture") : t("title_ev"))))))))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : (page === "texture" ? t("title_texture") : (page === "fps-boost" ? t("title_fps") : (page === "zoom" ? t("title_zoom") : t("title_ev"))))))))))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -2580,6 +2750,10 @@ function applyStaticTranslations() {
   if (splusSearch) splusSearch.placeholder = t("splus_search_ph");
   const textureSearch = document.getElementById("texture-search");
   if (textureSearch) textureSearch.placeholder = t("texture_search_ph");
+  const fpsSearch = document.getElementById("fps-search");
+  if (fpsSearch) fpsSearch.placeholder = t("fps_search_ph");
+  const zoomSearch = document.getElementById("zoom-search");
+  if (zoomSearch) zoomSearch.placeholder = t("zoom_search_ph");
   const golemSearch = document.getElementById("golem-search");
   if (golemSearch) golemSearch.placeholder = t("golem_search_ph");
   const guvenlikSearch = document.getElementById("guvenlik-search");
@@ -3025,6 +3199,14 @@ function renderAll() {
   }
   if (page === "texture") {
     renderTexturePage();
+    return;
+  }
+  if (page === "fps-boost") {
+    renderFpsBoostPage();
+    return;
+  }
+  if (page === "zoom") {
+    renderZoomPage();
     return;
   }
   setupDownloadSection();
@@ -3512,6 +3694,19 @@ document.addEventListener("DOMContentLoaded", () => {
   if (page === "texture") {
     setupTextureSearch();
     setupBeforeAfterSlider();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "fps-boost") {
+    setupFpsBoostSearch();
+    setupFpsBeforeAfterSlider();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "zoom") {
+    setupZoomSearch();
     setupLightbox();
     renderAll();
     return;
@@ -7164,6 +7359,500 @@ function renderTexturePage() {
   const faqList = document.getElementById("texture-faq-list");
   if (faqList) {
     faqList.innerHTML = TEXTURE_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+// ============================================================
+// SRYC FPS Boost — Optimizasyon Texture Pack Sayfası
+// ============================================================
+const FPS_ONE_CIKANLAR = [
+  { baslik: "Tek Pakette 2 Subpack", baslik_en: "2 Subpacks in One Pack", aciklama: "Oyun içi dişli simgesinden Dengeli Lite (16×16) veya Ultra FPS (8×8) profilini seç; düşük RAM'li Android cihazlarda Ultra otomatik önerilir.", aciklama_en: "Switch between Balanced Lite (16×16) and Ultra FPS (8×8) right in Settings; low-RAM Android devices default to Ultra automatically." },
+  { baslik: "42 Adede Kadar Kapalı Parçacık", baslik_en: "Up to 42 Disabled Particles", aciklama: "Resmi max_particles: 0 ve activation_expression: 0 yöntemiyle ağır parçacık üretimi motor tarafında tamamen durdurulur.", aciklama_en: "Uses official max_particles: 0 and activation_expression: 0 to stop heavy emitters inside the engine itself." },
+  { baslik: "Opak Hızlı Yapraklar", baslik_en: "Opaque Fast Leaves", aciklama: "Ultra FPS modunda tüm yapraklar 100% opak çizilerek ormanlarda üst üste binen şeffaf piksel (overdraw) yükünü büyük ölçüde azaltır.", aciklama_en: "Ultra FPS makes every leaf texture 100% opaque to slash alpha-test overdraw inside dense forests." },
+  { baslik: "Statik Sıvılar & Low Fire", baslik_en: "Static Fluids & Low Fire", aciklama: "flipbook_textures.json ile su, lav, ateş, portal, magma, deniz feneri ve sculk tek karede sabitlenir; Low Fire görüşü açar.", aciklama_en: "Freezes water, lava, fire, portal, magma, sea lantern, and sculk to frame 0 via flipbook_textures.json, paired with clean Low Fire." },
+  { baslik: "Temiz Çevre & Cam", baslik_en: "Clean Environment & Glass", aciklama: "Ultra modda bulut, yağmur ve kar tamamen şeffaftır; çerçeveli temiz cam ve şeffaf pumpkinblur görüşü ferahlatır.", aciklama_en: "Transparent clouds, rain & snow in Ultra mode, borderless crisp glass, and transparent pumpkinblur for clear sightlines." },
+  { baslik: "Başarım & Sunucu Dostu", baslik_en: "Achievement & Server Safe", aciklama: "Saf Kaynak Paketi (PBR/shader/Behavior Pack yok); yalnızca 226 KB, Bedrock 1.20+ Android & Windows uyumlu.", aciklama_en: "Pure Resource Pack (no PBR/shaders/BP hacks); just 226 KB, compatible with Bedrock 1.20+ on Android & Windows." }
+];
+
+const FPS_OGELER = [
+  { ad: "Ultra FPS (8×8) Profili", ad_en: "Ultra FPS (8×8) Subpack", kat: "Subpack Profilleri", kat_en: "Subpack Profiles", ozet: "memory_tier: 0 — 208 adet 8×8 blok dokusu, opak yapraklar, şeffaf hava/bulut ve 42 kapalı parçacık (yalnızca kalp, totem ve köylü mutlu açık).", ozet_en: "memory_tier: 0 — 208 8×8 block textures, opaque leaves, transparent weather/clouds, and 42 disabled particles (only heart, totem & villager happy kept)." },
+  { ad: "Dengeli Lite (16×16) Profili", ad_en: "Balanced Lite (16×16) Subpack", kat: "Subpack Profilleri", kat_en: "Subpack Profiles", ozet: "memory_tier: 1 — 208 adet temiz Bare-Bones tarzı 16×16 doku, azaltılmış yaprak boşlukları, hafif yağmur/kar ve 36 kapalı ortam parçacığı.", ozet_en: "memory_tier: 1 — 208 clean Bare-Bones-style 16×16 textures, cleaner cutout leaves, light weather, and 36 disabled ambient particles." },
+  { ad: "Duman, Alev & Patlama Parçacıkları", ad_en: "Smoke, Flame & Explosion Particles", kat: "Parçacıklar", kat_en: "Particles", ozet: "basic_smoke, campfire_smoke, campfire_tall_smoke, candle_flame, blue_flame, soul, huge_explosion_emitter, large_explosion ve Ultra'da basic_flame / explosion kapalı.", ozet_en: "Disables basic_smoke, campfire smoke, candle/blue flames, soul, huge_explosion_emitter, large_explosion, plus basic_flame & explosion in Ultra." },
+  { ad: "Su, Lav & Yağmur Efektleri", ad_en: "Water, Lava & Rain Particles", kat: "Parçacıklar", kat_en: "Particles", ozet: "rain_splash, water_splash, water_wake, water_drip, lava_drip, lava_particle, bubble_column_up/down ve basic_bubble tamamen durduruldu.", ozet_en: "Stops rain_splash, water_splash, water_wake, water/lava drips, lava_particle, bubble columns, and basic_bubble emitters." },
+  { ad: "Portal, Büyü, Toz & Spor Efektleri", ad_en: "Portal, Enchant, Dust & Spore Particles", kat: "Parçacıklar", kat_en: "Particles", ozet: "basic_portal, enchanting_table, redstone_ore_dust, falling_dust (kum/çakıl/kızıl kum), mycelium_dust, spore_blossom, obsidian_tear/glow, endrod ve mobspell kapalı.", ozet_en: "Disables portal, enchanting_table, redstone/falling dusts, mycelium_dust, spore_blossom, obsidian tear/glow, endrod, honey_drip & mobspell emitters." },
+  { ad: "Taş, Arazi & Maden Dokuları", ad_en: "Stone, Terrain & Ore Textures", kat: "Blok Dokuları", kat_en: "Block Textures", ozet: "Çimen üstü (biyom tonlamalı gri), toprak, kum, taş, kırık taş, deepslate, taş tuğla ve yüksek kontrastlı net cevher dokuları.", ozet_en: "Biome-tinted grass top, dirt, sand, stone, cobblestone, deepslate, stone bricks, and high-contrast readable ore specks." },
+  { ad: "Odun, Yaprak, Yün & Beton", ad_en: "Wood, Leaves, Wool & Concrete", kat: "Blok Dokuları", kat_en: "Block Textures", ozet: "7 ağaç/kalas/yaprak ailesi (+ opak varyantlar & kiraz), 16 yün, 16 beton, çalışma masası, fırın ve kitaplık sade dokuları.", ozet_en: "7 log/plank/leaf families (+ opaque variants & cherry), all 16 wool & concrete colors, crafting table, furnace & bookshelf." },
+  { ad: "Statik Flipbook & Low Fire", ad_en: "Static Flipbooks & Low Fire", kat: "Çevre & Arayüz", kat_en: "Environment & UI", ozet: "Su (still/flow gri+klasik), lav, fire_0/1, portal, magma, sea_lantern, prismarine ve sculk tek karede sabit; ateş alt %42 yüksekliğinde.", ozet_en: "Freezes water, lava, fire_0/1, portal, magma, sea_lantern, prismarine & sculk to frame 0; Low Fire keeps flame height at bottom ~42%." },
+  { ad: "Cam, Glint, Sis & Gökyüzü", ad_en: "Glass, Glint, Fog & Sky", kat: "Çevre & Arayüz", kat_en: "Environment & UI", ozet: "18 temiz cam rengi, şeffaf pumpkinblur, sadeleştirilmiş enchanted_item_glint, minimal güneş/ay ve hacimsel olmayan default_fog_settings.json.", ozet_en: "18 clean glass colors, transparent pumpkinblur, subtle enchanted_item_glint, minimal sun/moon & non-volumetric default_fog_settings.json." }
+];
+
+const FPS_SURUM_NOTLARI = [
+  {
+    surum: "v1.0.0",
+    tarih: "2026-12-31",
+    maddeler: [
+      "İlk sürüm yayınlandı: Android & Windows uyumlu tek .mcpack (226 KB, 515 dosya).",
+      "İki kademeli subpack eklendi: Ultra FPS (8×8, opak yaprak, 42 kapalı parçacık) ve Dengeli Lite (16×16, 36 kapalı parçacık).",
+      "Statik sıvılar/ateş/portal/magma/sea_lantern/prismarine/sculk flipbook sabitlemesi ve Low Fire eklendi.",
+      "Hacimsel olmayan hafif sis, şeffaf pumpkinblur, temiz cam, TR/EN dil dosyaları ve özel 256×256 ikon eklendi."
+    ],
+    maddeler_en: [
+      "Initial release: single Android & Windows .mcpack (226 KB, 515 files).",
+      "Added 2 subpacks: Ultra FPS (8×8, opaque leaves, 42 disabled particles) and Balanced Lite (16×16, 36 disabled particles).",
+      "Added static flipbook locks (fluids, fire, portal, magma, sea lantern, prismarine, sculk) and Low Fire.",
+      "Added non-volumetric fog, transparent pumpkinblur, clean glass, TR/EN translations, and custom 256×256 icon."
+    ]
+  }
+];
+
+const FPS_SSS = [
+  {
+    soru: "Bu paket Java'daki Sodium/OptiFine gibi her şeyi hızlandırır mı?",
+    soru_en: "Does this boost performance the same way as Sodium/OptiFine on Java?",
+    cevap: "Bir <strong>Kaynak Paketi (Resource Pack)</strong> oyun motoru kodunu (chunk yükleme, AI tick veya redstone) değiştiremez. Asıl FPS kazancını <strong>parçacık çizim yükü, yaprak/yağmur/ateş overdraw'ı, VRAM/doku atlası ve animasyonlu doku güncellemelerinde</strong> sağlar.",
+    cevap_en: "A <strong>Resource Pack</strong> cannot change engine code (chunk meshing, AI ticks, or redstone). Real FPS gains come from cutting <strong>particle CPU/GPU cost, leaf/rain/fire overdraw, VRAM/atlas pressure, and flipbook animation uploads</strong>."
+  },
+  {
+    soru: "Listede olmayan bloklar ve eşyalar bozulur mu?",
+    soru_en: "Do blocks and items outside the 208 textures break?",
+    cevap: "Hayır. <code>terrain_texture.json</code> dosyası ezilmediği için pakette olmayan tüm blok ve eşyalar otomatik olarak vanilla dokularıyla sorunsuz çizilir; gelecek Bedrock güncellemeleriyle de uyumludur.",
+    cevap_en: "No. Because <code>terrain_texture.json</code> is not overridden, every other block and item falls back cleanly to vanilla textures across current and future Bedrock updates."
+  },
+  {
+    soru: "SRYC Shader ile aynı anda açabilir miyim?",
+    soru_en: "Can I use this together with SRYC Shader?",
+    cevap: "Teknik olarak çakışmaz ama <strong>SRYC Shader</strong> ağır PBR ve gölgeler açtığı için FPS hedefiyle ters düşer. Maksimum performans için yalnızca <strong>SRYC FPS Boost</strong>'u etkinleştirin.",
+    cevap_en: "For maximum FPS, do not enable them together—<strong>SRYC Shader</strong> enables heavy PBR and shadow passes that work against the optimization goal."
+  },
+  {
+    soru: "Başarımlar kapanır mı? SRYC Zoom ile çalışır mı?",
+    soru_en: "Does it disable achievements? Does it work with SRYC Zoom?",
+    cevap: "<strong>SRYC FPS Boost</strong> saf bir Kaynak Paketi olduğu için tek başına <strong>başarımları kapatmaz</strong> ve sunucularda çalışır. <strong>SRYC Zoom</strong> ise ayrı bir Behavior Pack olduğu için istersen birlikte açabilirsin.",
+    cevap_en: "<strong>SRYC FPS Boost</strong> is purely a Resource Pack, so on its own it <strong>keeps achievements enabled</strong> and works on servers. You can optionally pair it with <strong>SRYC Zoom (BP)</strong> in your worlds."
+  }
+];
+
+let fpsAktifKategori = "Tümü";
+let fpsArama = "";
+
+function setupFpsBeforeAfterSlider() {
+  const wrap = document.getElementById("fps-ba-compare");
+  const range = document.getElementById("fps-ba-range");
+  const beforeWrap = document.getElementById("fps-ba-before-wrap");
+  const handle = document.getElementById("fps-ba-handle");
+  if (!wrap || !range || !beforeWrap || !handle) return;
+
+  const update = (val) => {
+    const pct = Math.max(0, Math.min(100, Number(val)));
+    beforeWrap.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+    handle.style.left = `${pct}%`;
+  };
+  range.addEventListener("input", () => update(range.value));
+  update(range.value);
+}
+
+function setupFpsBoostSearch() {
+  const input = document.getElementById("fps-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    fpsArama = input.value;
+    renderFpsBoostItems();
+  });
+}
+
+function renderFpsBoostItems() {
+  const grid = document.getElementById("fps-items-grid");
+  const empty = document.getElementById("fps-items-empty");
+  const badge = document.getElementById("fps-count-badge");
+  if (!grid) return;
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const q = fpsArama.trim().toLocaleLowerCase(locale);
+  const filtered = FPS_OGELER.filter((item) => {
+    const kMatch = fpsAktifKategori === "Tümü" || item.kat === fpsAktifKategori;
+    if (!kMatch) return false;
+    if (!q) return true;
+    const hay = `${item.ad} ${item.ad_en || ""} ${item.kat} ${item.kat_en || ""} ${item.ozet} ${item.ozet_en || ""}`.toLocaleLowerCase(locale);
+    return hay.includes(q);
+  });
+
+  if (badge) badge.textContent = t("fps_badge_all")(FPS_OGELER.length);
+  if (filtered.length === 0) {
+    grid.innerHTML = "";
+    if (empty) empty.hidden = false;
+    return;
+  }
+  if (empty) empty.hidden = true;
+  grid.innerHTML = filtered.map((item) => `
+    <article class="item-card">
+      <div class="item-body">
+        <span class="item-cat">${aktifDil === "en" ? item.kat_en : item.kat}</span>
+        <h3>${pickLang(item, "ad")}</h3>
+        <p>${pickLang(item, "ozet")}</p>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderFpsBoostPage() {
+  const dlBtn = document.getElementById("fps-download-btn");
+  const dlText = document.getElementById("fps-download-btn-text");
+  const note = document.getElementById("fps-download-note");
+  const badge = document.getElementById("fps-hero-badge");
+  const metaV = document.getElementById("fps-meta-version");
+  const metaS = document.getElementById("fps-meta-size");
+  const metaG = document.getElementById("fps-meta-game");
+
+  if (dlBtn) { dlBtn.href = FPS_YOLU; dlBtn.download = FPS_DOSYA_ADI; }
+  if (dlText) dlText.textContent = t("fps_btn_download");
+  if (badge) badge.textContent = t("fps_hero_badge");
+  if (metaV) metaV.textContent = `v${FPS_SURUM}`;
+  if (metaS) metaS.textContent = FPS_DOSYA_BOYUTU;
+  if (metaG) metaG.textContent = "Bedrock 1.20+";
+
+  if (dlBtn && !dlBtn.dataset.bound) {
+    dlBtn.dataset.bound = "1";
+    dlBtn.addEventListener("click", () => { if (note) note.textContent = t("fps_downloading"); });
+  }
+
+  const videoHost = document.getElementById("fps-video-showcase");
+  if (videoHost) {
+    if (FPS_YT_ID) {
+      videoHost.innerHTML = `
+        <div class="video-frame-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/${FPS_YT_ID}"
+            title="SRYC FPS Boost v1.0 Tanıtım Videosu"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="video-actions">
+          <a href="https://youtu.be/${FPS_YT_ID}" target="_blank" rel="noopener noreferrer" class="btn-secondary">${t("video_watch_yt")}</a>
+        </div>
+      `;
+    } else {
+      videoHost.innerHTML = `
+        <div class="video-placeholder-card">
+          <img src="assets/ekran/banner_fps_boost.jpg" alt="SRYC FPS Boost v1.0 Önizleme" loading="lazy" />
+          <div class="video-placeholder-inner">
+            <span class="video-placeholder-badge">${t("fps_video_soon_badge")}</span>
+            <h3>${t("fps_video_soon_title")}</h3>
+            <p>${t("fps_video_soon_desc")}</p>
+            <a href="#karsilastirma" class="btn-secondary">${t("fps_cta_compare")}</a>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  const featGrid = document.getElementById("fps-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = FPS_ONE_CIKANLAR.map((f) => `
+      <article class="featured-card">
+        <h3>${pickLang(f, "baslik")}</h3>
+        <p>${pickLang(f, "aciklama")}</p>
+      </article>
+    `).join("");
+  }
+
+  const filters = document.getElementById("fps-category-filters");
+  if (filters) {
+    const cats = [
+      { key: "Tümü", label: aktifDil === "en" ? "All" : "Tümü" },
+      { key: "Subpack Profilleri", label: aktifDil === "en" ? "Subpack Profiles" : "Subpack Profilleri" },
+      { key: "Parçacıklar", label: aktifDil === "en" ? "Particles" : "Parçacıklar" },
+      { key: "Blok Dokuları", label: aktifDil === "en" ? "Block Textures" : "Blok Dokuları" },
+      { key: "Çevre & Arayüz", label: aktifDil === "en" ? "Environment & UI" : "Çevre & Arayüz" }
+    ];
+    filters.innerHTML = cats.map((c) => `
+      <button type="button" class="filter-btn${fpsAktifKategori === c.key ? " active" : ""}" data-cat="${c.key}" role="tab" aria-selected="${fpsAktifKategori === c.key}">
+        ${c.label}
+      </button>
+    `).join("");
+    filters.querySelectorAll(".filter-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        fpsAktifKategori = b.dataset.cat;
+        renderFpsBoostPage();
+      });
+    });
+  }
+
+  renderFpsBoostItems();
+
+  const changelog = document.getElementById("fps-changelog-list");
+  if (changelog) {
+    changelog.innerHTML = FPS_SURUM_NOTLARI.map((entry) => {
+      const list = aktifDil === "en" ? entry.maddeler_en : entry.maddeler;
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-ver">${entry.surum}</span>
+            <span class="changelog-date">${entry.tarih}</span>
+          </div>
+          <ul>${list.map((m) => `<li>${m}</li>`).join("")}</ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("fps-faq-list");
+  if (faqList) {
+    faqList.innerHTML = FPS_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+// ============================================================
+// SRYC Zoom — Dürbünsüz Zoom Behavior Pack Sayfası
+// ============================================================
+const ZOOM_ONE_CIKANLAR = [
+  { baslik: "Dürbünsüz Gerçek Zoom", baslik_en: "Spyglass-Free True Zoom", aciklama: "Elin boşken veya herhangi bir eşya tutarken 25° FOV (~2.8×) yakınlaştırma yapar; siyah dürbün çerçevesi çıkmaz.", aciklama_en: "Zoom to 25° FOV (~2.8×) with empty hands or any item — no dark spyglass border obstructing your screen." },
+  { baslik: "Çift Eğilme Tetikleyici", baslik_en: "Double-Sneak Trigger", aciklama: "PC'de Shift ×2, Android'de Eğil ×2 (0.70 sn pencere) ile açıp kapatılır; köprü kurarken basılı tutmada yanlışlıkla tetiklenmez.", aciklama_en: "Toggle with Shift ×2 on PC or Crouch ×2 on Android (0.70s window); holding sneak while bridging never triggers falsely." },
+  { baslik: "Kişisel FOV Korunur", baslik_en: "Preserves Personal FOV", aciklama: "Zoom kapandığında sabit 70° yerine fov_clear 0.16 out_cubic çalıştırılır; 60°, 80°, 90° veya 110° FOV ayarınız bozulmaz.", aciklama_en: "Runs fov_clear 0.16 out_cubic on exit so your personal FOV (60°, 80°, 90°, 110°) is always restored smoothly." },
+  { baslik: "Yumuşak Geçiş & Sıfır Yük", baslik_en: "Smooth Easing & Zero Lag", aciklama: "0.16 sn out_cubic geçişi ve oyuncu başına tick başına yalnızca tek bir isSneaking kenar kontrolü içerir.", aciklama_en: "0.16s out_cubic easing with only a single boolean edge check per player per tick." },
+  { baslik: "Komut & Makro Desteği", baslik_en: "Command & Macro Support", aciklama: "/scriptevent sryc:zoom [10-60|toggle|off] ile özel FOV seviyelerine (ör. 15° süper zoom) tek komutla geçilebilir.", aciklama_en: "Use /scriptevent sryc:zoom [10-60|toggle|off] in command blocks or PC macros for custom zoom levels." },
+  { baslik: "Temiz Yaşam Döngüsü", baslik_en: "Clean Lifecycle Cleanup", aciklama: "0.30 sn çift tetiklenme koruması, yeniden doğuş (playerSpawn) ve çıkış (playerLeave) temizliği sayesinde zoom takılı kalmaz.", aciklama_en: "0.30s debounce cooldown plus playerSpawn & playerLeave cleanup prevents stuck zoom states." }
+];
+
+const ZOOM_OGELER = [
+  { ad: "Windows (PC) Kullanımı", ad_en: "Windows (PC) Usage", kat: "Kontroller", kat_en: "Controls", ozet: "Shift tuşuna 0.70 sn içinde 2 kez basarak zoom açılır (~2.8×, 25° FOV); tekrar Shift ×2 ile yumuşakça kapanır.", ozet_en: "Press Shift twice within 0.70s to toggle zoom (~2.8×, 25° FOV); press Shift ×2 again to smoothly clear." },
+  { ad: "Android (Mobil) Kullanımı", ad_en: "Android (Mobile) Usage", kat: "Kontroller", kat_en: "Controls", ozet: "Basılı-tut modunda eğilmeye 2 hızlı dokunuş; varsayılan aç/kapa (toggle) modunda 2 kez eğilme başlangıcı (aç→kapa→aç) zoom'u tetikler.", ozet_en: "Two quick taps in hold-to-sneak mode, or two sneak starts (on→off→on) in default Android toggle mode." },
+  { ad: "Zoom Aç / Kapa Komutu", ad_en: "Toggle Zoom Command", kat: "Komutlar", kat_en: "Commands", ozet: "/scriptevent sryc:zoom toggle (veya boş mesaj) ile mevcut zoom durumunu tersine çevirir.", ozet_en: "Run /scriptevent sryc:zoom toggle (or empty message) to toggle zoom on/off." },
+  { ad: "Özel FOV Komutu", ad_en: "Custom FOV Command", kat: "Komutlar", kat_en: "Commands", ozet: "/scriptevent sryc:zoom 15 — 10° ile 60° arası istenen FOV değerine yumuşak geçiş yapar (sınırlar otomatik kırpılır).", ozet_en: "Run /scriptevent sryc:zoom 15 to smoothly zoom to any clamped FOV between 10° and 60°." },
+  { ad: "Zoom Kapat / Sıfırla Komutu", ad_en: "Clear / Reset Zoom Command", kat: "Komutlar", kat_en: "Commands", ozet: "/scriptevent sryc:zoom off (veya reset / clear) ile kamera oyuncunun kişisel FOV ayarına döner.", ozet_en: "Run /scriptevent sryc:zoom off (or reset / clear) to return smoothly to the player's own FOV." },
+  { ad: "Kamera Motoru & Uyumluluk", ad_en: "Camera Engine & Compatibility", kat: "Teknik", kat_en: "Technical", ozet: "Bedrock 1.21.100+ /camera @s fov_set & fov_clear kullanır. @minecraft/server 1.15.0 ile 1.21.100–1.26.x arası uyumlu (isValid 1.x/2.x güvenli).", ozet_en: "Uses Bedrock 1.21.100+ /camera @s fov_set & fov_clear with @minecraft/server 1.15.0 and safe 1.x/2.x isValid checks." }
+];
+
+const ZOOM_SURUM_NOTLARI = [
+  {
+    surum: "v1.0.0",
+    tarih: "2026-12-31",
+    maddeler: [
+      "İlk sürüm yayınlandı: Android & Windows uyumlu tek .mcpack (16.5 KB, 6 dosya).",
+      "Çift eğilme (Shift ×2 / Eğil ×2) ile dürbünsüz 25° FOV (~2.8×) yumuşak zoom (0.16s out_cubic) eklendi.",
+      "Kişisel FOV korumalı fov_clear, /scriptevent sryc:zoom komutları, TR/EN dil dosyaları ve özel 256×256 ikon eklendi."
+    ],
+    maddeler_en: [
+      "Initial release: Android & Windows .mcpack (16.5 KB, 6 files).",
+      "Added double-sneak (Shift ×2 / Crouch ×2) spyglass-free 25° FOV (~2.8×) smooth zoom (0.16s out_cubic).",
+      "Added personal-FOV fov_clear reset, /scriptevent sryc:zoom commands, TR/EN translations & custom 256×256 icon."
+    ]
+  }
+];
+
+const ZOOM_SSS = [
+  {
+    soru: "PC'de C veya Z gibi özel bir tuşa atanabiliyor mu?",
+    soru_en: "Can it be bound to a custom PC key like C or Z?",
+    cevap: "Minecraft Bedrock'un resmi Script API'si yeni klavye tuşu tanımlamaya izin vermiyor. Bu yüzden hem PC'de hem mobilde ek program gerektirmeden çalışan <strong>çift eğilme</strong> kullanılıyor. Sadece Windows'ta istersen dışarıdan küçük bir AutoHotkey makrosuyla bir tuşa <code>Shift ×2</code> atayabilirsin.",
+    cevap_en: "Bedrock's official Script API does not allow registering brand-new custom keybinds, so <strong>double-sneak</strong> works natively across both PC and mobile. On Windows you can optionally bind a key like C/Z to double-tap Shift via an external macro tool."
+  },
+  {
+    soru: "Başarımlar kapanır mı?",
+    soru_en: "Does it disable achievements?",
+    cevap: "Evet. <strong>SRYC Zoom</strong> bir <strong>Behavior Pack (Script API)</strong> olduğu için dünya ayarlarından açılır ve normal dünyalarda başarımları kapatabilir. <strong>SRYC FPS Boost</strong> ise ayrı tutulduğu için tek başına başarımları kapatmaz.",
+    cevap_en: "Yes — because <strong>SRYC Zoom</strong> is a <strong>Behavior Pack (Script API)</strong>, enabling it on a world may disable achievements. <strong>SRYC FPS Boost</strong> stays separate so it remains achievement-safe."
+  },
+  {
+    soru: "Hangi Minecraft sürümü gerekir?",
+    soru_en: "Which Minecraft version is required?",
+    cevap: "<code>/camera ... fov_set</code> ve <code>fov_clear</code> komutları <strong>Minecraft Bedrock 1.21.100</strong> sürümünde eklendiği için <strong>1.21.100 ve üzeri</strong> (1.26.x dahil) gerekir.",
+    cevap_en: "Requires <strong>Minecraft Bedrock 1.21.100+</strong> (including 1.26.x), where <code>/camera ... fov_set</code> and <code>fov_clear</code> were introduced."
+  },
+  {
+    soru: "Diğer eklentilerle çakışır mı?",
+    soru_en: "Does it conflict with other add-ons?",
+    cevap: "<strong>SRYC FPS Boost</strong> ve çoğu paketle sorunsuz çalışır. Ancak <em>Taktik Cephanelik</em> gibi çift eğilmeyi dinleyen başka bir Behavior Pack ile aynı anda kullanırsan elinde silah varken ikisi birlikte tetiklenebilir.",
+    cevap_en: "It pairs cleanly with <strong>SRYC FPS Boost</strong> and most packs. If combined with another add-on that also listens to double-sneak (such as Tactical Arsenal while holding a gun), both actions may trigger together."
+  }
+];
+
+let zoomAktifKategori = "Tümü";
+let zoomArama = "";
+
+function setupZoomSearch() {
+  const input = document.getElementById("zoom-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    zoomArama = input.value;
+    renderZoomItems();
+  });
+}
+
+function renderZoomItems() {
+  const grid = document.getElementById("zoom-items-grid");
+  const empty = document.getElementById("zoom-items-empty");
+  const badge = document.getElementById("zoom-count-badge");
+  if (!grid) return;
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const q = zoomArama.trim().toLocaleLowerCase(locale);
+  const filtered = ZOOM_OGELER.filter((item) => {
+    const kMatch = zoomAktifKategori === "Tümü" || item.kat === zoomAktifKategori;
+    if (!kMatch) return false;
+    if (!q) return true;
+    const hay = `${item.ad} ${item.ad_en || ""} ${item.kat} ${item.kat_en || ""} ${item.ozet} ${item.ozet_en || ""}`.toLocaleLowerCase(locale);
+    return hay.includes(q);
+  });
+
+  if (badge) badge.textContent = t("zoom_badge_all")(ZOOM_OGELER.length);
+  if (filtered.length === 0) {
+    grid.innerHTML = "";
+    if (empty) empty.hidden = false;
+    return;
+  }
+  if (empty) empty.hidden = true;
+  grid.innerHTML = filtered.map((item) => `
+    <article class="item-card">
+      <div class="item-body">
+        <span class="item-cat">${aktifDil === "en" ? item.kat_en : item.kat}</span>
+        <h3>${pickLang(item, "ad")}</h3>
+        <p>${pickLang(item, "ozet")}</p>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderZoomPage() {
+  const dlBtn = document.getElementById("zoom-download-btn");
+  const dlText = document.getElementById("zoom-download-btn-text");
+  const note = document.getElementById("zoom-download-note");
+  const badge = document.getElementById("zoom-hero-badge");
+  const metaV = document.getElementById("zoom-meta-version");
+  const metaS = document.getElementById("zoom-meta-size");
+  const metaG = document.getElementById("zoom-meta-game");
+
+  if (dlBtn) { dlBtn.href = ZOOM_YOLU; dlBtn.download = ZOOM_DOSYA_ADI; }
+  if (dlText) dlText.textContent = t("zoom_btn_download");
+  if (badge) badge.textContent = t("zoom_hero_badge");
+  if (metaV) metaV.textContent = `v${ZOOM_SURUM}`;
+  if (metaS) metaS.textContent = ZOOM_DOSYA_BOYUTU;
+  if (metaG) metaG.textContent = "Bedrock 1.21.100+";
+
+  if (dlBtn && !dlBtn.dataset.bound) {
+    dlBtn.dataset.bound = "1";
+    dlBtn.addEventListener("click", () => { if (note) note.textContent = t("zoom_downloading"); });
+  }
+
+  const videoHost = document.getElementById("zoom-video-showcase");
+  if (videoHost) {
+    if (ZOOM_YT_ID) {
+      videoHost.innerHTML = `
+        <div class="video-frame-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/${ZOOM_YT_ID}"
+            title="SRYC Zoom v1.0 Tanıtım Videosu"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="video-actions">
+          <a href="https://youtu.be/${ZOOM_YT_ID}" target="_blank" rel="noopener noreferrer" class="btn-secondary">${t("video_watch_yt")}</a>
+        </div>
+      `;
+    } else {
+      videoHost.innerHTML = `
+        <div class="video-placeholder-card">
+          <img src="assets/ekran/banner_zoom.jpg" alt="SRYC Zoom v1.0 Önizleme" loading="lazy" />
+          <div class="video-placeholder-inner">
+            <span class="video-placeholder-badge">${t("zoom_video_soon_badge")}</span>
+            <h3>${t("zoom_video_soon_title")}</h3>
+            <p>${t("zoom_video_soon_desc")}</p>
+            <a href="#katalog" class="btn-secondary">${t("zoom_cta_list")}</a>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  const featGrid = document.getElementById("zoom-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = ZOOM_ONE_CIKANLAR.map((f) => `
+      <article class="featured-card">
+        <h3>${pickLang(f, "baslik")}</h3>
+        <p>${pickLang(f, "aciklama")}</p>
+      </article>
+    `).join("");
+  }
+
+  const filters = document.getElementById("zoom-category-filters");
+  if (filters) {
+    const cats = [
+      { key: "Tümü", label: aktifDil === "en" ? "All" : "Tümü" },
+      { key: "Kontroller", label: aktifDil === "en" ? "Controls" : "Kontroller" },
+      { key: "Komutlar", label: aktifDil === "en" ? "Commands" : "Komutlar" },
+      { key: "Teknik", label: aktifDil === "en" ? "Technical" : "Teknik" }
+    ];
+    filters.innerHTML = cats.map((c) => `
+      <button type="button" class="filter-btn${zoomAktifKategori === c.key ? " active" : ""}" data-cat="${c.key}" role="tab" aria-selected="${zoomAktifKategori === c.key}">
+        ${c.label}
+      </button>
+    `).join("");
+    filters.querySelectorAll(".filter-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        zoomAktifKategori = b.dataset.cat;
+        renderZoomPage();
+      });
+    });
+  }
+
+  renderZoomItems();
+
+  const changelog = document.getElementById("zoom-changelog-list");
+  if (changelog) {
+    changelog.innerHTML = ZOOM_SURUM_NOTLARI.map((entry) => {
+      const list = aktifDil === "en" ? entry.maddeler_en : entry.maddeler;
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-ver">${entry.surum}</span>
+            <span class="changelog-date">${entry.tarih}</span>
+          </div>
+          <ul>${list.map((m) => `<li>${m}</li>`).join("")}</ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("zoom-faq-list");
+  if (faqList) {
+    faqList.innerHTML = ZOOM_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>

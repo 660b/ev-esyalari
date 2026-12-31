@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T6W0EK3BWT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T6W0EK3BWT');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SRYC Zoom (BP) — Dürbünsüz Zoom Add-On — SRYC</title>
+  <meta name="description" content="SRYC Zoom v1.0: Minecraft Bedrock 1.21.100+ (Android &amp; Windows) için dürbünsüz, yumuşak geçişli OptiFine tarzı zoom eklentisi! Hızlıca 2 kez eğilerek (Shift ×2 / Eğil ×2) yakınlaştır." />
+  <meta name="theme-color" content="#141210" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="SRYC" />
+  <meta property="og:title" content="SRYC Zoom v1.0 — Dürbünsüz Zoom Add-On — SRYC" />
+  <meta property="og:description" content="Android ve Windows'ta çift eğilme (Shift ×2 / Eğil ×2) ile yumuşak 2.8× yakınlaştırma. Kişisel FOV korunur. Ücretsiz .mcpack indir." />
+  <meta property="og:image" content="assets/ekran/banner_zoom.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SRYC Zoom v1.0 — Dürbünsüz Zoom Add-On — SRYC" />
+  <meta name="twitter:description" content="SRYC Zoom Behavior Pack — Minecraft Bedrock." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b1e26'/%3E%3Ccircle cx='7' cy='7' r='4' fill='none' stroke='%2326f2a2' stroke-width='2'/%3E%3Cline x1='10' y1='10' x2='14' y2='14' stroke='%2338d9ff' stroke-width='2'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="zoom">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SRYC Ana Sayfa">
+        <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="5" fill="#1e1915" stroke="#4a4136" stroke-width="1"/>
+          <polygon points="12,4 19,8 12,12 5,8" fill="#e06d3b"/>
+          <polygon points="5,8 12,12 12,20 5,16" fill="#9c4824"/>
+          <polygon points="19,8 12,12 12,20 19,16" fill="#d4a853"/>
+        </svg>
+        <span class="brand-name">SRYC</span>
+      </a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="index.html?kategori=eklenti#eklentiler" data-nav-cat="eklenti" class="active" aria-current="page" data-i18n="nav_addons">Eklentiler</a>
+        <a href="index.html?kategori=texture#eklentiler" data-nav-cat="texture" data-i18n="nav_textures">Textureler</a>
+        <a href="index.html?kategori=harita#eklentiler" data-nav-cat="harita" data-i18n="nav_maps">Haritalar</a>
+        <a href="index.html#hakkinda" data-i18n="nav_about">Hakkında</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="nav-search-toggle" class="nav-search-btn" aria-expanded="false" aria-controls="nav-search-panel" aria-label="Ara">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <span data-i18n="nav_search">Ara</span>
+        </button>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Dil değiştir / Switch language">
+          <span class="lang-opt" data-lang="tr">TR</span>
+          <span class="lang-sep">|</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+      </div>
+    </div>
+    <div id="nav-search-panel" class="nav-search-panel" hidden>
+      <div class="container nav-search-panel-inner">
+        <form id="nav-search-form" class="nav-search-form" role="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Eklenti, texture veya harita ara..." autocomplete="off" />
+          <button type="button" id="nav-search-close" class="nav-search-close" aria-label="Kapat">×</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" hidden></div>
+      </div>
+    </div>
+  </header>
+  <nav class="page-subnav" aria-label="Sayfa Bölümleri">
+    <div class="container page-subnav-inner">
+      <a href="index.html#eklentiler" class="subnav-back" data-i18n="nav_back">← Eklentiler</a>
+      <a href="#tanitim-videosu" data-i18n="nav_video">Video</a>
+      <a href="#one-cikanlar" data-i18n="nav_featured">Öne Çıkanlar</a>
+      <a href="#katalog" data-i18n="zoom_nav_catalog">Özellikler &amp; Komutlar</a>
+      <a href="#surum-notlari" data-i18n="nav_changelog">Neler Yeni</a>
+      <a href="#kurulum" data-i18n="nav_install">Kurulum</a>
+      <a href="#sss" data-i18n="nav_faq">SSS</a>
+      <a href="#indir" class="subnav-cta" data-i18n="nav_download">İndir</a>
+    </div>
+  </nav>
+
+  <div class="ad-slot ad-slot-top" data-ad-slot="top" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="indir">
+      <div class="container hero-inner">
+        <nav class="breadcrumb" aria-label="Sayfa Yolu">
+          <a href="index.html">SRYC</a>
+          <span aria-hidden="true">/</span>
+          <a href="index.html#eklentiler" data-i18n="nav_addons">Eklentiler</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="addon_zoom_name">SRYC Zoom</span>
+        </nav>
+        <div class="hero-badge" id="zoom-hero-badge">Minecraft Bedrock 1.21.100+ • v1.0.0 • Android &amp; Windows • Ücretsiz</div>
+        <h1 data-i18n="zoom_title">SRYC Zoom — Behavior Pack</h1>
+        <div class="hero-banner-wrap">
+          <img src="assets/ekran/banner_zoom.jpg" alt="SRYC Zoom v1.0 — Çift eğilme ile dürbünsüz 2.8x yakınlaştırma" class="hero-banner" />
+        </div>
+        <p class="hero-desc" data-i18n="zoom_desc">
+          Dürbün (Spyglass) gerektirmeden <strong>OptiFine tarzı yumuşak zoom!</strong> Android ve Windows'ta hızlıca <strong>2 kez eğilerek</strong> (<code>Shift ×2</code> / <code>Eğil ×2</code>) <strong>25° FOV (~2.8×)</strong> yakınlaştır; tekrar çift eğildiğinde <code>fov_clear</code> ile <strong>kendi kişisel FOV ayarına</strong> akıcı biçimde (<code>0.16s out_cubic</code>) geri döner. Ayrıca komut blokları ve makrolar için <code>/scriptevent sryc:zoom</code> desteği içerir!
+        </p>
+        <div class="hero-actions">
+          <a href="indir/SRYC_Zoom_BP_v1.0.mcpack" id="zoom-download-btn" class="btn-download" download="SRYC_Zoom_BP_v1.0.mcpack">
+            <span class="btn-icon" aria-hidden="true">⬇</span>
+            <span id="zoom-download-btn-text">Ücretsiz İndir .mcpack (Android &amp; Windows)</span>
+          </a>
+          <a href="fps-boost.html" class="btn-secondary btn-download-zip" data-i18n="zoom_pair_fps">
+            + SRYC FPS Boost (RP)
+          </a>
+          <div class="download-meta" aria-label="Paket Bilgileri">
+            <span class="meta-pill" id="zoom-meta-version">v1.0.0</span>
+            <span class="meta-pill" id="zoom-meta-size">16.5 KB</span>
+            <span class="meta-pill meta-pill-game" id="zoom-meta-game">Bedrock 1.21.100+</span>
+            <span class="meta-pill" data-i18n="meta_platforms">Windows &amp; Mobil</span>
+          </div>
+        </div>
+        <div class="hero-subactions">
+          <a href="#katalog" class="btn-secondary" data-i18n="zoom_cta_list">Özellikleri İncele</a>
+          <a href="#kurulum" class="btn-secondary" data-i18n="ev_cta_install">Nasıl Kurulur?</a>
+          <a href="index.html#eklentiler" class="btn-secondary" data-i18n="ev_cta_back">← Tüm Eklentiler</a>
+        </div>
+        <p id="zoom-download-note" class="download-note" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section" id="tanitim-videosu">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="video_heading">Tanıtım Videosu</h2>
+          <p data-i18n="zoom_video_sub">Çift eğilme ile dürbünsüz 2.8× yakınlaştırma ve yumuşak kamera geçişlerinin tanıtım videosu yakında burada olacak.</p>
+        </div>
+        <div id="zoom-video-showcase" class="video-showcase"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="one-cikanlar">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="featured_heading">Öne Çıkanlar</h2>
+          <p data-i18n="zoom_featured_sub">Sıfır performans yüküyle hem mobilde hem bilgisayarda çalışan akıcı kamera zoom sistemi.</p>
+        </div>
+        <div id="zoom-featured-grid" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="katalog">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-i18n="zoom_catalog_heading">Özellikler &amp; Kullanım</span> <span id="zoom-count-badge" class="count-badge"></span></h2>
+          <p data-i18n="zoom_catalog_sub">Kategori seçebilir veya arama yaparak çift eğilme kontrollerini, kamera ayarlarını ve /scriptevent komutlarını inceleyebilirsin.</p>
+        </div>
+
+        <div class="items-controls">
+          <div id="zoom-category-filters" class="category-filters" role="tablist" aria-label="Zoom Kategorileri"></div>
+          <div class="search-wrap">
+            <label for="zoom-search" class="sr-only" data-i18n="zoom_search_label">Özellik veya komut ara</label>
+            <input
+              type="search"
+              id="zoom-search"
+              class="search-input"
+              placeholder="Ara... (ör. çift eğilme, fov, android, shift, scriptevent, makro)"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div id="zoom-items-grid" class="items-grid"></div>
+        <p id="zoom-items-empty" class="items-empty" data-i18n="zoom_empty" hidden>Aramanıza uygun özellik veya komut bulunamadı.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="surum-notlari">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="changelog_heading">Neler Yeni?</h2>
+          <p data-i18n="changelog_sub">Sürüm geçmişi ve pakete eklenen özellikler.</p>
+        </div>
+        <div id="zoom-changelog-list" class="changelog-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kurulum">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="install_heading">Nasıl Kurulur?</h2>
+          <p data-i18n="install_sub">4 basit adımda dünyana ekleyip hemen kullanmaya başlayabilirsin.</p>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step_1_title">Dosyayı İndir</h3>
+            <p data-i18n="zoom_step_1_desc">Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>SRYC_Zoom_BP_v1.0.mcpack</code> dosyasını (16.5 KB) indir.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step_2_title">Dokun / Çift Tıkla ve İçe Aktar</h3>
+            <p data-i18n="step_2_desc">İndirdiğin <code>.mcpack</code> dosyasına mobilde dokun veya bilgisayarda çift tıkla; Minecraft Bedrock otomatik açılır ve paketi içe aktarır.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="zoom_step_3_title">Behavior Pack'i Etkinleştir</h3>
+            <p data-i18n="zoom_step_3_desc">Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>SRYC Zoom (BP) v1.0</em> paketini etkinleştir.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="zoom_step_4_title">Çift Eğilerek Kullan</h3>
+            <p data-i18n="zoom_step_4_desc">Windows'ta <strong>Shift ×2</strong>, Android'de <strong>Eğil ×2</strong> (toggle modda aç→kapa→aç) yaparak zoom'u açıp kapat!</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sss">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faq_heading">Sık Sorulan Sorular</h2>
+          <p data-i18n="faq_sub">Uyumluluk, bilinen sınırlar ve kullanım hakkında merak edilenler.</p>
+        </div>
+        <div id="zoom-faq-list" class="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Görsel Önizleme" hidden>
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Kapat">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand" data-i18n="footer_zoom_brand">SRYC — SRYC Zoom Behavior Pack</p>
+      <p class="footer-disclaimer" data-i18n="footer_disclaimer">
+        Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
