@@ -66,6 +66,17 @@ const HAYVANLAR_INDIRME_YOLU = `indir/${HAYVANLAR_INDIRME_DOSYA_ADI}`;
 const HAYVANLAR_INDIRME_ZIP_ADI = `Hayvanlar_v${HAYVANLAR_SURUM}.zip`;
 const HAYVANLAR_INDIRME_ZIP_YOLU = `indir/${HAYVANLAR_INDIRME_ZIP_ADI}`;
 
+// SRYC Shader Texture Pack — YouTube linki geldiğinde sadece TEXTURE_YT_ID içine video kimliğini yazın (ör. "dQw4w9WgXcQ")
+const TEXTURE_SURUM = "3.1.0";
+const TEXTURE_OYUN_SURUMU = "Minecraft Bedrock 1.21.130+";
+const TEXTURE_WIN_BOYUT = "26.3 MB";
+const TEXTURE_AND_BOYUT = "8.0 MB";
+const TEXTURE_WIN_DOSYA_ADI = "SRYC_Shader_Windows_256x_v3.1.mcpack";
+const TEXTURE_WIN_YOLU = `indir/${TEXTURE_WIN_DOSYA_ADI}`;
+const TEXTURE_AND_DOSYA_ADI = "SRYC_Shader_Android_128x_v3.1.mcpack";
+const TEXTURE_AND_YOLU = `indir/${TEXTURE_AND_DOSYA_ADI}`;
+const TEXTURE_YT_ID = "jl7H-v4Ndws";
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -98,7 +109,7 @@ const UI_TEXT = {
     home_cta_about: "SRYC Hakkında",
     addons_heading: "Eklentiler",
     addons_sub: "İncelemek ve indirmek istediğin eklenti kartına tıkla.",
-    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC, Silahlar, Survival+, Golemler, Güvenlik, Hayvanlar)",
+    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC, Silahlar, Survival+, Golemler, Güvenlik, Hayvanlar, Texture)",
     addons_empty: "Aramanıza uygun eklenti bulunamadı.",
     addons_live_badge: (n) => `${n} Yayında`,
     addon_open_cta: "Eklenti Sayfasına Git & İndir →",
@@ -332,6 +343,42 @@ const UI_TEXT = {
     hayvanlar_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Hayvanlar Modu (BP)</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
     hayvanlar_step_4_title: "Rehberi Aç ve Keşfe Başla",
     hayvanlar_step_4_desc: "Çalışma masasında <strong>1 Kitap + 1 Tüy</strong> ile <em>Hayvanlar Rehberi</em>'ni üret; biyomları dolaş, hayvanları keşfet, yakalama filesi/kova/kafes kullan ve özel ekipmanları üret!",
+    title_texture: "SRYC Shader — Texture Pack — SRYC",
+    footer_texture_brand: "SRYC — SRYC Shader Texture Pack",
+    nav_compare: "Öncesi / Sonrası",
+    nav_texture_catalog: "Dokular & Özellikler",
+    addon_texture_name: "Texture",
+    texture_title: "SRYC Shader — Texture Pack",
+    texture_desc: "Minecraft Bedrock'ın klasik <strong>blok formlarını koruyarak</strong> gerçekçiliği en üst seviyeye taşıyan <strong>SRYC Shader v3.1!</strong> <strong>169 gerçekçi PBR doku seti</strong>, derin <strong>DirectX (-Y) normal map</strong> kabartmaları, ayna gibi <strong>metal &amp; mücevher yansımaları</strong>, kendinden <strong>parlayan (emissive)</strong> bloklar, belirgin serin <strong>gölgeler</strong>, <strong>oval güneş &amp; 8 evreli yuvarlak ay</strong>, dikişsiz <strong>3D kümülüs bulutlu gökyüzü</strong>, kristal <strong>kostikli su</strong> ve <strong>82 biyoma</strong> özel ACES renk düzenleme!",
+    texture_hero_badge: `${TEXTURE_OYUN_SURUMU} • v${TEXTURE_SURUM} • Windows RTX/VV & Android VV • Ücretsiz`,
+    texture_btn_win: `Windows 256× İndir .mcpack (RTX + VV)`,
+    texture_btn_and: `Android 128× İndir .mcpack (VV)`,
+    texture_downloading_win: `${TEXTURE_WIN_DOSYA_ADI} indiriliyor...`,
+    texture_downloading_and: `${TEXTURE_AND_DOSYA_ADI} indiriliyor...`,
+    texture_cta_compare: "Öncesi / Sonrası Dene",
+    texture_video_sub: "SRYC Shader v3.1 öncesi/sonrası karşılaştırmasını, dinamik gölgeleri, 3D kümülüs bulutlarını ve gerçekçi PBR bloklarını tanıtım videosunda izleyin.",
+    texture_video_soon_badge: "YOUTUBE VİDEOSU BEKLENİYOR",
+    texture_video_soon_title: "Tanıtım Videosu Çok Yakında",
+    texture_video_soon_desc: "Öncesi/sonrası animasyonu hazırlandı ve YouTube'a yüklendikten hemen sonra burada oynatılacak. O zamana kadar aşağıdaki canlı karşılaştırma kaydırıcısını deneyebilirsin!",
+    texture_compare_heading: "Öncesi / Sonrası Karşılaştırma",
+    texture_compare_sub: "Ortadaki altın çubuğu sağa-sola sürükleyerek Vanilla ve SRYC Shader v3.1 arasındaki farkı canlı karşılaştırın.",
+    texture_ba_before: "VANILLA",
+    texture_ba_after: "SRYC SHADER v3.1",
+    texture_cap_day: "Gündüz: Belirgin Gölgeler & Kristal Su",
+    texture_cap_sunset: "Gün Batımı: Altın Işık & Emissive Yansıma",
+    texture_cap_pbr: "256× PBR Blok Vitrini",
+    texture_featured_sub: "Blok formlarını bozmadan gerçekçiliği yükselten tüm grafik sistemleri.",
+    texture_catalog_heading: "Doku & Sistem Kataloğu",
+    texture_catalog_sub: "Kategori seçebilir veya arama yaparak 169 PBR doku seti, gökyüzü, gölge, su ve biyom özelliklerini inceleyebilirsin.",
+    texture_search_label: "Doku veya özellik ara",
+    texture_search_ph: "Doku veya özellik ara... (ör. altın, elmas, su, bulut, gölge, huş, nether)",
+    texture_empty: "Aramanıza uygun doku veya özellik bulunamadı.",
+    texture_badge_all: (n) => `${n} Özellik & Grup`,
+    texture_step_1_desc: `Bilgisayar için <strong>Windows 256× (${TEXTURE_WIN_DOSYA_ADI})</strong>, telefon için <strong>Android 128× (${TEXTURE_AND_DOSYA_ADI})</strong> dosyasını indir.`,
+    texture_step_3_title: "Kaynak Paketini Etkinleştir",
+    texture_step_3_desc: "<strong>Ayarlar → Genel Kaynaklar</strong> (veya dünya Kaynak Paketleri) bölümünden <em>SRYC Shader v3.1</em> paketini en üste taşıyıp etkinleştir.",
+    texture_step_4_title: "Vibrant Visuals veya RTX Aç",
+    texture_step_4_desc: "<strong>Ayarlar → Video → Grafik Modu</strong>'ndan <em>Vibrant Visuals</em> (Windows RTX kartta <em>Ray Tracing</em>) seç. <strong>Shadow Quality: High/Ultra</strong> önerilir.",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -356,7 +403,7 @@ const UI_TEXT = {
     home_cta_about: "About SRYC",
     addons_heading: "Add-Ons",
     addons_sub: "Click any add-on card to open its page and download.",
-    search_addon_ph: "Search add-ons... (e.g. Home Furniture, Boss, Vehicles, NPC, Security, Animals)",
+    search_addon_ph: "Search add-ons... (e.g. Home Furniture, Boss, Vehicles, NPC, Security, Animals, Texture)",
     addons_empty: "No add-ons matched your search.",
     addons_live_badge: (n) => `${n} Live`,
     addon_open_cta: "Open Add-On Page & Download →",
@@ -590,6 +637,42 @@ const UI_TEXT = {
     hayvanlar_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Hayvanlar Modu (BP)</em>. The Resource Pack links automatically.",
     hayvanlar_step_4_title: "Craft the Guide Book & Explore",
     hayvanlar_step_4_desc: "Craft the <strong>Animals Guide Book</strong> with <strong>1 Book + 1 Feather</strong>, explore biomes to unlock Pokedex entries, use cages/buckets/nets, and craft wildlife gear!",
+    title_texture: "SRYC Shader — Texture Pack — SRYC",
+    footer_texture_brand: "SRYC — SRYC Shader Texture Pack",
+    nav_compare: "Before / After",
+    nav_texture_catalog: "Textures & Systems",
+    addon_texture_name: "Texture",
+    texture_title: "SRYC Shader — Texture Pack",
+    texture_desc: "<strong>SRYC Shader v3.1</strong> upgrades Minecraft Bedrock visuals while <strong>preserving classic block forms!</strong> Includes <strong>169 realistic PBR texture sets</strong>, deep <strong>DirectX (-Y) normal maps</strong>, mirror-like <strong>metals &amp; gems</strong>, vibrant <strong>emissive blocks</strong>, deep crisp <strong>shadows</strong>, an <strong>oval sun &amp; 8-phase round moon</strong>, a seamless <strong>3D cumulus cloud skybox</strong>, crystal <strong>caustic water</strong>, and ACES color grading across <strong>82 biomes!</strong>",
+    texture_hero_badge: `${TEXTURE_OYUN_SURUMU} • v${TEXTURE_SURUM} • Windows RTX/VV & Android VV • Free`,
+    texture_btn_win: `Download Windows 256× .mcpack (RTX + VV)`,
+    texture_btn_and: `Download Android 128× .mcpack (VV)`,
+    texture_downloading_win: `Downloading ${TEXTURE_WIN_DOSYA_ADI}...`,
+    texture_downloading_and: `Downloading ${TEXTURE_AND_DOSYA_ADI}...`,
+    texture_cta_compare: "Try Before / After",
+    texture_video_sub: "Watch the SRYC Shader v3.1 before/after showcase, dynamic shadows, 3D cumulus skybox, and realistic PBR blocks.",
+    texture_video_soon_badge: "YOUTUBE VIDEO PENDING",
+    texture_video_soon_title: "Showcase Video Coming Soon",
+    texture_video_soon_desc: "The before/after showcase animation is ready and will play right here once uploaded to YouTube. Meanwhile, try the interactive comparison slider below!",
+    texture_compare_heading: "Before / After Comparison",
+    texture_compare_sub: "Drag the golden divider left or right to compare Vanilla vs. SRYC Shader v3.1 side by side.",
+    texture_ba_before: "VANILLA",
+    texture_ba_after: "SRYC SHADER v3.1",
+    texture_cap_day: "Daytime: Deep Shadows & Crystal Water",
+    texture_cap_sunset: "Sunset: Golden Light & Emissive Reflections",
+    texture_cap_pbr: "256× PBR Material Showcase",
+    texture_featured_sub: "Every graphical upgrade keeping Minecraft's iconic block forms intact.",
+    texture_catalog_heading: "Texture & System Catalog",
+    texture_catalog_sub: "Filter by category or search to explore 169 PBR texture sets, skybox, shadows, water, and biome configs.",
+    texture_search_label: "Search textures or features",
+    texture_search_ph: "Search textures or features... (e.g. gold, diamond, water, cloud, shadow, birch, nether)",
+    texture_empty: "No textures or features matched your search.",
+    texture_badge_all: (n) => `${n} Features & Groups`,
+    texture_step_1_desc: `Download <strong>Windows 256× (${TEXTURE_WIN_DOSYA_ADI})</strong> for PC or <strong>Android 128× (${TEXTURE_AND_DOSYA_ADI})</strong> for mobile.`,
+    texture_step_3_title: "Activate the Resource Pack",
+    texture_step_3_desc: "Open <strong>Settings → Global Resources</strong> (or world Resource Packs), move <em>SRYC Shader v3.1</em> to the top, and activate it.",
+    texture_step_4_title: "Enable Vibrant Visuals or RTX",
+    texture_step_4_desc: "Go to <strong>Settings → Video → Graphics Mode</strong> and pick <em>Vibrant Visuals</em> (or <em>Ray Tracing</em> on RTX Windows GPUs). <strong>Shadow Quality: High/Ultra</strong> recommended.",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -750,6 +833,21 @@ const EKLENTILER = [
     aciklama: "47 özel 3D hayvan (savan, orman, kutup, okyanus, Avustralya, çiftlik, kuşlar & böcekler), 47 ayırt edilebilir spawn egg, Keşif/Pokedeks özellikli rehber kitabı, 7 adet 3D kuş kafesi, 5 akvaryum su kovası, 3 doğal yuva, yakalama filesi ve gergedan/köpekbalığı/ayı/kartal/balina ekipmanları!",
     aciklama_en: "47 custom 3D animals across savanna, forest, arctic, ocean, Australia, farm, birds & bugs! Includes 47 recognizable spawn eggs, Pokedex guide book, 7 3D bird cages, 5 aquarium water buckets, 3 natural nests, capture net, and custom wildlife armor, sword & 12-slot backpack!",
     gorsel: "assets/ekran/banner_hayvanlar.jpg",
+    ikon: "ev_esyalari"
+  },
+  {
+    ad: "SRYC Shader (Texture)",
+    ad_en: "SRYC Shader (Texture)",
+    sayfa: "texture.html",
+    surum: `v${TEXTURE_SURUM}`,
+    surum_en: `v${TEXTURE_SURUM}`,
+    oyunSurumu: TEXTURE_OYUN_SURUMU,
+    etiket: "169 PBR Doku • 256× Win RTX / 128× Android • 3D Bulut",
+    etiket_en: "169 PBR Sets • 256× Win RTX / 128× Android • 3D Skybox",
+    durum: "yayinda",
+    aciklama: "Blok formlarını koruyan gerçekçi PBR shader paketi! Belirgin serin gölgeler, oval güneş & 8 evreli yuvarlak ay, dikişsiz 3D kümülüs bulutlu gökyüzü, kristal kostikli su, ayna metaller, kendinden parlayan bloklar ve 82 biyoma özel ACES renk düzenleme!",
+    aciklama_en: "Vanilla-form realistic PBR shader pack! Deep crisp cool shadows, oval sun & 8-phase round moon, seamless 3D cumulus cloud skybox, crystal caustic water, mirror metals, emissive blocks, and ACES color grading for 82 biomes!",
+    gorsel: "assets/ekran/banner_texture.jpg",
     ikon: "ev_esyalari"
   },
   {
@@ -2225,7 +2323,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : t("title_ev")))))))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : (page === "texture" ? t("title_texture") : t("title_ev"))))))))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -2243,6 +2341,8 @@ function applyStaticTranslations() {
   if (silahlarSearch) silahlarSearch.placeholder = t("silahlar_search_ph");
   const splusSearch = document.getElementById("splus-search");
   if (splusSearch) splusSearch.placeholder = t("splus_search_ph");
+  const textureSearch = document.getElementById("texture-search");
+  if (textureSearch) textureSearch.placeholder = t("texture_search_ph");
   const golemSearch = document.getElementById("golem-search");
   if (golemSearch) golemSearch.placeholder = t("golem_search_ph");
   const guvenlikSearch = document.getElementById("guvenlik-search");
@@ -2658,6 +2758,10 @@ function renderAll() {
   }
   if (page === "hayvanlar") {
     renderHayvanlarPage();
+    return;
+  }
+  if (page === "texture") {
+    renderTexturePage();
     return;
   }
   setupDownloadSection();
@@ -3137,6 +3241,13 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (page === "hayvanlar") {
     setupHayvanlarSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "texture") {
+    setupTextureSearch();
+    setupBeforeAfterSlider();
     setupLightbox();
     renderAll();
     return;
@@ -6513,6 +6624,290 @@ function renderHayvanlarPage() {
       </div>
     `).join("");
 
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+// ============================================================
+// SRYC Shader — Texture Pack Sayfası
+// ============================================================
+const TEXTURE_ONE_CIKANLAR = [
+  { baslik: "Belirgin & Serin Gölgeler", baslik_en: "Deep Crisp Shadows", aciklama: "Yüksek güneş/ortam kontrastı, düşük sky.intensity (0.34), 22° eğimli güneş açısı ve ACES gölge ayarıyla ağaç altları ve duvar köşelerinde net, derin gölgeler.", aciklama_en: "High sun-to-ambient ratio, 0.34 sky intensity, 22° orbital offset, and lifted cool ACES grading for sharp, dramatic shadows." },
+  { baslik: "Oval Güneş, Ay & 3D Bulutlar", baslik_en: "Oval Sun, Moon & 3D Skybox", aciklama: "512× oval güneş, 8 evreli yuvarlak kraterli ay, dikişsiz yumuşak bulutlar ve 6 yüzlü 3D alt-gölgeli kümülüs bulut cubemap'i.", aciklama_en: "512× oval sun, 8-phase cratered round moon, soft clouds, and a seamless 6-face 3D shaded cumulus cubemap." },
+  { baslik: "169 Vanilla+ PBR Doku Seti", baslik_en: "169 Vanilla+ PBR Sets", aciklama: "Klasik 16×16 blok formunu korurken her hücreye mikro-pah, doğal gözenek/lif, DirectX (-Y) normal map ve 4-kanallı MERS ekler.", aciklama_en: "Preserves iconic 16×16 Minecraft silhouettes while adding micro-bevels, grain/pores, DirectX (-Y) normals, and 4-channel MERS." },
+  { baslik: "Kristal Su & Yansımalar", baslik_en: "Crystal Water & Caustics", aciklama: "Sığlarda altındaki blokları gösteren berrak su, uzun ipeksi dalgalar (sampleWidth: 0.64), animasyonlu kostikler ve ağaç/bulut yansıması.", aciklama_en: "Clear shallows revealing the seabed, silky long ripples, animated underwater caustics, and crisp sky/tree reflections." },
+  { baslik: "Windows RTX & Android VV", baslik_en: "Windows RTX & Android VV", aciklama: "Windows için 256×256 hibrit (pbr + raytraced), Android VRAM güvenliği için ayrı 128×128 Vibrant Visuals (pbr) paketi.", aciklama_en: "Dedicated 256×256 hybrid pack (pbr + raytraced) for Windows and VRAM-safe 128×128 Vibrant Visuals pack for Android." },
+  { baslik: "82 Biyoma Özel Atmosfer", baslik_en: "82 Custom Biome Profiles", aciklama: "Overworld, Çöl, Soğuk/Kar, Bataklık, Nether (5 biyom) ve The End için özel ışık, sis, su, renk ve cubemap bağlamaları.", aciklama_en: "Dedicated lighting, volumetric fog, water, color grading, and cubemap bindings across Overworld, Nether, and The End." }
+];
+
+const TEXTURE_OGELER = [
+  { ad: "Taş, Kaldırım & Tuğlalar", ad_en: "Stone, Cobble & Bricks", kat: "PBR Bloklar", kat_en: "PBR Blocks", ozet: "Taş, yosunlu/çatlak/oymalı taş tuğla, pişmiş kil tuğla, granit, diorit, andezit ve deepslate ailesi.", ozet_en: "Stone, mossy/cracked/chiseled stone bricks, clay bricks, granite, diorite, andesite, and the deepslate family." },
+  { ad: "Arazi, Kum & Buz", ad_en: "Terrain, Sand & Ice", kat: "PBR Bloklar", kat_en: "PBR Blocks", ozet: "Mikro-pahlı gri tonlamalı çimen üstü, toprak, kum, kumtaşı, çakıl, kar, buz ve mavi buz (SSS destekli).", ozet_en: "Micro-beveled grayscale grass top, dirt, sand, sandstone, gravel, snow, ice, and subsurface-lit blue ice." },
+  { ad: "Ahşap, Huş & Yapraklar", ad_en: "Wood, Birch & Foliage", kat: "PBR Bloklar", kat_en: "PBR Blocks", ozet: "6 odun tahtası + kiraz ahşabı, güneşte parlayan huş kabuğu, dantel gölgeli meşe/ladin/huş/kiraz yaprakları ve kitaplık.", ozet_en: "6 wood planks + cherry wood, sunlit-sheen birch bark, lace-shadow oak/spruce/birch/cherry leaves, and bookshelf." },
+  { ad: "Cevherler & Ham Bloklar", ad_en: "Ores & Raw Blocks", kat: "Metal & Mücevher", kat_en: "Metals & Gems", ozet: "Kömür, demir, bakır, altın, kızıltaş, lapis, elmas, zümrüt (+ tüm deepslate cevherleri) ve ham metal blokları.", ozet_en: "Coal, iron, copper, gold, redstone, lapis, diamond, emerald (+ all deepslate ores) and raw mineral blocks." },
+  { ad: "Ayna Metal & Mücevherler", ad_en: "Mirror Metals & Gems", kat: "Metal & Mücevher", kat_en: "Metals & Gems", ozet: "Yüksek metalness + düşük roughness ile demir, altın, 4 evreli bakır, elmas, zümrüt, lapis, kızıltaş, netherite, ametist ve kuvars.", ozet_en: "High metalness and low roughness for iron, gold, oxidized copper stages, diamond, emerald, lapis, redstone, netherite, amethyst & quartz." },
+  { ad: "Cam & Vitray Serisi", ad_en: "Glass & Stained Glass", kat: "Metal & Mücevher", kat_en: "Metals & Gems", ozet: "Şeffaf cam, renkli cam ve 13 vitray renginde ultra düşük pürüzlülük (roughness: 6) ve keskin yansımalar.", ozet_en: "Clear glass, tinted glass, and 13 stained glass colors with ultra-low roughness (6) and sharp specular highlights." },
+  { ad: "Kendinden Parlayan Işıklar", ad_en: "Emissive Light Blocks", kat: "Işık & Efekt", kat_en: "Lights & FX", ozet: "Glowstone, sea lantern, shroomlight, 3 froglight, redstone lamp, fenerler, meşaleler, magma, beacon, end rod, sculk ve crying obsidian.", ozet_en: "Glowstone, sea lantern, shroomlight, 3 froglights, redstone lamp, lanterns, torches, magma, beacon, end rod, sculk & crying obsidian." },
+  { ad: "Renkli Nokta Işıkları", ad_en: "Colored Local Lights", kat: "Işık & Efekt", kat_en: "Lights & FX", ozet: "local_lighting.json ile sıcak turuncu meşale/fener, camgöbeği ruh ateşi, kızıl redstone ve mor crying obsidian/ametist ışığı.", ozet_en: "Custom colored lights via local_lighting.json: warm torches/lanterns, cyan soul fire, crimson redstone & violet amethyst." },
+  { ad: "Oval Güneş & 8 Evreli Ay", ad_en: "Oval Sun & 8-Phase Moon", kat: "Gökyüzü & Su", kat_en: "Sky & Water", ozet: "512× altın koronalı oval güneş ve 1024×512 (4×2) kraterli yuvarlak ay evreleri sprite sheet'i.", ozet_en: "512× oval sun with golden corona and 1024×512 (4×2) cratered round moon phase sheet." },
+  { ad: "3D Kümülüs Bulut Skybox", ad_en: "3D Cumulus Cloud Skybox", kat: "Gökyüzü & Su", kat_en: "Sky & Water", ozet: "Üstü beyaz parlayan, altı serin gri-mavi gölgeli 6 yüzlü dikişsiz overworld_cubemap + pamuksu clouds.png.", ozet_en: "Seamless 6-face overworld_cubemap with bright tops and slate-grey undersides, plus fluffy tileable clouds.png." },
+  { ad: "Kristal Su & Kostikler", ad_en: "Crystal Water & Caustics", kat: "Gökyüzü & Su", kat_en: "Sky & Water", ozet: "Okyanus, tropikal, nehir, soğuk ve bataklık için 5 optik su profili: ipeksi dalgalar ve animasyonlu kostik ışıkları.", ozet_en: "5 optical water profiles (ocean, tropical, river, cold, swamp) with silky ripples and animated caustics." },
+  { ad: "Nether & The End Paketleri", ad_en: "Nether & The End", kat: "Gökyüzü & Su", kat_en: "Sky & Water", ozet: "Netherrack, basalt, blackstone, gilded blackstone, ancient debris, crimson/warped nylium, end stone, purpur ve kozmik flash.", ozet_en: "Netherrack, basalt, blackstone, gilded blackstone, ancient debris, crimson/warped nylium, end stone, purpur & End flash." }
+];
+
+const TEXTURE_SURUM_NOTLARI = [
+  {
+    surum: "v3.1.0",
+    tarih: "2026-12-31",
+    maddeler: [
+      "Gölgeler derinleştirildi: sun 175k lx, ambient 0.011, sky.intensity 0.34, 22° eğimli gölge açısı ve koyu serin ACES gölge eğrisi.",
+      "6 yüzlü dikişsiz 3D kümülüs bulutlu overworld_cubemap ve cubemaps/overworld.json eklendi.",
+      "Su pürüzsüzleştirildi (sampleWidth: 0.64, düşük bulanıklık, kostik gücü 5) — ağaç ve bulut yansımaları netleşti.",
+      "Yaprak şeffaflık boşlukları artırılarak (oak/birch %40) dantel yaprak gölgeleri güçlendirildi."
+    ],
+    maddeler_en: [
+      "Sharpened shadows: sun 175k lx, ambient 0.011, sky.intensity 0.34, 22° orbital offset, and deeper cool ACES shadows.",
+      "Added seamless 6-face 3D cumulus overworld_cubemap and cubemaps/overworld.json.",
+      "Smoothed lake water (sampleWidth: 0.64, clear shallows, caustics power 5) for sharper reflections.",
+      "Opened up leaf cutouts (oak/birch 40%) for crisp lacy canopy shadows."
+    ]
+  },
+  {
+    surum: "v3.0.0",
+    tarih: "2026-12-31",
+    maddeler: [
+      "Mod adı SRYC Shader olarak yenilendi; blok formlarını koruyan 169 Vanilla+ PBR doku seti üretildi.",
+      "Oval güneş, 8 evreli yuvarlak kraterli ay ve pamuksu dikişsiz bulutlar eklendi."
+    ],
+    maddeler_en: [
+      "Rebranded to SRYC Shader with 169 vanilla-form realistic PBR texture sets.",
+      "Added oval sun, 8-phase round cratered moon, and seamless soft oval clouds."
+    ]
+  }
+];
+
+const TEXTURE_SSS = [
+  {
+    soru: "Android ve Windows arasında hangi dosyayı indirmeliyim?",
+    soru_en: "Which file should I download for Android vs. Windows?",
+    cevap: "<strong>Windows PC</strong> için <strong>256× (.mcpack)</strong> sürümünü (hem Vibrant Visuals hem gerçek RTX destekler), <strong>Android / Mobil</strong> için VRAM taşması ve pembe doku riskini önleyen <strong>128× (.mcpack)</strong> sürümünü seçin.",
+    cevap_en: "Pick <strong>256× (.mcpack)</strong> on <strong>Windows PC</strong> (supports both Vibrant Visuals and RTX) and <strong>128× (.mcpack)</strong> on <strong>Android / Mobile</strong> to stay safely within mobile VRAM atlas limits."
+  },
+  {
+    soru: "Neden 2 ayrı paket var? Vanilla küp bulutlar görünürse ne yapmalıyım?",
+    soru_en: "What if Minecraft's blocky clouds overlap the skybox?",
+    cevap: "Bazı Vibrant Visuals sürümleri kendi küp bulut katmanını skybox'un üstüne çizebilir. <strong>Ayarlar → Video → Bulutlar</strong> seçeneğini kapatırsanız dikişsiz 3D kümülüs skybox tam olarak görünür.",
+    cevap_en: "Some Vibrant Visuals versions render boxy clouds over the skybox. Toggle <strong>Settings → Video → Clouds</strong> off to see the seamless 3D cumulus skybox clearly."
+  },
+  {
+    soru: "Windows RTX ile Android Vibrant Visuals arasında fark var mı?",
+    soru_en: "Is there a difference between Windows RTX and Android Vibrant Visuals?",
+    cevap: "Evet. Windows'ta DXR/RTX ekran kartınız varsa <strong>Ray Tracing</strong> tam ışın izleme (ekran dışı portal/sütun yansımaları ve çok sekmeli GI) verir; Android <strong>Vibrant Visuals</strong> ise ekran tabanlı yansıma (SSR), yönlü gölgeler, renkli ışıklar ve 128× PBR kullanır.",
+    cevap_en: "Yes. On Windows RTX GPUs, <strong>Ray Tracing</strong> enables full path-traced reflections and multi-bounce GI, while Android <strong>Vibrant Visuals</strong> uses SSR, directional shadows, colored local lights, and 128× PBR."
+  },
+  {
+    soru: "Başarımlar kapanır mı? Çok oyunculuda çalışır mı?",
+    soru_en: "Does it disable achievements or break multiplayer?",
+    cevap: "Hayır! SRYC Shader yalnızca bir <strong>Kaynak Paketi (Resource Pack)</strong> olduğu için başarımları kapatmaz ve sunucu/çok oyunculu dünyalarda sorunsuz çalışır.",
+    cevap_en: "No! SRYC Shader is purely a <strong>Resource Pack</strong>, so achievements remain enabled and it works smoothly in multiplayer."
+  }
+];
+
+let textureAktifKategori = "Tümü";
+let textureArama = "";
+
+function setupBeforeAfterSlider() {
+  const wrap = document.getElementById("texture-ba-compare");
+  const range = document.getElementById("texture-ba-range");
+  const beforeWrap = document.getElementById("texture-ba-before-wrap");
+  const handle = document.getElementById("texture-ba-handle");
+  if (!wrap || !range || !beforeWrap || !handle) return;
+
+  const update = (val) => {
+    const pct = Math.max(0, Math.min(100, Number(val)));
+    beforeWrap.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+    handle.style.left = `${pct}%`;
+  };
+  range.addEventListener("input", () => update(range.value));
+  update(range.value);
+}
+
+function setupTextureSearch() {
+  const input = document.getElementById("texture-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    textureArama = input.value;
+    renderTextureItems();
+  });
+}
+
+function renderTextureItems() {
+  const grid = document.getElementById("texture-items-grid");
+  const empty = document.getElementById("texture-items-empty");
+  const badge = document.getElementById("texture-count-badge");
+  if (!grid) return;
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const q = textureArama.trim().toLocaleLowerCase(locale);
+  const filtered = TEXTURE_OGELER.filter((item) => {
+    const kMatch = textureAktifKategori === "Tümü" || item.kat === textureAktifKategori;
+    if (!kMatch) return false;
+    if (!q) return true;
+    const hay = `${item.ad} ${item.ad_en || ""} ${item.kat} ${item.kat_en || ""} ${item.ozet} ${item.ozet_en || ""}`.toLocaleLowerCase(locale);
+    return hay.includes(q);
+  });
+
+  if (badge) badge.textContent = t("texture_badge_all")(TEXTURE_OGELER.length);
+  if (filtered.length === 0) {
+    grid.innerHTML = "";
+    if (empty) empty.hidden = false;
+    return;
+  }
+  if (empty) empty.hidden = true;
+  grid.innerHTML = filtered.map((item) => `
+    <article class="item-card">
+      <div class="item-body">
+        <span class="item-cat">${aktifDil === "en" ? item.kat_en : item.kat}</span>
+        <h3>${pickLang(item, "ad")}</h3>
+        <p>${pickLang(item, "ozet")}</p>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderTexturePage() {
+  const winBtn = document.getElementById("texture-download-win-btn");
+  const winText = document.getElementById("texture-download-win-text");
+  const andBtn = document.getElementById("texture-download-and-btn");
+  const andText = document.getElementById("texture-download-and-text");
+  const note = document.getElementById("texture-download-note");
+  const badge = document.getElementById("texture-hero-badge");
+  const metaV = document.getElementById("texture-meta-version");
+  const metaWin = document.getElementById("texture-meta-win-size");
+  const metaAnd = document.getElementById("texture-meta-and-size");
+  const metaG = document.getElementById("texture-meta-game");
+
+  if (winBtn) { winBtn.href = TEXTURE_WIN_YOLU; winBtn.download = TEXTURE_WIN_DOSYA_ADI; }
+  if (winText) winText.textContent = t("texture_btn_win");
+  if (andBtn) { andBtn.href = TEXTURE_AND_YOLU; andBtn.download = TEXTURE_AND_DOSYA_ADI; }
+  if (andText) andText.textContent = t("texture_btn_and");
+  if (badge) badge.textContent = t("texture_hero_badge");
+  if (metaV) metaV.textContent = `v${TEXTURE_SURUM}`;
+  if (metaWin) metaWin.textContent = `Win: ${TEXTURE_WIN_BOYUT}`;
+  if (metaAnd) metaAnd.textContent = `Android: ${TEXTURE_AND_BOYUT}`;
+  if (metaG) metaG.textContent = TEXTURE_OYUN_SURUMU;
+
+  if (winBtn && !winBtn.dataset.bound) {
+    winBtn.dataset.bound = "1";
+    winBtn.addEventListener("click", () => { if (note) note.textContent = t("texture_downloading_win"); });
+  }
+  if (andBtn && !andBtn.dataset.bound) {
+    andBtn.dataset.bound = "1";
+    andBtn.addEventListener("click", () => { if (note) note.textContent = t("texture_downloading_and"); });
+  }
+
+  // Video slot: shows real YouTube iframe as soon as TEXTURE_YT_ID is filled in!
+  const videoHost = document.getElementById("texture-video-showcase");
+  if (videoHost) {
+    if (TEXTURE_YT_ID) {
+      videoHost.innerHTML = `
+        <div class="video-frame-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/${TEXTURE_YT_ID}"
+            title="SRYC Shader v3.1 Tanıtım Videosu"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="video-actions">
+          <a href="https://youtu.be/${TEXTURE_YT_ID}" target="_blank" rel="noopener noreferrer" class="btn-secondary">${t("video_watch_yt")}</a>
+        </div>
+      `;
+    } else {
+      videoHost.innerHTML = `
+        <div class="video-placeholder-card">
+          <img src="assets/ekran/banner_texture.jpg" alt="SRYC Shader v3.1 Önizleme" loading="lazy" />
+          <div class="video-placeholder-inner">
+            <span class="video-placeholder-badge">${t("texture_video_soon_badge")}</span>
+            <h3>${t("texture_video_soon_title")}</h3>
+            <p>${t("texture_video_soon_desc")}</p>
+            <a href="#karsilastirma" class="btn-secondary">${t("texture_cta_compare")}</a>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  const featGrid = document.getElementById("texture-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = TEXTURE_ONE_CIKANLAR.map((f) => `
+      <article class="featured-card">
+        <h3>${pickLang(f, "baslik")}</h3>
+        <p>${pickLang(f, "aciklama")}</p>
+      </article>
+    `).join("");
+  }
+
+  const filters = document.getElementById("texture-category-filters");
+  if (filters) {
+    const cats = [
+      { key: "Tümü", label: aktifDil === "en" ? "All" : "Tümü" },
+      { key: "PBR Bloklar", label: aktifDil === "en" ? "PBR Blocks" : "PBR Bloklar" },
+      { key: "Metal & Mücevher", label: aktifDil === "en" ? "Metals & Gems" : "Metal & Mücevher" },
+      { key: "Işık & Efekt", label: aktifDil === "en" ? "Lights & FX" : "Işık & Efekt" },
+      { key: "Gökyüzü & Su", label: aktifDil === "en" ? "Sky & Water" : "Gökyüzü & Su" }
+    ];
+    filters.innerHTML = cats.map((c) => `
+      <button type="button" class="filter-btn${textureAktifKategori === c.key ? " active" : ""}" data-cat="${c.key}" role="tab" aria-selected="${textureAktifKategori === c.key}">
+        ${c.label}
+      </button>
+    `).join("");
+    filters.querySelectorAll(".filter-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        textureAktifKategori = b.dataset.cat;
+        renderTexturePage();
+      });
+    });
+  }
+
+  renderTextureItems();
+
+  const changelog = document.getElementById("texture-changelog-list");
+  if (changelog) {
+    changelog.innerHTML = TEXTURE_SURUM_NOTLARI.map((entry) => {
+      const list = aktifDil === "en" ? entry.maddeler_en : entry.maddeler;
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-ver">${entry.surum}</span>
+            <span class="changelog-date">${entry.tarih}</span>
+          </div>
+          <ul>${list.map((m) => `<li>${m}</li>`).join("")}</ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("texture-faq-list");
+  if (faqList) {
+    faqList.innerHTML = TEXTURE_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
     faqList.querySelectorAll(".faq-question").forEach((b) => {
       b.addEventListener("click", () => {
         const parent = b.closest(".faq-item");
