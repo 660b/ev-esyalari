@@ -93,6 +93,16 @@ const ZOOM_DOSYA_ADI = "SRYC_Zoom_BP_v1.0.mcpack";
 const ZOOM_YOLU = `indir/${ZOOM_DOSYA_ADI}`;
 const ZOOM_YT_ID = "";
 
+// Raft: Okyanusta Hayatta Kalma — Bağımsız Mod
+const RAFT_SURUM = "1.1.0";
+const RAFT_OYUN_SURUMU = "Minecraft Bedrock 1.21+";
+const RAFT_DOSYA_BOYUTU = "108.7 KB";
+const RAFT_INDIRME_DOSYA_ADI = "Raft_Okyanus_v1.1.mcaddon";
+const RAFT_INDIRME_YOLU = `indir/${RAFT_INDIRME_DOSYA_ADI}`;
+const RAFT_INDIRME_ZIP_ADI = "Raft_Okyanus_v1.1.zip";
+const RAFT_INDIRME_ZIP_YOLU = `indir/${RAFT_INDIRME_ZIP_ADI}`;
+const RAFT_YT_ID = "mMgE_X4a0Gc";
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -472,6 +482,31 @@ const UI_TEXT = {
     zoom_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>SRYC Zoom (BP) v1.0</em> paketini etkinleştir.",
     zoom_step_4_title: "Çift Eğilerek Kullan",
     zoom_step_4_desc: "Windows'ta <strong>Shift ×2</strong>, Android'de <strong>Eğil ×2</strong> (toggle modda aç→kapa→aç) yaparak zoom'u açıp kapat!",
+    title_raft: "Raft: Okyanusta Hayatta Kalma v1.1 — SRYC",
+    footer_raft_brand: "SRYC — Raft: Okyanusta Hayatta Kalma",
+    nav_raft_catalog: "Sistemler & Bosslar",
+    addon_raft_name: "Raft: Okyanusta Hayatta Kalma",
+    raft_title: "Raft: Okyanusta Hayatta Kalma",
+    raft_desc: "Başka hiçbir moda bağlı olmayan, tamamen bağımsız <strong>Raft hayatta kalma deneyimi!</strong> Yeni bir dünyada doğduğunda script çevreni otomatik olarak <strong>256×256 okyanusa</strong> çevirip <strong>3×3 başlangıç salını</strong> kurar ve uzak chunk sınırlarını özel <strong>gündüz/gece ufuk sisi</strong> içinde gizler. <strong>Fırlatma Kancası</strong> ve <strong>Toplama Ağı</strong> ile enkaz topla, <strong>10 aşamalı sesli Görev Kitabı</strong> ile ilerle, <strong>köpek balığı saldırılarına</strong> karşı zırhlı temel kur ve <strong>Çelik Çene</strong> ile <strong>Derin Kraken</strong> bosslarını yenip kurtarma kulesini çalıştır!",
+    raft_hero_badge: `${RAFT_OYUN_SURUMU} • v${RAFT_SURUM} • Bağımsız Mod • Ücretsiz`,
+    raft_btn_download: `Ücretsiz İndir .mcaddon (v${RAFT_SURUM})`,
+    raft_btn_download_zip: `ZIP İndir (v${RAFT_SURUM})`,
+    raft_downloading: `${RAFT_INDIRME_DOSYA_ADI} indiriliyor...`,
+    raft_downloading_zip: `${RAFT_INDIRME_ZIP_ADI} indiriliyor...`,
+    raft_cta_list: "Sistemleri & Bossları İncele",
+    raft_video_sub: "Otomatik okyanus kurulumunu, Fırlatma Kancası ve Toplama Ağını, köpek balığı savunmasını, Görev Kitabını, Çelik Çene ve Derin Kraken boss savaşlarını Blender 3D tanıtım filminde izleyin.",
+    raft_featured_sub: "Kanca ve Toplama Ağından 10 aşamalı Görev Kitabına, Batık Gemi Enkazından Kurtarma İskelesine kadar tüm özellikler.",
+    raft_catalog_heading: "Özellikler, İstasyonlar & Bosslar",
+    raft_catalog_sub: "Kategori seçebilir veya arama yaparak dünya hazırlama sistemini, istasyonları, Görev Kitabını ve boss saldırı döngülerini inceleyebilirsin.",
+    raft_search_label: "Özellik veya boss ara",
+    raft_search_ph: "Ara... (ör. kanca, görev kitabı, sis, çelik çene, kraken, damıtıcı)",
+    raft_empty: "Aramanıza uygun özellik veya boss bulunamadı.",
+    raft_badge_all: (n) => `${n} Özellik & Boss`,
+    raft_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${RAFT_INDIRME_DOSYA_ADI}</code> dosyasını (${RAFT_DOSYA_BOYUTU}) indir.`,
+    raft_step_3_title: "Yeni Dünya Oluştur ve Aktifleştir",
+    raft_step_3_desc: "Yeni bir <strong>Hayatta Kalma</strong> dünyasında Kaynak ve Davranış Paketlerinden <em>Raft: Okyanusta Hayatta Kalma</em> ikilisini etkinleştir. Ek deneysel ayar gerekmez.",
+    raft_step_4_title: "Doğ ve Hayatta Kalmaya Başla",
+    raft_step_4_desc: "Dünyaya girdiğinde script okyanusu ve 3×3 salını otomatik kurar; başlangıç setinle (Kanca, Tahta Mızrak, Su Kabı, Rehber, Görev Kitabı) hemen başla!",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -843,6 +878,31 @@ const UI_TEXT = {
     zoom_step_3_desc: "In your world settings under <strong>Behavior Packs</strong>, activate <em>SRYC Zoom (BP) v1.0</em>.",
     zoom_step_4_title: "Double-Sneak to Zoom",
     zoom_step_4_desc: "Press <strong>Shift ×2</strong> on Windows or <strong>Crouch ×2</strong> on Android (on→off→on in toggle mode) to toggle zoom!",
+    title_raft: "Raft: Ocean Survival v1.1 — SRYC",
+    footer_raft_brand: "SRYC — Raft: Ocean Survival",
+    nav_raft_catalog: "Systems & Bosses",
+    addon_raft_name: "Raft: Ocean Survival",
+    raft_title: "Raft: Ocean Survival",
+    raft_desc: "A completely standalone <strong>Raft survival add-on</strong> with zero dependencies! When you spawn in any normal world, the script automatically clears a <strong>256×256 ocean</strong>, builds your <strong>3×3 starter raft</strong>, and hides distant chunk borders behind custom <strong>day/night horizon fog</strong>. Catch debris with the <strong>Throwing Hook</strong> &amp; <strong>Collection Net</strong>, progress through the <strong>10-step Quest Book</strong> with sounds &amp; checkmarks, defend against <strong>shark attacks</strong>, and defeat <strong>Ironjaw</strong> &amp; the <strong>Deep Kraken</strong> to trigger the rescue beacon!",
+    raft_hero_badge: `${RAFT_OYUN_SURUMU} • v${RAFT_SURUM} • Standalone Mod • Free`,
+    raft_btn_download: `Free Download .mcaddon (v${RAFT_SURUM})`,
+    raft_btn_download_zip: `Download ZIP (v${RAFT_SURUM})`,
+    raft_downloading: `Downloading ${RAFT_INDIRME_DOSYA_ADI}...`,
+    raft_downloading_zip: `Downloading ${RAFT_INDIRME_ZIP_ADI}...`,
+    raft_cta_list: "Explore Systems & Bosses",
+    raft_video_sub: "Watch the Blender 3D trailer featuring auto-ocean setup, Throwing Hook & Collection Net, shark defense, Quest Book, Ironjaw, and the Deep Kraken boss battle.",
+    raft_featured_sub: "From the hook and collection net to the 10-step Quest Book, shipwreck, and rescue pier.",
+    raft_catalog_heading: "Features, Stations & Bosses",
+    raft_catalog_sub: "Filter by category or search to explore world generation, survival stations, the Quest Book, and boss attack cycles.",
+    raft_search_label: "Search features or bosses",
+    raft_search_ph: "Search... (e.g. hook, quest book, fog, ironjaw, kraken, purifier)",
+    raft_empty: "No features or bosses matched your search.",
+    raft_badge_all: (n) => `${n} Features & Bosses`,
+    raft_step_1_desc: `Click the <strong>Download</strong> button above to download <code>${RAFT_INDIRME_DOSYA_ADI}</code> (${RAFT_DOSYA_BOYUTU}).`,
+    raft_step_3_title: "Create World & Enable Packs",
+    raft_step_3_desc: "In a new <strong>Survival</strong> world, activate both the Behavior and Resource packs for <em>Raft: Ocean Survival</em>. No experimental toggles required.",
+    raft_step_4_title: "Spawn & Start Surviving",
+    raft_step_4_desc: "The script auto-builds the ocean and your 3×3 starter raft on spawn — jump right in with your Hook, Wooden Spear, Water Cup, Guide, and Quest Book!",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -1060,6 +1120,22 @@ const EKLENTILER = [
     aciklama: "Dürbün olmadan OptiFine tarzı yumuşak zoom! PC'de Shift ×2, Android'de Eğil ×2 ile 25° FOV (~2.8×) yakınlaştır; tekrar çift eğilince kişisel FOV ayarına akıcı biçimde geri döner. /scriptevent sryc:zoom desteğiyle komut bloğu ve makro uyumlu!",
     aciklama_en: "OptiFine-style smooth spyglass-free zoom! Double-sneak (Shift ×2 / Crouch ×2) to toggle 25° FOV (~2.8×) and smoothly restore your personal FOV via fov_clear. Includes /scriptevent sryc:zoom support for macros & command blocks!",
     gorsel: "assets/ekran/banner_zoom.jpg",
+    ikon: "ev_esyalari"
+  },
+  {
+    ad: "Raft: Okyanusta Hayatta Kalma",
+    ad_en: "Raft: Ocean Survival",
+    tur: "eklenti",
+    sayfa: "raft.html",
+    surum: `v${RAFT_SURUM}`,
+    surum_en: `v${RAFT_SURUM}`,
+    oyunSurumu: RAFT_OYUN_SURUMU,
+    etiket: "Otomatik Okyanus • Ufuk Sisi • Görev Kitabı • 2 Boss",
+    etiket_en: "Auto Ocean • Horizon Fog • Quest Book • 2 Bosses",
+    durum: "yayinda",
+    aciklama: "Tamamen bağımsız Raft hayatta kalma modu! Script doğduğun dünyayı otomatik 256×256 okyanusa çevirip 3×3 salını kurar; gündüz/gece ufuk sisi chunk sınırlarını gizler. Fırlatma Kancası, Toplama Ağı, sesli 10 aşamalı Görev Kitabı, Su Damıtıcı, Izgara, Yelken, Çapa, köpek balığı savunması, Çelik Çene (Alfa Megalodon) ve Derin Kraken bosslarıyla kurtarma finali!",
+    aciklama_en: "Completely standalone Raft survival add-on! Auto-clears a 256×256 ocean with a 3×3 starter raft and day/night horizon fog hiding distant chunks. Features Throwing Hook, Collection Net, 10-step Quest Book with sounds & checkmarks, Purifier, Grill, Sail, Anchor, shark defense, Ironjaw & Deep Kraken bosses, and rescue finale!",
+    gorsel: "assets/ekran/banner_raft.jpg",
     ikon: "ev_esyalari"
   },
   {
@@ -2730,7 +2806,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : (page === "texture" ? t("title_texture") : (page === "fps-boost" ? t("title_fps") : (page === "zoom" ? t("title_zoom") : t("title_ev"))))))))))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : (page === "texture" ? t("title_texture") : (page === "fps-boost" ? t("title_fps") : (page === "zoom" ? t("title_zoom") : (page === "raft" ? t("title_raft") : t("title_ev")))))))))))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -2754,6 +2830,8 @@ function applyStaticTranslations() {
   if (fpsSearch) fpsSearch.placeholder = t("fps_search_ph");
   const zoomSearch = document.getElementById("zoom-search");
   if (zoomSearch) zoomSearch.placeholder = t("zoom_search_ph");
+  const raftSearch = document.getElementById("raft-search");
+  if (raftSearch) raftSearch.placeholder = t("raft_search_ph");
   const golemSearch = document.getElementById("golem-search");
   if (golemSearch) golemSearch.placeholder = t("golem_search_ph");
   const guvenlikSearch = document.getElementById("guvenlik-search");
@@ -3207,6 +3285,10 @@ function renderAll() {
   }
   if (page === "zoom") {
     renderZoomPage();
+    return;
+  }
+  if (page === "raft") {
+    renderRaftPage();
     return;
   }
   setupDownloadSection();
@@ -3707,6 +3789,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (page === "zoom") {
     setupZoomSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "raft") {
+    setupRaftSearch();
     setupLightbox();
     renderAll();
     return;
@@ -7853,6 +7941,283 @@ function renderZoomPage() {
   const faqList = document.getElementById("zoom-faq-list");
   if (faqList) {
     faqList.innerHTML = ZOOM_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+// ============================================================
+// Raft: Okyanusta Hayatta Kalma v1.1 Sayfası
+// ============================================================
+const RAFT_ONE_CIKANLAR = [
+  {
+    ad: "Fırlatma Kancası & Toplama Ağı",
+    ad_en: "Throwing Hook & Collection Net",
+    aciklama: "Akıntıyla gelen tahta, yaprak, plastik ve varilleri 22 blok menzilli ip partiküllü kancayla çek veya Toplama Ağı ile otomatik topla.",
+    aciklama_en: "Reel in drifting planks, leaves, plastic, and barrels with a 22-block Throwing Hook or catch them passively with Collection Nets.",
+    gorsel: "assets/ekran/raft_kanca.jpg"
+  },
+  {
+    ad: "Köpek Balığı & Zırhlı Temel",
+    ad_en: "Shark Attacks & Armored Edges",
+    aciklama: "10 sn uyarıda 2 vuruşla köpek balığını püskürt, yemle 35 sn oyala veya kenarları Hurda Metal ile Güçlendirilmiş Temele dönüştür.",
+    aciklama_en: "Repel shark bites in 2 hits during the 10s warning, distract with bait for 35s, or armor outer edges with Scrap Metal.",
+    gorsel: "assets/ekran/raft_kopekbaligi.jpg"
+  },
+  {
+    ad: "İstasyonlar & 10 Aşamalı Görev Kitabı",
+    ad_en: "Stations & 10-Step Quest Book",
+    aciklama: "Su Damıtıcı, Izgara, Yelken, Çapa ve Radyo Alıcısı; görev bitince yeşil ✔ tik ve levelup + pling sesli ödül sistemi.",
+    aciklama_en: "Purifier, Grill, Sail, Anchor & Radio Receiver; complete 10 chained quests for green ✔ checkmarks, chimes, and bonus rewards.",
+    gorsel: "assets/ekran/raft_istasyonlar.jpg"
+  },
+  {
+    ad: "Çelik Çene (Alfa Megalodon)",
+    ad_en: "Ironjaw (Alpha Megalodon)",
+    aciklama: "140m Batık Gemi Enkazında 220 HP boss savaşı: yaklaş → uyar (telegraph) → düz çizgide atıl (lunge) → havaya sıçra (breach) döngüsü.",
+    aciklama_en: "220 HP boss at the 140m Shipwreck featuring telegraph → straight lunge → breach leap attack cycles and stormy phase 2.",
+    gorsel: "assets/ekran/raft_celik_cene.jpg"
+  },
+  {
+    ad: "Derin Kraken (Leviathan)",
+    ad_en: "Deep Kraken (Leviathan)",
+    aciklama: "180m Kurtarma İskelesinde 320 HP 3 fazlı savaş: dokunaçlar, girdap çekimi, yıldırım ve 1.2 sn kabarcık uyarı halkası.",
+    aciklama_en: "320 HP 3-phase battle at the 180m Rescue Pier with tentacles, vortex pull, lightning, and 1.2s bubble warning rings.",
+    gorsel: "assets/ekran/raft_kraken.jpg"
+  },
+  {
+    ad: "Kurtarma Kulesi & Havai Fişekli Final",
+    ad_en: "Rescue Tower & Fireworks Finale",
+    aciklama: "Sinyal Çipi II ile kuleyi aç, havai fişekli KURTARILDIN! final ekranına ulaş ve istersen Sonsuz Modda devam et.",
+    aciklama_en: "Unlock the radio tower with Signal Chip II for the fireworks RESCUED! ending, then continue in Endless Mode.",
+    gorsel: "assets/ekran/raft_final.jpg"
+  }
+];
+
+const RAFT_OGELER = [
+  { ad: "Otomatik Okyanus Kurulumu", ad_en: "Auto Ocean Generation", kat: "Dünya & Sis", kat_en: "World & Fog", ozet: "Y=48 kum taban, Y=63 su, Y=212'ye kadar dağ temizliği. Başlangıçta 128 blok yarıçap (256×256); 5 noktalı süpürücü 224 yarıçapa kadar yüklü chunk'ları okyanusa çevirir.", ozet_en: "Y=48 sand floor, Y=63 water, mountain clearing up to Y=212. Initial 128-block radius (256×256) plus a 5-point sweeper out to 224 blocks." },
+  { ad: "Gündüz/Gece Ufuk Sisi", ad_en: "Day/Night Horizon Fog", kat: "Dünya & Sis", kat_en: "World & Fog", ozet: "raft_ocean_fog.json (66–116m turkuaz pus) ve raft_ocean_fog_night.json (62–112m gece mavisi pus) ile uzak chunk sınırları gizlenir.", ozet_en: "Custom turquoise day fog (66–116m) and navy night fog (62–112m) blend distant chunk borders seamlessly." },
+  { ad: "Başlangıç Salı & Set", ad_en: "Starter Raft & Kit", kat: "Dünya & Sis", kat_en: "World & Fog", ozet: "3×3 sal, sandık, çalışma masası ve fener otomatik kurulur; Kanca, Tahta Mızrak, Su Kabı, Raft Rehberi ve Görev Kitabı envantere verilir.", ozet_en: "3×3 raft with chest, crafting table, and lantern plus starter Hook, Wooden Spear, Water Cup, Guide, and Quest Book." },
+  { ad: "Yüzen Enkazlar & Varil", ad_en: "Floating Debris & Barrel", kat: "Hayatta Kalma", kat_en: "Survival", ozet: "floating_plank (%35), floating_leaf (%30), floating_plastic (%25) ve floating_barrel (%10 — hurda, halat, bakır, yemek ve nadir şişe notu) akıntıyla gelir.", ozet_en: "Drifting planks (35%), leaves (30%), plastic (25%), and loot barrels (10% — scrap, rope, copper, food & rare bottle note)." },
+  { ad: "Fırlatma Kancası & Toplama Ağı", ad_en: "Throwing Hook & Collection Net", kat: "Hayatta Kalma", kat_en: "Survival", ozet: "22 blok menzilli ip partiküllü kancayla uzaktaki enkazları çek veya sal kenarına koyduğun Toplama Ağı ile otomatik yakala.", ozet_en: "Pull distant debris with a 22-block rope-particle Hook or passively capture drifting items with Collection Nets." },
+  { ad: "Görev Kitabı (raft:quest_book)", ad_en: "Quest Book (raft:quest_book)", kat: "Görevler", kat_en: "Quests", ozet: "10 aşamalı görev zinciri (İlk enkaz → Sal büyütme → Ağ → Damıtıcı → Yelken/Çapa → Köpek balığı → Zırh → Radyo → Çelik Çene → Kraken & Kule). ✔ tik ve levelup + pling sesiyle ödül verir.", ozet_en: "10-step quest chain from first debris to defeating both bosses & activating the tower, with green ✔ checkmarks, levelup + pling sounds, and rewards." },
+  { ad: "Susuzluk, Su Damıtıcı & Izgara", ad_en: "Thirst, Purifier & Grill", kat: "İstasyonlar", kat_en: "Stations", ozet: "ActionBar'da susuzluk ve hedef göstergesi. Su Damıtıcı tuzlu suyu 8 sn'de içme suyuna çevirir; Izgara çiğ et, balık ve patates pişirir.", ozet_en: "ActionBar thirst & objective display. Purifier turns salt water into fresh water in 8s; Grill cooks meat, fish, and potatoes." },
+  { ad: "Yelken, Çapa & Radyo Alıcısı", ad_en: "Sail, Anchor & Radio Receiver", kat: "İstasyonlar", kat_en: "Stations", ozet: "Yelken hızı 2× yapar (eğilip tıklayınca yön döner), Çapa akıntıyı durdurur, Radyo Alıcısı (Radar) boss konumlarını gösterir ve çağırır.", ozet_en: "Sail doubles speed (sneak-click to rotate), Anchor stops drift, and Radio Receiver (Radar) tracks & summons bosses." },
+  { ad: "Köpek Balığı & Güçlendirilmiş Temel", ad_en: "Shark & Reinforced Foundation", kat: "Savunma", kat_en: "Defense", ozet: "75 sn başlangıç koruması, Köpek Balığı Yemi ile 35 sn oyalama, 10 sn ısırık uyarısında 2 vuruşla püskürtme ve Hurda Metal ile kırılmaz kenar temeli.", ozet_en: "75s spawn grace period, 35s bait distraction, 2-hit repel during the 10s bite warning, and Scrap Metal reinforced edges." },
+  { ad: "Çelik Çene (Alfa Megalodon, 220 HP)", ad_en: "Ironjaw (Alpha Megalodon, 220 HP)", kat: "Bosslar", kat_en: "Bosses", ozet: "140m Batık Gemi Enkazında çıkar. v1.1 ile eski dönme bug'ı kaldırıldı: Yaklaş → kırmızı uyarı → düz çizgide atılma (lunge) → her 3. saldırıda şok dalgalı sıçrama (breach). Sinyal Çipi I düşürür.", ozet_en: "At the 140m Shipwreck. Reworked v1.1 AI: approach → red telegraph → straight dodgeable lunge → breach slam every 3rd attack. Drops Signal Chip I." },
+  { ad: "Derin Kraken (Leviathan, 320 HP)", ad_en: "Deep Kraken (Leviathan, 320 HP)", kat: "Bosslar", kat_en: "Bosses", ozet: "180m Kurtarma İskelesinde 3 fazlı savaş: dokunaçlar, girdap çekimi, yıldırım ve saldırıdan 1.2 sn önce kabarcık uyarı halkası. Sinyal Çipi II düşürüp Kurtarma Radyo Kulesini açar.", ozet_en: "At the 180m Rescue Pier. 3-phase fight with tentacles, vortex pull, lightning, and 1.2s bubble warning rings. Drops Signal Chip II to unlock the tower." },
+  { ad: "Kurtarma Radyo Kulesi & Sonsuz Mod", ad_en: "Rescue Radio Tower & Endless Mode", kat: "Bosslar", kat_en: "Bosses", ozet: "Kuleye sağ tıklayınca havai fişekli KURTARILDIN! final ekranı ve istatistik özeti açılır; istersen Sonsuz Modda devam edebilirsin.", ozet_en: "Right-click the tower for the fireworks RESCUED! finale screen and stats summary, then optionally continue in Endless Mode." }
+];
+
+const RAFT_SURUM_NOTLARI = [
+  {
+    surum: "v1.1.0",
+    tarih: "2026-12-31",
+    maddeler: [
+      "Chunk/kara parçaları gizlendi: Başlangıç okyanusu 80 → 128 blok yarıçap (256×256), dağ temizliği Y=212, arka plan süpürücüsü 224 yarıçapa genişletildi.",
+      "Gündüz/gece otomatik geçişli okyanus ufuk sisi eklendi (66–116m gündüz, 62–112m gece).",
+      "10 aşamalı Görev Kitabı (raft:quest_book), tarifi, yeşil ✔ tik işareti ve random.levelup + note.pling sesli ödül sistemi eklendi.",
+      "Boss saldırı hareketi düzeltildi: Çelik Çene artık yaklaş → uyar → düz atıl (lunge) → sıçra (breach) döngüsüyle; Derin Kraken ise 1.2 sn kabarcık uyarısıyla saldırıyor."
+    ],
+    maddeler_en: [
+      "Hid distant chunks: Initial ocean radius raised 80 → 128 (256×256), clearing up to Y=212, with a 5-point sweeper out to 224 blocks.",
+      "Added automatic day/night horizon fog (66–116m day, 62–112m night).",
+      "Added the 10-step Quest Book (raft:quest_book), crafting recipe, green ✔ checkmarks, and levelup + pling sound rewards.",
+      "Fixed boss attack AI: Ironjaw now uses approach → telegraph → straight lunge → breach slam; Deep Kraken shows a 1.2s bubble warning ring."
+    ]
+  },
+  {
+    surum: "v1.0.0",
+    tarih: "2026-12-31",
+    maddeler: [
+      "İlk bağımsız sürüm yayınlandı (Raft_Okyanus_v1.0.mcaddon, 142 dosya).",
+      "Otomatik okyanus kurulumu, 3×3 sal, yüzen enkaz/varil, 22 blok Fırlatma Kancası, Toplama Ağı, köpek balığı savunması & Güçlendirilmiş Temel.",
+      "Susuzluk sistemi, Su Damıtıcı, Izgara, Yelken, Çapa, Radyo Alıcısı, Raft Rehberi UI'ı, Çelik Çene & Derin Kraken bossları ve KURTARILDIN! finali eklendi."
+    ],
+    maddeler_en: [
+      "Initial standalone release (Raft_Okyanus_v1.0.mcaddon, 142 files).",
+      "Added auto ocean setup, 3×3 raft, floating debris/barrels, 22-block Throwing Hook, Collection Net, shark defense & reinforced foundations.",
+      "Added thirst, Purifier, Grill, Sail, Anchor, Radio Receiver, Guide UI, Ironjaw & Deep Kraken bosses, and fireworks rescue ending."
+    ]
+  }
+];
+
+const RAFT_SSS = [
+  {
+    soru: "Başka bir moda veya deneysel ayara ihtiyaç var mı?",
+    soru_en: "Does it require any other mods or experimental toggles?",
+    cevap: "Hayır. <strong>Raft: Okyanusta Hayatta Kalma</strong> tamamen bağımsızdır ve kararlı <code>@minecraft/server 1.15.0</code> + <code>@minecraft/server-ui 1.3.0</code> API'lerini kullanır; deneysel ayar gerekmez.",
+    cevap_en: "No. <strong>Raft: Ocean Survival</strong> is 100% standalone and uses stable <code>@minecraft/server 1.15.0</code> + <code>@minecraft/server-ui 1.3.0</code> APIs with no experimental toggles."
+  },
+  {
+    soru: "Mevcut v1.0 dünyamı v1.1'e güncelleyebilir miyim?",
+    soru_en: "Can I update my existing v1.0 world to v1.1?",
+    cevap: "Evet! v1.1 eski dünyalarda 64–224 blok arası chunk'ları otomatik temizlemeye devam eder ve <strong>Görev Kitabı</strong> girişte envanterine otomatik verilir.",
+    cevap_en: "Yes! v1.1 automatically continues clearing chunks between 64–224 blocks and grants the <strong>Quest Book</strong> on login."
+  },
+  {
+    soru: "Bosslara nasıl ulaşırım?",
+    soru_en: "How do I find and fight the bosses?",
+    cevap: "140m mesafede <strong>Batık Gemi Enkazı (Çelik Çene)</strong> ve 180m mesafede <strong>Kurtarma İskelesi (Derin Kraken)</strong> bulunur. Ayrıca <strong>Radyo Alıcısı (Radar)</strong> menüsünden konumları takip edip çağırabilirsin.",
+    cevap_en: "The <strong>Shipwreck (Ironjaw)</strong> sits at 140m and the <strong>Rescue Pier (Deep Kraken)</strong> at 180m. You can also track and summon them through the <strong>Radio Receiver (Radar)</strong> menu."
+  },
+  {
+    soru: "Başkalarıyla nasıl paylaşırım?",
+    soru_en: "How can I share this add-on with friends?",
+    cevap: "Tek <code>Raft_Okyanus_v1.1.mcaddon</code> dosyasını (108.7 KB) göndermen yeterli; çift tıklayınca hem Behavior Pack hem Resource Pack otomatik içe aktarılır.",
+    cevap_en: "Just share the single <code>Raft_Okyanus_v1.1.mcaddon</code> file (108.7 KB); opening it automatically imports both the Behavior and Resource packs."
+  }
+];
+
+let raftAktifKategori = "Tümü";
+let raftArama = "";
+
+function setupRaftSearch() {
+  const input = document.getElementById("raft-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    raftArama = input.value;
+    renderRaftItems();
+  });
+}
+
+function renderRaftItems() {
+  const grid = document.getElementById("raft-items-grid");
+  const empty = document.getElementById("raft-items-empty");
+  const badge = document.getElementById("raft-count-badge");
+  if (!grid) return;
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const q = raftArama.trim().toLocaleLowerCase(locale);
+  const filtered = RAFT_OGELER.filter((item) => {
+    const kMatch = raftAktifKategori === "Tümü" || item.kat === raftAktifKategori;
+    if (!kMatch) return false;
+    if (!q) return true;
+    const hay = `${item.ad} ${item.ad_en || ""} ${item.kat} ${item.kat_en || ""} ${item.ozet} ${item.ozet_en || ""}`.toLocaleLowerCase(locale);
+    return hay.includes(q);
+  });
+
+  if (badge) badge.textContent = t("raft_badge_all")(RAFT_OGELER.length);
+  if (filtered.length === 0) {
+    grid.innerHTML = "";
+    if (empty) empty.hidden = false;
+    return;
+  }
+  if (empty) empty.hidden = true;
+  grid.innerHTML = filtered.map((item) => `
+    <article class="item-card">
+      <div class="item-body">
+        <span class="item-cat">${aktifDil === "en" ? item.kat_en : item.kat}</span>
+        <h3>${pickLang(item, "ad")}</h3>
+        <p>${pickLang(item, "ozet")}</p>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderRaftPage() {
+  const dlBtn = document.getElementById("raft-download-btn");
+  const dlText = document.getElementById("raft-download-btn-text");
+  const zipBtn = document.getElementById("raft-download-zip-btn");
+  const zipText = document.getElementById("raft-download-zip-btn-text");
+  const note = document.getElementById("raft-download-note");
+  const badge = document.getElementById("raft-hero-badge");
+  const metaV = document.getElementById("raft-meta-version");
+  const metaS = document.getElementById("raft-meta-size");
+  const metaG = document.getElementById("raft-meta-game");
+
+  if (dlBtn) { dlBtn.href = RAFT_INDIRME_YOLU; dlBtn.download = RAFT_INDIRME_DOSYA_ADI; }
+  if (zipBtn) { zipBtn.href = RAFT_INDIRME_ZIP_YOLU; zipBtn.download = RAFT_INDIRME_ZIP_ADI; }
+  if (dlText) dlText.textContent = t("raft_btn_download");
+  if (zipText) zipText.textContent = t("raft_btn_download_zip");
+  if (badge) badge.textContent = t("raft_hero_badge");
+  if (metaV) metaV.textContent = `v${RAFT_SURUM}`;
+  if (metaS) metaS.textContent = RAFT_DOSYA_BOYUTU;
+  if (metaG) metaG.textContent = RAFT_OYUN_SURUMU;
+
+  if (dlBtn && !dlBtn.dataset.bound) {
+    dlBtn.dataset.bound = "1";
+    dlBtn.addEventListener("click", () => { if (note) note.textContent = t("raft_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("raft_downloading_zip"); });
+  }
+
+  const featGrid = document.getElementById("raft-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = RAFT_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      const imgSrc = item.gorsel || "assets/ekran/banner_raft.jpg";
+      return `
+        <article class="featured-card">
+          <div class="featured-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const filters = document.getElementById("raft-category-filters");
+  if (filters) {
+    const cats = [
+      { key: "Tümü", label: aktifDil === "en" ? "All" : "Tümü" },
+      { key: "Dünya & Sis", label: aktifDil === "en" ? "World & Fog" : "Dünya & Sis" },
+      { key: "Hayatta Kalma", label: aktifDil === "en" ? "Survival" : "Hayatta Kalma" },
+      { key: "Görevler", label: aktifDil === "en" ? "Quests" : "Görevler" },
+      { key: "İstasyonlar", label: aktifDil === "en" ? "Stations" : "İstasyonlar" },
+      { key: "Savunma", label: aktifDil === "en" ? "Defense" : "Savunma" },
+      { key: "Bosslar", label: aktifDil === "en" ? "Bosses" : "Bosslar" }
+    ];
+    filters.innerHTML = cats.map((c) => `
+      <button type="button" class="filter-btn${raftAktifKategori === c.key ? " active" : ""}" data-cat="${c.key}" role="tab" aria-selected="${raftAktifKategori === c.key}">
+        ${c.label}
+      </button>
+    `).join("");
+    filters.querySelectorAll(".filter-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        raftAktifKategori = b.dataset.cat;
+        renderRaftPage();
+      });
+    });
+  }
+
+  renderRaftItems();
+
+  const changelog = document.getElementById("raft-changelog-list");
+  if (changelog) {
+    changelog.innerHTML = RAFT_SURUM_NOTLARI.map((entry) => {
+      const list = aktifDil === "en" ? entry.maddeler_en : entry.maddeler;
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${entry.surum}</span>
+            <span class="changelog-date">${entry.tarih}</span>
+          </div>
+          <ul class="changelog-items">${list.map((m) => `<li>${m}</li>`).join("")}</ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("raft-faq-list");
+  if (faqList) {
+    faqList.innerHTML = RAFT_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>

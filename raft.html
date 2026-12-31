@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T6W0EK3BWT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T6W0EK3BWT');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raft: Okyanusta Hayatta Kalma v1.1 — SRYC</title>
+  <meta name="description" content="SRYC Raft: Okyanusta Hayatta Kalma v1.1 — Tamamen bağımsız Minecraft Bedrock 1.21+ modu! Otomatik okyanus kurulumu, ufuk sisi, Fırlatma Kancası, Toplama Ağı, 10 aşamalı Görev Kitabı, Su Damıtıcı, Izgara, Yelken, Çapa ve 2 epik boss (Çelik Çene &amp; Derin Kraken)." />
+  <meta name="theme-color" content="#141210" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="SRYC" />
+  <meta property="og:title" content="Raft: Okyanusta Hayatta Kalma v1.1 — SRYC" />
+  <meta property="og:description" content="Otomatik sonsuz okyanus, ufuk sisi, Kanca, Toplama Ağı, sesli 10 aşamalı Görev Kitabı, köpek balığı savunması ve 2 boss (Çelik Çene &amp; Derin Kraken). Ücretsiz .mcaddon indir." />
+  <meta property="og:image" content="assets/ekran/banner_raft.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Raft: Okyanusta Hayatta Kalma v1.1 — SRYC" />
+  <meta name="twitter:description" content="SRYC Raft: Okyanusta Hayatta Kalma v1.1 — Minecraft Bedrock." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23082032'/%3E%3Crect x='2' y='10' width='12' height='4' fill='%23189ab4'/%3E%3Crect x='4' y='8' width='8' height='3' fill='%238c5a2b'/%3E%3Crect x='7' y='3' width='2' height='5' fill='%235c3a1a'/%3E%3Crect x='8' y='3' width='4' height='3' fill='%23e84a3c'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="raft">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SRYC Ana Sayfa">
+        <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="5" fill="#1e1915" stroke="#4a4136" stroke-width="1"/>
+          <polygon points="12,4 19,8 12,12 5,8" fill="#e06d3b"/>
+          <polygon points="5,8 12,12 12,20 5,16" fill="#9c4824"/>
+          <polygon points="19,8 12,12 12,20 19,16" fill="#d4a853"/>
+        </svg>
+        <span class="brand-name">SRYC</span>
+      </a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="index.html?kategori=eklenti#eklentiler" data-nav-cat="eklenti" class="active" aria-current="page" data-i18n="nav_addons">Eklentiler</a>
+        <a href="index.html?kategori=texture#eklentiler" data-nav-cat="texture" data-i18n="nav_textures">Textureler</a>
+        <a href="index.html?kategori=harita#eklentiler" data-nav-cat="harita" data-i18n="nav_maps">Haritalar</a>
+        <a href="index.html#hakkinda" data-i18n="nav_about">Hakkında</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="nav-search-toggle" class="nav-search-btn" aria-expanded="false" aria-controls="nav-search-panel" aria-label="Ara">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <span data-i18n="nav_search">Ara</span>
+        </button>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Dil değiştir / Switch language">
+          <span class="lang-opt" data-lang="tr">TR</span>
+          <span class="lang-sep">|</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+      </div>
+    </div>
+    <div id="nav-search-panel" class="nav-search-panel" hidden>
+      <div class="container nav-search-panel-inner">
+        <form id="nav-search-form" class="nav-search-form" role="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Eklenti, texture veya harita ara..." autocomplete="off" />
+          <button type="button" id="nav-search-close" class="nav-search-close" aria-label="Kapat">×</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" hidden></div>
+      </div>
+    </div>
+  </header>
+  <nav class="page-subnav" aria-label="Sayfa Bölümleri">
+    <div class="container page-subnav-inner">
+      <a href="index.html#eklentiler" class="subnav-back" data-i18n="nav_back">← Eklentiler</a>
+      <a href="#tanitim-videosu" data-i18n="nav_video">Video</a>
+      <a href="#one-cikanlar" data-i18n="nav_featured">Öne Çıkanlar</a>
+      <a href="#katalog" data-i18n="nav_raft_catalog">Sistemler &amp; Bosslar</a>
+      <a href="#surum-notlari" data-i18n="nav_changelog">Neler Yeni</a>
+      <a href="#kurulum" data-i18n="nav_install">Kurulum</a>
+      <a href="#sss" data-i18n="nav_faq">SSS</a>
+      <a href="#indir" class="subnav-cta" data-i18n="nav_download">İndir</a>
+    </div>
+  </nav>
+
+  <div class="ad-slot ad-slot-top" data-ad-slot="top" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="indir">
+      <div class="container hero-inner">
+        <nav class="breadcrumb" aria-label="Sayfa Yolu">
+          <a href="index.html">SRYC</a>
+          <span aria-hidden="true">/</span>
+          <a href="index.html#eklentiler" data-i18n="nav_addons">Eklentiler</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="addon_raft_name">Raft: Okyanusta Hayatta Kalma</span>
+        </nav>
+        <div class="hero-badge" id="raft-hero-badge">Minecraft Bedrock 1.21+ • v1.1.0 • Bağımsız Mod • Ücretsiz</div>
+        <h1 data-i18n="raft_title">Raft: Okyanusta Hayatta Kalma</h1>
+        <div class="hero-banner-wrap">
+          <img src="assets/ekran/banner_raft.jpg" alt="Raft: Okyanusta Hayatta Kalma v1.1 — Blender 3D Tanıtım Görseli" class="hero-banner" />
+        </div>
+        <p class="hero-desc" data-i18n="raft_desc">
+          Başka hiçbir moda bağlı olmayan, tamamen bağımsız <strong>Raft hayatta kalma deneyimi!</strong> Yeni bir dünyada doğduğunda script çevreni otomatik olarak <strong>256×256 okyanusa</strong> çevirip <strong>3×3 başlangıç salını</strong> kurar ve uzak chunk sınırlarını özel <strong>gündüz/gece ufuk sisi</strong> içinde gizler. <strong>Fırlatma Kancası</strong> ve <strong>Toplama Ağı</strong> ile enkaz topla, <strong>10 aşamalı sesli Görev Kitabı</strong> ile ilerle, <strong>köpek balığı saldırılarına</strong> karşı zırhlı temel kur ve <strong>Çelik Çene</strong> ile <strong>Derin Kraken</strong> bosslarını yenip kurtarma kulesini çalıştır!
+        </p>
+        <div class="hero-actions">
+          <a href="indir/Raft_Okyanus_v1.1.mcaddon" id="raft-download-btn" class="btn-download" download="Raft_Okyanus_v1.1.mcaddon">
+            <span class="btn-icon" aria-hidden="true">⬇</span>
+            <span id="raft-download-btn-text">Ücretsiz İndir .mcaddon (v1.1.0)</span>
+          </a>
+          <a href="indir/Raft_Okyanus_v1.1.zip" id="raft-download-zip-btn" class="btn-secondary btn-download-zip" download="Raft_Okyanus_v1.1.zip">
+            <span class="btn-icon" aria-hidden="true">⬇</span>
+            <span id="raft-download-zip-btn-text">ZIP İndir (v1.1.0)</span>
+          </a>
+          <div class="download-meta" aria-label="Paket Bilgileri">
+            <span class="meta-pill" id="raft-meta-version">v1.1.0</span>
+            <span class="meta-pill" id="raft-meta-size">108.7 KB</span>
+            <span class="meta-pill meta-pill-game" id="raft-meta-game">Minecraft Bedrock 1.21+</span>
+            <span class="meta-pill" data-i18n="meta_platforms">Windows &amp; Mobil</span>
+          </div>
+        </div>
+        <div class="hero-subactions">
+          <a href="#katalog" class="btn-secondary" data-i18n="raft_cta_list">Sistemleri &amp; Bossları İncele</a>
+          <a href="#kurulum" class="btn-secondary" data-i18n="ev_cta_install">Nasıl Kurulur?</a>
+          <a href="index.html#eklentiler" class="btn-secondary" data-i18n="ev_cta_back">← Tüm Eklentiler</a>
+        </div>
+        <p id="raft-download-note" class="download-note" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section" id="tanitim-videosu">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="video_heading">Tanıtım Videosu</h2>
+          <p data-i18n="raft_video_sub">Otomatik okyanus kurulumunu, Fırlatma Kancası ve Toplama Ağını, köpek balığı savunmasını, Görev Kitabını, Çelik Çene ve Derin Kraken boss savaşlarını Blender 3D tanıtım filminde izleyin.</p>
+        </div>
+        <div class="video-showcase">
+          <div class="video-frame-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/mMgE_X4a0Gc"
+              title="Raft: Okyanusta Hayatta Kalma v1.1 Tanıtım Videosu"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="video-actions">
+            <a href="https://www.youtube.com/watch?v=mMgE_X4a0Gc" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-i18n="video_watch_yt">YouTube'da İzle ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="one-cikanlar">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="featured_heading">Öne Çıkanlar</h2>
+          <p data-i18n="raft_featured_sub">Kanca ve Toplama Ağından 10 aşamalı Görev Kitabına, Batık Gemi Enkazından Kurtarma İskelesine kadar tüm özellikler.</p>
+        </div>
+        <div id="raft-featured-grid" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="katalog">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-i18n="raft_catalog_heading">Özellikler, İstasyonlar &amp; Bosslar</span> <span id="raft-count-badge" class="count-badge"></span></h2>
+          <p data-i18n="raft_catalog_sub">Kategori seçebilir veya arama yaparak dünya hazırlama sistemini, istasyonları, Görev Kitabını ve boss saldırı döngülerini inceleyebilirsin.</p>
+        </div>
+
+        <div class="items-controls">
+          <div id="raft-category-filters" class="category-filters" role="tablist" aria-label="Raft Kategorileri"></div>
+          <div class="search-wrap">
+            <label for="raft-search" class="sr-only" data-i18n="raft_search_label">Özellik veya boss ara</label>
+            <input
+              type="search"
+              id="raft-search"
+              class="search-input"
+              placeholder="Ara... (ör. kanca, görev kitabı, sis, çelik çene, kraken, damıtıcı)"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div id="raft-items-grid" class="items-grid"></div>
+        <p id="raft-items-empty" class="items-empty" data-i18n="raft_empty" hidden>Aramanıza uygun özellik veya boss bulunamadı.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="surum-notlari">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="changelog_heading">Neler Yeni?</h2>
+          <p data-i18n="changelog_sub">Sürüm geçmişi ve pakete eklenen özellikler.</p>
+        </div>
+        <div id="raft-changelog-list" class="changelog-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kurulum">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="install_heading">Nasıl Kurulur?</h2>
+          <p data-i18n="install_sub">4 basit adımda dünyana ekleyip hemen kullanmaya başlayabilirsin.</p>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step_1_title">Dosyayı İndir</h3>
+            <p data-i18n="raft_step_1_desc">Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>Raft_Okyanus_v1.1.mcaddon</code> dosyasını (108.7 KB) indir.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step_2_title">Dokun / Çift Tıkla ve İçe Aktar</h3>
+            <p data-i18n="step_2_desc">İndirdiğin <code>.mcaddon</code> dosyasına mobilde dokun veya bilgisayarda çift tıkla; Minecraft Bedrock otomatik açılır ve hem Behavior hem Resource paketini içe aktarır.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="raft_step_3_title">Yeni Dünya Oluştur ve Aktifleştir</h3>
+            <p data-i18n="raft_step_3_desc">Yeni bir <strong>Hayatta Kalma</strong> dünyasında Kaynak ve Davranış Paketlerinden <em>Raft: Okyanusta Hayatta Kalma</em> ikilisini etkinleştir. Ek deneysel ayar gerekmez.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="raft_step_4_title">Doğ ve Hayatta Kalmaya Başla</h3>
+            <p data-i18n="raft_step_4_desc">Dünyaya girdiğinde script okyanusu ve 3×3 salını otomatik kurar; başlangıç setinle (Kanca, Tahta Mızrak, Su Kabı, Rehber, Görev Kitabı) hemen başla!</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sss">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faq_heading">Sık Sorulan Sorular</h2>
+          <p data-i18n="faq_sub">Uyumluluk, bilinen sınırlar ve kullanım hakkında merak edilenler.</p>
+        </div>
+        <div id="raft-faq-list" class="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Görsel Önizleme" hidden>
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Kapat">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand" data-i18n="footer_raft_brand">SRYC — Raft: Okyanusta Hayatta Kalma</p>
+      <p class="footer-disclaimer" data-i18n="footer_disclaimer">
+        Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
