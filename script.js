@@ -58,6 +58,14 @@ const GUVENLIK_INDIRME_YOLU = `indir/${GUVENLIK_INDIRME_DOSYA_ADI}`;
 const GUVENLIK_INDIRME_ZIP_ADI = `Guvenlik_v${GUVENLIK_SURUM}.zip`;
 const GUVENLIK_INDIRME_ZIP_YOLU = `indir/${GUVENLIK_INDIRME_ZIP_ADI}`;
 
+const HAYVANLAR_SURUM = "1.0.0";
+const HAYVANLAR_DOSYA_BOYUTU = "841 KB";
+const HAYVANLAR_OYUN_SURUMU = "Minecraft Bedrock 1.21+";
+const HAYVANLAR_INDIRME_DOSYA_ADI = `Hayvanlar_v${HAYVANLAR_SURUM}.mcaddon`;
+const HAYVANLAR_INDIRME_YOLU = `indir/${HAYVANLAR_INDIRME_DOSYA_ADI}`;
+const HAYVANLAR_INDIRME_ZIP_ADI = `Hayvanlar_v${HAYVANLAR_SURUM}.zip`;
+const HAYVANLAR_INDIRME_ZIP_YOLU = `indir/${HAYVANLAR_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -90,7 +98,7 @@ const UI_TEXT = {
     home_cta_about: "SRYC Hakkında",
     addons_heading: "Eklentiler",
     addons_sub: "İncelemek ve indirmek istediğin eklenti kartına tıkla.",
-    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC, Silahlar, Survival+, Golemler, Güvenlik)",
+    search_addon_ph: "Eklenti ara... (ör. Ev Eşyaları, Boss, Vehicles, NPC, Silahlar, Survival+, Golemler, Güvenlik, Hayvanlar)",
     addons_empty: "Aramanıza uygun eklenti bulunamadı.",
     addons_live_badge: (n) => `${n} Yayında`,
     addon_open_cta: "Eklenti Sayfasına Git & İndir →",
@@ -301,6 +309,29 @@ const UI_TEXT = {
     guvenlik_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Güvenlik Eklentisi</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
     guvenlik_step_4_title: "Kablo Bağla ve Sistemleri Kur",
     guvenlik_step_4_desc: "<strong>Yaratıcı Envanter</strong>'den güvenlik bloklarını al; <strong>Elektrik Kablosu</strong> ile düğmeleri lazer, kamera, alarm ve taretlere bağlayıp hemen kullanmaya başla!",
+    footer_hayvanlar_brand: "SRYC — Hayvanlar Modu Add-On",
+    title_hayvanlar: "Hayvanlar Modu Add-On — SRYC",
+    nav_hayvanlar_catalog: "Hayvanlar & Eşyalar",
+    addon_hayvanlar_name: "Hayvanlar",
+    hayvanlar_title: "Hayvanlar Modu Add-On",
+    hayvanlar_desc: "Minecraft Bedrock dünyaların için dev <strong>vahşi yaşam ve evcil hayvan paketi!</strong> Savanadan kutuplara, okyanus derinliklerinden Avustralya'ya uzanan <strong>47 özel 3D hayvan</strong>, tek bakışta ayırt edilen <strong>47 spawn egg</strong>, Keşif/Pokedeks özellikli <strong>47 portreli Hayvanlar Rehberi</strong>, <strong>7 adet 3D kuş kafesi</strong>, <strong>5 akvaryum su kovası</strong>, <strong>3 doğal yuva bloğu</strong>, <strong>yakalama filesi</strong>, <strong>orantılı boyutlar &amp; 47/47 kayış desteği</strong> ve <strong>gergedan/köpekbalığı/ayı/kartal/balina ekipmanları!</strong>",
+    hayvanlar_hero_badge: `${HAYVANLAR_OYUN_SURUMU} • v${HAYVANLAR_SURUM} • Windows & Mobil • Ücretsiz`,
+    hayvanlar_btn_download: `Ücretsiz İndir .mcaddon (v${HAYVANLAR_SURUM})`,
+    hayvanlar_btn_download_zip: `ZIP İndir (v${HAYVANLAR_SURUM})`,
+    hayvanlar_downloading: `${HAYVANLAR_INDIRME_DOSYA_ADI} indiriliyor...`,
+    hayvanlar_downloading_zip: `${HAYVANLAR_INDIRME_ZIP_ADI} indiriliyor...`,
+    hayvanlar_cta_list: "Tüm Hayvanları İncele",
+    hayvanlar_video_sub: "47 hayvanı, 47 spawn egg'i, 3D kuş kafeslerini, akvaryum su kovalarını, doğal yuvaları, rehber kitabını ve özel zırh/silah/çanta sistemlerini tanıtım videosunda izleyin.",
+    hayvanlar_featured_sub: "Büyük yırtıcılardan okyanus devlerine, Avustralya paketinden 3D kuş kafesleri ve zırhlara tüm öne çıkan özellikler.",
+    hayvanlar_catalog_heading: "Hayvanlar & Ekipman Kataloğu",
+    hayvanlar_catalog_sub: "Kategori seçebilir veya arama yaparak 47 hayvanın tümünü, biyomlarını, davranışlarını, üreme bilgilerini ve 13 özel sistem/ekipmanı inceleyebilirsin.",
+    hayvanlar_search_ph: "Hayvan veya eşya ara... (ör. aslan, köpekbalığı, kanguru, tavus, kafes, kova, çanta)",
+    hayvanlar_empty: "Aramanıza uygun hayvan veya eşya bulunamadı.",
+    hayvanlar_badge_all: (n) => `${n} Hayvan & Sistem`,
+    hayvanlar_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${HAYVANLAR_INDIRME_DOSYA_ADI}</code> dosyasını indir.`,
+    hayvanlar_step_3_desc: "Dünya ayarlarından <strong>Davranış Paketleri (Behavior Packs)</strong> bölümünde <em>Hayvanlar Modu (BP)</em> paketini etkinleştir. Kaynak paketi otomatik bağlanır.",
+    hayvanlar_step_4_title: "Rehberi Aç ve Keşfe Başla",
+    hayvanlar_step_4_desc: "Çalışma masasında <strong>1 Kitap + 1 Tüy</strong> ile <em>Hayvanlar Rehberi</em>'ni üret; biyomları dolaş, hayvanları keşfet, yakalama filesi/kova/kafes kullan ve özel ekipmanları üret!",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -325,7 +356,7 @@ const UI_TEXT = {
     home_cta_about: "About SRYC",
     addons_heading: "Add-Ons",
     addons_sub: "Click any add-on card to open its page and download.",
-    search_addon_ph: "Search add-ons... (e.g. Home Furniture, Boss, Vehicles, NPC)",
+    search_addon_ph: "Search add-ons... (e.g. Home Furniture, Boss, Vehicles, NPC, Security, Animals)",
     addons_empty: "No add-ons matched your search.",
     addons_live_badge: (n) => `${n} Live`,
     addon_open_cta: "Open Add-On Page & Download →",
@@ -536,6 +567,29 @@ const UI_TEXT = {
     guvenlik_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Güvenlik Eklentisi</em>. The Resource Pack links automatically.",
     guvenlik_step_4_title: "Wire Cables & Build Security",
     guvenlik_step_4_desc: "Grab the security blocks from the <strong>Creative Inventory</strong>, then use the <strong>Electric Cable</strong> to connect buttons to lasers, cameras, alarms, and turrets!",
+    footer_hayvanlar_brand: "SRYC — Animals Mod Add-On",
+    title_hayvanlar: "Animals Mod Add-On — SRYC",
+    nav_hayvanlar_catalog: "Animals & Gear",
+    addon_hayvanlar_name: "Animals",
+    hayvanlar_title: "Animals Mod Add-On",
+    hayvanlar_desc: "A massive <strong>wildlife &amp; pets add-on</strong> for Minecraft Bedrock! Includes <strong>47 custom 3D animals</strong> from savanna and ocean to arctic and Australia, <strong>47 recognizable spawn eggs</strong>, a <strong>47-portrait Pokedex Guide Book</strong>, <strong>7 decorative 3D bird cages</strong>, <strong>5 aquarium water buckets</strong>, <strong>3 natural nest blocks</strong>, <strong>capture net</strong>, <strong>proportional scaling &amp; 47/47 leash support</strong>, plus <strong>rhino, shark, bear, eagle &amp; whale gear!</strong>",
+    hayvanlar_hero_badge: `${HAYVANLAR_OYUN_SURUMU} • v${HAYVANLAR_SURUM} • Windows & Mobile • Free`,
+    hayvanlar_btn_download: `Free Download .mcaddon (v${HAYVANLAR_SURUM})`,
+    hayvanlar_btn_download_zip: `Download ZIP (v${HAYVANLAR_SURUM})`,
+    hayvanlar_downloading: `Downloading ${HAYVANLAR_INDIRME_DOSYA_ADI}...`,
+    hayvanlar_downloading_zip: `Downloading ${HAYVANLAR_INDIRME_ZIP_ADI}...`,
+    hayvanlar_cta_list: "Browse All Animals",
+    hayvanlar_video_sub: "Watch all 47 animals, 47 custom spawn eggs, 3D bird cages, aquarium water buckets, natural nests, the Pokedex guide book, and wildlife gear in the showcase video.",
+    hayvanlar_featured_sub: "From big cats and ocean giants to the Australian pack, 3D bird cages, and custom gear.",
+    hayvanlar_catalog_heading: "Animals & Gear Catalog",
+    hayvanlar_catalog_sub: "Filter by category or search to explore all 47 animals, their biomes, behaviors, breeding rules, and 13 custom systems & items.",
+    hayvanlar_search_ph: "Search animals or gear... (e.g. lion, shark, kangaroo, peacock, cage, bucket, backpack)",
+    hayvanlar_empty: "No animals or items matched your search.",
+    hayvanlar_badge_all: (n) => `${n} Animals & Systems`,
+    hayvanlar_step_1_desc: `Click the <strong>Download</strong> button above to get <code>${HAYVANLAR_INDIRME_DOSYA_ADI}</code>.`,
+    hayvanlar_step_3_desc: "Open your world settings, go to <strong>Behavior Packs</strong>, and activate <em>Hayvanlar Modu (BP)</em>. The Resource Pack links automatically.",
+    hayvanlar_step_4_title: "Craft the Guide Book & Explore",
+    hayvanlar_step_4_desc: "Craft the <strong>Animals Guide Book</strong> with <strong>1 Book + 1 Feather</strong>, explore biomes to unlock Pokedex entries, use cages/buckets/nets, and craft wildlife gear!",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -682,6 +736,21 @@ const EKLENTILER = [
     aciklama_en: "Complete base security, bank vault & police roleplay pack! Wired laser grids, live CCTV & PC terminal, spinning-wheel 3×3 vault door, PIN safe, keycard/face-recognition doors, turnstile, X-Ray archway, 360° auto turret, room alarm, strobe, road barriers, 3D taser, handcuffs, 3D riot shield & police uniform set!",
     gorsel: "assets/ekran/banner_guvenlik.jpg",
     ikon: "silahlar"
+  },
+  {
+    ad: "Hayvanlar Modu",
+    ad_en: "Animals Mod",
+    sayfa: "hayvanlar.html",
+    surum: `v${HAYVANLAR_SURUM}`,
+    surum_en: `v${HAYVANLAR_SURUM}`,
+    oyunSurumu: HAYVANLAR_OYUN_SURUMU,
+    etiket: "47 Hayvan • 47 Spawn Egg • Kafes, Kova & Zırh",
+    etiket_en: "47 Animals • 47 Spawn Eggs • Cages, Buckets & Gear",
+    durum: "yayinda",
+    aciklama: "47 özel 3D hayvan (savan, orman, kutup, okyanus, Avustralya, çiftlik, kuşlar & böcekler), 47 ayırt edilebilir spawn egg, Keşif/Pokedeks özellikli rehber kitabı, 7 adet 3D kuş kafesi, 5 akvaryum su kovası, 3 doğal yuva, yakalama filesi ve gergedan/köpekbalığı/ayı/kartal/balina ekipmanları!",
+    aciklama_en: "47 custom 3D animals across savanna, forest, arctic, ocean, Australia, farm, birds & bugs! Includes 47 recognizable spawn eggs, Pokedex guide book, 7 3D bird cages, 5 aquarium water buckets, 3 natural nests, capture net, and custom wildlife armor, sword & 12-slot backpack!",
+    gorsel: "assets/ekran/banner_hayvanlar.jpg",
+    ikon: "ev_esyalari"
   },
   {
     ad: "Yeni SRYC Eklentileri",
@@ -2156,7 +2225,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : t("title_ev"))))))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : t("title_ev")))))))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -2178,6 +2247,8 @@ function applyStaticTranslations() {
   if (golemSearch) golemSearch.placeholder = t("golem_search_ph");
   const guvenlikSearch = document.getElementById("guvenlik-search");
   if (guvenlikSearch) guvenlikSearch.placeholder = t("guvenlik_search_ph");
+  const hayvanlarSearch = document.getElementById("hayvanlar-search");
+  if (hayvanlarSearch) hayvanlarSearch.placeholder = t("hayvanlar_search_ph");
 
   document.querySelectorAll(".lang-toggle .lang-opt").forEach((el) => {
     el.classList.toggle("active", el.dataset.lang === aktifDil);
@@ -2583,6 +2654,10 @@ function renderAll() {
   }
   if (page === "guvenlik") {
     renderGuvenlikPage();
+    return;
+  }
+  if (page === "hayvanlar") {
+    renderHayvanlarPage();
     return;
   }
   setupDownloadSection();
@@ -3056,6 +3131,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (page === "guvenlik") {
     setupGuvenlikSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "hayvanlar") {
+    setupHayvanlarSearch();
     setupLightbox();
     renderAll();
     return;
@@ -6046,6 +6127,377 @@ function renderGuvenlikPage() {
   const faqList = document.getElementById("guvenlik-faq-list");
   if (faqList) {
     faqList.innerHTML = GUVENLIK_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+// ============================================================
+// SRYC - Hayvanlar Modu Sayfası Verileri ve Render
+// ============================================================
+const HAYVANLAR_KATEGORILER = [
+  "Tümü",
+  "Yırtıcı & Savan",
+  "Orman & Avustralya",
+  "Kuşlar",
+  "Deniz & Kutup",
+  "Sürüngen & Böcek",
+  "Sistem & Ekipman"
+];
+
+const HAYVANLAR_KATEGORI_ADLARI = {
+  "Tümü": { tr: "Tümü", en: "All" },
+  "Yırtıcı & Savan": { tr: "Yırtıcı & Savan", en: "Predators & Savanna" },
+  "Orman & Avustralya": { tr: "Orman & Avustralya", en: "Forest & Australia" },
+  "Kuşlar": { tr: "Kuşlar", en: "Birds" },
+  "Deniz & Kutup": { tr: "Deniz & Kutup", en: "Ocean & Arctic" },
+  "Sürüngen & Böcek": { tr: "Sürüngen & Böcek", en: "Reptiles & Bugs" },
+  "Sistem & Ekipman": { tr: "Sistem & Ekipman", en: "Systems & Gear" }
+};
+
+const HAYVANLAR_KATEGORI_GORSEL = {
+  "Yırtıcı & Savan": "assets/ekran/hayvanlar_yirtici.jpg",
+  "Orman & Avustralya": "assets/ekran/hayvanlar_orman.jpg",
+  "Kuşlar": "assets/ekran/hayvanlar_kuslar.jpg",
+  "Deniz & Kutup": "assets/ekran/hayvanlar_deniz.jpg",
+  "Sürüngen & Böcek": "assets/ekran/hayvanlar_bocek.jpg",
+  "Sistem & Ekipman": "assets/ekran/hayvanlar_sistem.jpg"
+};
+
+function hayvanlarKatAdi(kat) {
+  const row = HAYVANLAR_KATEGORI_ADLARI[kat];
+  if (!row) return kat;
+  return aktifDil === "en" ? row.en : row.tr;
+}
+
+const HAYVANLAR_ONE_CIKANLAR = [
+  {
+    ad: "Büyük Yırtıcılar & Savan Devleri",
+    ad_en: "Big Cats & Savanna Giants",
+    gorsel: "assets/ekran/hayvanlar_yirtici.jpg",
+    aciklama: "Aslan, kaplan, çita ve kar leoparı elinde et tutarken saldırmaz; fil, zürafa, gergedan ve su aygırı orantılı dev boyutlarıyla savanda yaşar.",
+    aciklama_en: "Lions, tigers, cheetahs, and snow leopards stay calm while you hold meat; elephants, giraffes, rhinos, and hippos roam the savanna at proportional scale."
+  },
+  {
+    ad: "Avustralya & Çiftlik Hayvanları",
+    ad_en: "Australia & Farm Companions",
+    gorsel: "assets/ekran/hayvanlar_avustralya.jpg",
+    aciklama: "Keseli yavrulu kanguru, uykucu koala, wombat, yumurtlayan ornitorenk; ayrıca yelpaze kuyruk açan tavus kuşu, ördek, hamster ve barışçıl kapibara!",
+    aciklama_en: "Pouch-joey kangaroos, sleepy koalas, wombats, egg-laying platypuses, plus fan-tail peacocks, ducks, hamsters, and peaceful capybaras!"
+  },
+  {
+    ad: "3D Kuş Kafesleri, Su Kovaları & Zırhlar",
+    ad_en: "3D Bird Cages, Water Buckets & Gear",
+    gorsel: "assets/ekran/hayvanlar_sistem.jpg",
+    aciklama: "7 adet gerçek 3D kuş kafesi, 5 akvaryum su kovası, 3 doğal yuva bloğu, yakalama filesi ve gergedan/köpekbalığı/ayı/kartal/balina ekipmanları!",
+    aciklama_en: "7 decorative 3D bird cages, 5 aquarium water buckets, 3 natural nest blocks, a capture net, and rhino/shark/bear/eagle/whale gear!"
+  },
+  {
+    ad: "47 Hayvan, 47 Spawn Egg & Pokedeks",
+    ad_en: "47 Animals, 47 Spawn Eggs & Pokedex",
+    gorsel: "assets/ekran/hayvanlar_final.jpg",
+    aciklama: "Tek bakışta ayırt edilen 47 özel spawn egg, 47/47 portreli Hayvanlar Rehberi ve hayvana yaklaşınca/bakınca otomatik işaretlenen Keşif Modu!",
+    aciklama_en: "47 instantly recognizable spawn eggs, a 47-portrait Guide Book, and automatic Pokedex discovery when you approach or look at any animal!"
+  }
+];
+
+const HAYVANLAR_LISTESI = [
+  // Yırtıcı & Savan (8)
+  { ad: "Aslan", ad_en: "Lion", kategori: "Yırtıcı & Savan", varyasyon: "4 form • 30 HP", varyasyon_en: "4 forms • 30 HP", gorsel: "assets/ekran/hayvanlar_yirtici.jpg", aciklama: "Ormanda (Jungle) vahşi kediyle aynı sıklıkta çıkar. Erkek, dişi ve yavru formları vardır; elinde et tutarken saldırmaz, beslenince kalıcı barışçıl olur ve anında çiftleşir!", aciklama_en: "Spawns in Jungles at ocelot rarity with male, female, and cub forms. Calm when holding meat, permanently peaceful once fed, and breeds instantly!" },
+  { ad: "Kaplan", ad_en: "Tiger", kategori: "Yırtıcı & Savan", varyasyon: "3 tür • 34 HP", varyasyon_en: "3 variants • 34 HP", gorsel: "assets/ekran/hayvanlar_yirtici.jpg", aciklama: "Ormanda Bengal, Beyaz ve Altın renkleriyle dolaşır. 7 hasarlı hızlı avcı; elinde et varken saldırmaz, beslenince kalıcı barışçıl olur. Doğada %15 yavru çıkar.", aciklama_en: "Roams Jungles in Bengal, White, and Gold coats. Fast 7-damage predator; calm when holding meat and stays peaceful once fed. 15% natural cub chance." },
+  { ad: "Çita", ad_en: "Cheetah", kategori: "Yırtıcı & Savan", varyasyon: "Hız 0.39 • 24 HP", varyasyon_en: "Speed 0.39 • 24 HP", gorsel: "assets/ekran/hayvanlar_yirtici.jpg", aciklama: "Savanda yaşayan dünyanın en hızlı kara hayvanı! Kısa sprintlerle avlanır; et tutarken saldırmaz ve etle beslenince barışçıl olur.", aciklama_en: "Fastest land animal on the savanna! Hunts with sprint bursts; calm when holding meat and peaceful once fed." },
+  { ad: "Kar Leoparı", ad_en: "Snow Leopard", kategori: "Yırtıcı & Savan", varyasyon: "Dağ/Kar • 32 HP", varyasyon_en: "Snow/Mountain • 32 HP", gorsel: "assets/ekran/hayvanlar_yirtici.jpg", aciklama: "Kar, buz ve dağ biyomlarında çıkar. Aslandan hızlı çevik avcı; elinde et tutarken saldırmaz, doğada %15 yavru doğar.", aciklama_en: "Spawns in snowy and mountain biomes. Agile predator faster than lions; calm with meat in hand and 15% natural cub rate." },
+  { ad: "Fil", ad_en: "Elephant", kategori: "Yırtıcı & Savan", varyasyon: "4 form • 55 HP", varyasyon_en: "4 forms • 55 HP", gorsel: "assets/ekran/hayvanlar_devler.jpg", aciklama: "Savanda 2–4'lü sürü halinde gezer. Vurulunca 9 hasarla saldırır; havuç, patates, buğday gibi 12 bitkisel yiyecekle sakinleşip erkek/dişi çiftleşir.", aciklama_en: "Roams savannas in herds of 2–4. Retaliates with 9 damage when hit; calms and breeds with 12 plant foods like carrots, potatoes, and wheat." },
+  { ad: "Gergedan", ad_en: "Rhino", kategori: "Yırtıcı & Savan", varyasyon: "Şarj • 60 HP", varyasyon_en: "Charge • 60 HP", gorsel: "assets/ekran/hayvanlar_devler.jpg", aciklama: "Kalın zırhlı savan devi. Vurulunca kafasını eğip yüksek hızla şarj eder ve geri tepme vurur; Gergedan Boynuzu düşürür!", aciklama_en: "Heavily armored savanna giant. Lowers its head to charge with strong knockback when attacked; drops Rhino Horn!" },
+  { ad: "Su Aygırı", ad_en: "Hippo", kategori: "Yırtıcı & Savan", varyasyon: "Amfibik • 55 HP", varyasyon_en: "Amphibious • 55 HP", gorsel: "assets/ekran/hayvanlar_devler.jpg", aciklama: "Nehir, bataklık ve savanda dinlenir. 7 bloktan fazla yaklaşanlara koca çenesini açıp 9 hasarla saldırır.", aciklama_en: "Rests near rivers, swamps, and savannas. Opens its massive jaws to attack anyone within 7 blocks for 9 damage." },
+  { ad: "Zürafa", ad_en: "Giraffe", kategori: "Yırtıcı & Savan", varyasyon: "4 form • 36 HP", varyasyon_en: "4 forms • 36 HP", gorsel: "assets/ekran/hayvanlar_devler.jpg", aciklama: "Uzun boyunlu barışçıl savan sürüleri! Vurulunca kaçar; bitkisel yiyecekle beslenip erkek/dişi çiftleşir.", aciklama_en: "Tall peaceful savanna herds that flee when attacked. Fed and bred with the same 12 plant foods as elephants." },
+
+  // Orman & Avustralya (13)
+  { ad: "Zebra", ad_en: "Zebra", kategori: "Orman & Avustralya", varyasyon: "Binek • Eyerlenebilir", varyasyon_en: "Mount • Saddleable", gorsel: "assets/ekran/hayvanlar_orman.jpg", aciklama: "Çizgili savan sürüsü (3–5'li). Barışçıldır ve vurulunca kaçar; üzerine eyer takıp sürebilirsin!", aciklama_en: "Striped savanna herds of 3–5. Peaceful and skittish; put a saddle on one to ride it!" },
+  { ad: "Geyik", ad_en: "Deer", kategori: "Orman & Avustralya", varyasyon: "Boynuzlu & Yavru", varyasyon_en: "Antlers & Fawn", gorsel: "assets/ekran/hayvanlar_orman.jpg", aciklama: "Orman, tayga ve ovada 2–4'lü sürülerle yaşar. Erkek, dişi ve %20 beyaz benekli yavru formları vardır.", aciklama_en: "Lives in forests, taigas, and plains with buck, doe, and 20% spotted fawn variants." },
+  { ad: "Ayı", ad_en: "Bear", kategori: "Orman & Avustralya", varyasyon: "3 renk • 40 HP", varyasyon_en: "3 colors • 40 HP", gorsel: "assets/ekran/hayvanlar_orman.jpg", aciklama: "Boz, Kara ve Tarçın ayılar! Vurulunca güçlü ısırıkla (7 hasar) karşılık verir ve Ayı Postu düşürür.", aciklama_en: "Brown, Black, and Cinnamon bears! Retaliates with a strong 7-damage bite and drops Bear Pelt." },
+  { ad: "Goril", ad_en: "Gorilla", kategori: "Orman & Avustralya", varyasyon: "Sürü • 42 HP", varyasyon_en: "Pack • 42 HP", gorsel: "assets/ekran/hayvanlar_orman.jpg", aciklama: "Gümüş sırtlı ve kara goriller! Birine vurursan yakındaki tüm sürü ağır geri tepmeyle karşılık verir; muz düşürür.", aciklama_en: "Silverback and dark gorillas! Attacking one aggros the nearby troop with heavy knockback; drops bananas." },
+  { ad: "Maymun", ad_en: "Monkey", kategori: "Orman & Avustralya", varyasyon: "3 tür • Muz Sever", varyasyon_en: "3 types • Banana", gorsel: "assets/ekran/hayvanlar_orman.jpg", aciklama: "Capuchin, Altın ve Örümcek maymunu ormanda gruplar halinde gezer. Muz veya meyve tutunca peşinden gelir!", aciklama_en: "Capuchin, Golden, and Spider monkeys roam Jungles in playful troops. Follow you when holding bananas or fruit!" },
+  { ad: "Kirpi", ad_en: "Hedgehog", kategori: "Orman & Avustralya", varyasyon: "Diken • 8 HP", varyasyon_en: "Spines • 8 HP", gorsel: "assets/ekran/hayvanlar_orman.jpg", aciklama: "Minik dikenli orman canlısı! Vurulunca kaçarken saldırana 2 diken hasarı yansıtır; Yakalama Filesi ile taşınabilir.", aciklama_en: "Tiny spiky forest critter! Reflects 2 thorn damage to attackers while fleeing and can be carried with the Capture Net." },
+  { ad: "Kunduz", ad_en: "Beaver", kategori: "Orman & Avustralya", varyasyon: "Amfibik • Odun", varyasyon_en: "Amphibious • Wood", gorsel: "assets/ekran/hayvanlar_orman.jpg", aciklama: "Nehir, orman ve taygada yaşar; suda yassı kuyruğunu çırparak yüzer ve sopa/meşe odunu düşürür.", aciklama_en: "Inhabits rivers, forests, and taigas; swims with its flat tail and drops sticks and oak logs." },
+  { ad: "Kanguru", ad_en: "Kangaroo", kategori: "Orman & Avustralya", varyasyon: "Yavrulu Kese • 32 HP", varyasyon_en: "Pouch Joey • 32 HP", gorsel: "assets/ekran/hayvanlar_avustralya.jpg", aciklama: "Kızıl (yetişkin kesesinde yavru!) ve Gri kangurular zıplayarak koşar; vurulunca güçlü geri tepmeli tekme atar.", aciklama_en: "Red (with pouch joey!) and Grey kangaroos hop across savannas and mesas; kick back hard when hit." },
+  { ad: "Koala", ad_en: "Koala", kategori: "Orman & Avustralya", varyasyon: "Uykucu • 18 HP", varyasyon_en: "Sleepy • 18 HP", gorsel: "assets/ekran/hayvanlar_avustralya.jpg", aciklama: "Ağaç yapraklarının yanında sık sık başını eğip uyur; bambu, elma ve yaprak tutunca yaklaşır.", aciklama_en: "Sleepy tree-loving marsupial that often naps near leaves; attracted to bamboo, apples, and foliage." },
+  { ad: "Wombat", ad_en: "Wombat", kategori: "Orman & Avustralya", varyasyon: "2 renk • 22 HP", varyasyon_en: "2 colors • 22 HP", gorsel: "assets/ekran/hayvanlar_avustralya.jpg", aciklama: "Bodur, dayanıklı ve sevimli Avustralya keseli hayvanı; havuç, patates ve buğdayla çekilir.", aciklama_en: "Sturdy, cute Australian marsupial in brown and dark coats; lured with carrots, potatoes, and wheat." },
+  { ad: "Ornitorenk", ad_en: "Platypus", kategori: "Orman & Avustralya", varyasyon: "Yumurtlar • Kova/File", varyasyon_en: "Egg-laying • Bucket/Net", gorsel: "assets/ekran/hayvanlar_avustralya.jpg", aciklama: "Ördek gagalı amfibik memeli! Yumurtlar ve bazen Kuş Yuvası bırakır; hem Yakalama Filesi hem Su Kovası ile taşınabilir.", aciklama_en: "Duck-billed amphibious mammal that lays eggs and nests! Capturable with both the Capture Net and Water Bucket." },
+  { ad: "Hamster", ad_en: "Hamster", kategori: "Orman & Avustralya", varyasyon: "4 renk • File", varyasyon_en: "4 colors • Net", gorsel: "assets/ekran/hayvanlar_ciftlik.jpg", aciklama: "Altın, Krem, Kahverengi ve Gri cüce renklerinde minik kemirgen! Tohumla yaklaşır, fileyle envantere alınır.", aciklama_en: "Tiny rodent in Golden, Cream, Brown, and Gray coats! Attracted to seeds and carried with the Capture Net." },
+  { ad: "Kapibara", ad_en: "Capybara", kategori: "Orman & Avustralya", varyasyon: "Huzur Aurası • 30 HP", varyasyon_en: "Chill Aura • 30 HP", gorsel: "assets/ekran/hayvanlar_ciftlik.jpg", aciklama: "Tüm hayvanlarla barışçıl takılan dev kemirgen! Yakınındaki oyuncuya hafif yenilenme (huzur aurası) verir.", aciklama_en: "Peaceful giant rodent that chills with every animal and grants gentle regeneration aura to nearby players." },
+
+  // Kuşlar (9)
+  { ad: "Kartal", ad_en: "Eagle", kategori: "Kuşlar", varyasyon: "2 tür • Yumurtlar", varyasyon_en: "2 types • Egg-laying", gorsel: "assets/ekran/hayvanlar_kuslar.jpg", aciklama: "Kel ve Kaya kartalları dağ/taygada yüksekte süzülür; 18 bloktaki oyuncuya dalış yapar, yumurtlar ve Kartal Tüyü düşürür.", aciklama_en: "Bald and Golden eagles soar over mountains, dive at players within 18 blocks, lay eggs, and drop Eagle Feathers." },
+  { ad: "Şahin", ad_en: "Hawk", kategori: "Kuşlar", varyasyon: "Hızlı Uçuş • Kafes", varyasyon_en: "Fast Flight • Cage", gorsel: "assets/ekran/hayvanlar_kuslar.jpg", aciklama: "Kızıl Kuyruklu Şahin ve Alaca Doğan hızlı daireler çizip dalış yapar; yumurtlar ve Kuş Kafesi'ne alınabilir.", aciklama_en: "Red-tailed Hawk and Peregrine circle swiftly, dive-attack, lay eggs, and fit inside a decorative Bird Cage." },
+  { ad: "Akbaba", ad_en: "Vulture", kategori: "Kuşlar", varyasyon: "Yumurtlar • Kafes", varyasyon_en: "Egg-laying • Cage", gorsel: "assets/ekran/hayvanlar_kuslar.jpg", aciklama: "Çöl ve mesada sürekli hareket halinde süzülür, arada yere konup kanatlarını katlar; dalışla saldırır, yumurtlar ve kafese alınır.", aciklama_en: "Circles endlessly over deserts and mesas, lands to fold its wings, dive-attacks, lays eggs, and can be caged." },
+  { ad: "Karga", ad_en: "Crow", kategori: "Kuşlar", varyasyon: "Sürü • File & Kafes", varyasyon_en: "Flock • Net & Cage", gorsel: "assets/ekran/hayvanlar_kuslar.jpg", aciklama: "Siyah ve Leş kargası sürü halinde yaşar. Birine vurursan tüm sürü saldırır; yumurtlar, fileye veya kafese alınır.", aciklama_en: "Black and Hooded crows live in flocks that defend each other when provoked; lay eggs and fit in nets or cages." },
+  { ad: "Baykuş", ad_en: "Owl", kategori: "Kuşlar", varyasyon: "3 tüy rengi • Gece", varyasyon_en: "3 colors • Nocturnal", gorsel: "assets/ekran/hayvanlar_kuslar.jpg", aciklama: "Kar, Alaca ve Puhu baykuşları gündüz dinlenip gece uçar. Yumurtlar; file ve 3D Kuş Kafesi ile taşınabilir.", aciklama_en: "Snowy, Tawny, and Eagle owls rest by day and glide at night. Lay eggs and fit inside nets or 3D Bird Cages." },
+  { ad: "Muhabbet Kuşu", ad_en: "Budgie", kategori: "Kuşlar", varyasyon: "5 renk • File & Kafes", varyasyon_en: "5 colors • Net & Cage", gorsel: "assets/ekran/hayvanlar_kuslar.jpg", aciklama: "Mavi, Yeşil-Sarı, Sarı, Beyaz ve Mor! Zararsızdır, tohum tutunca yaklaşır ve 3D kafeste süs olarak durur.", aciklama_en: "Comes in Blue, Green, Yellow, White, and Violet! Harmless seed-loving bird ideal for 3D decorative cages." },
+  { ad: "Flamingo", ad_en: "Flamingo", kategori: "Kuşlar", varyasyon: "2 renk • Tek Ayak", varyasyon_en: "2 colors • One Leg", gorsel: "assets/ekran/hayvanlar_kuslar.jpg", aciklama: "Sahil ve bataklıkta yaşayan pembe/mercan tüylü zarif kuş; dururken tek ayak üstünde dengede durur!", aciklama_en: "Elegant pink and coral shorebird that balances on one leg while resting near beaches and swamps!" },
+  { ad: "Ördek", ad_en: "Duck", kategori: "Kuşlar", varyasyon: "3 tür • Yuva & Kafes", varyasyon_en: "3 types • Nest & Cage", gorsel: "assets/ekran/hayvanlar_ciftlik.jpg", aciklama: "Yeşilbaş, Beyaz ve Kahverengi ördekler! Suda yüzer, yumurta ve doğal Kuş Yuvası bırakır; file ve kafese alınır.", aciklama_en: "Mallard, White, and Brown ducks! Swim smoothly, lay eggs and natural nests, and fit in nets or cages." },
+  { ad: "Tavus Kuşu", ad_en: "Peacock", kategori: "Kuşlar", varyasyon: "2 renk • Yelpaze", varyasyon_en: "2 colors • Fan Tail", gorsel: "assets/ekran/hayvanlar_ciftlik.jpg", aciklama: "Mavi-Zümrüt ve nadir Beyaz tavus kuşu! 5 panelli renkli kuyruğunu yelpaze gibi dikip açarak sergiler ve yumurtlar.", aciklama_en: "Blue-Emerald and rare White peacocks! Raise and fan open a vibrant 5-panel tail display and lay eggs." },
+
+  // Deniz & Kutup (10)
+  { ad: "Köpekbalığı", ad_en: "Shark", kategori: "Deniz & Kutup", varyasyon: "6 tür • 36 HP", varyasyon_en: "6 species • 36 HP", gorsel: "assets/ekran/hayvanlar_deniz.jpg", aciklama: "Büyük Beyaz, Çekiç Başlı, Kaplan, Camgöz, Balina ve Resif! Çenesini açıp ısırır, normal balıklara saldırmaz ve Köpekbalığı Dişi düşürür.", aciklama_en: "Great White, Hammerhead, Tiger, Camgoz, Whale & Reef sharks! Open jaws to bite, leave fish alone, and drop Shark Teeth." },
+  { ad: "Balina", ad_en: "Whale", kategori: "Deniz & Kutup", varyasyon: "5 tür • 100 HP", varyasyon_en: "5 species • 100 HP", gorsel: "assets/ekran/hayvanlar_deniz.jpg", aciklama: "Mavi, Kambur, Orka, Beluga ve Narval! Su fıskiyesi püskürtür, vurulunca kuyruk darbesi vurur ve Balina Derisi düşürür.", aciklama_en: "Blue, Humpback, Orca, Beluga, and Narwhal! Spout water jets, slam with tails if provoked, and drop Whale Hide." },
+  { ad: "Manta Vatozu", ad_en: "Manta Ray", kategori: "Deniz & Kutup", varyasyon: "2 tür • 28 HP", varyasyon_en: "2 types • 28 HP", gorsel: "assets/ekran/hayvanlar_deniz.jpg", aciklama: "Mavi ve benekli Gece Yarısı vatozları! Dev kanatlarını dalgalandırarak okyanusta zarifçe süzülür.", aciklama_en: "Blue and Midnight spotted manta rays that glide through open oceans flapping giant wing fins." },
+  { ad: "Denizanası", ad_en: "Jellyfish", kategori: "Deniz & Kutup", varyasyon: "4 renk • Su Kovası", varyasyon_en: "4 colors • Bucket", gorsel: "assets/ekran/hayvanlar_deniz.jpg", aciklama: "Pembe, Mavi, Mor ve Kehribar yarı saydam canlılar! Dokunanı hafifçe çarpar/zehirler; Su Kovası ile akvaryuma taşınır.", aciklama_en: "Translucent Pink, Blue, Purple, and Amber jellies! Slightly sting on touch and can be scooped with a Water Bucket." },
+  { ad: "Ahtapot", ad_en: "Octopus", kategori: "Deniz & Kutup", varyasyon: "4 renk • Kova/Yumurta", varyasyon_en: "4 colors • Bucket/Egg", gorsel: "assets/ekran/hayvanlar_deniz.jpg", aciklama: "Mercan, Mor, Mavi Halkalı ve Turkuaz! Vurulunca mürekkep püskürtüp saldırır; yumurtlar ve Su Kovası ile taşınır.", aciklama_en: "Coral, Purple, Blue-ringed, and Teal! Squirts ink and retaliates when struck; lays eggs and fits in a Water Bucket." },
+  { ad: "Yengeç", ad_en: "Crab", kategori: "Deniz & Kutup", varyasyon: "4 renk • Kova/File", varyasyon_en: "4 colors • Bucket/Net", gorsel: "assets/ekran/hayvanlar_deniz.jpg", aciklama: "Kırmızı, Mavi, Kum ve Turuncu sahil yengeçleri! Amfibiktir, yumurtlar; hem file hem Su Kovası ile alınır.", aciklama_en: "Red, Blue, Sand, and Orange amphibious crabs! Lay eggs and can be caught with a Capture Net or Water Bucket." },
+  { ad: "Karides", ad_en: "Shrimp", kategori: "Deniz & Kutup", varyasyon: "4 renk • Kova/File", varyasyon_en: "4 colors • Bucket/Net", gorsel: "assets/ekran/hayvanlar_deniz.jpg", aciklama: "Kırmızı, Pembe, Mavi ve Altın! Okyanuslarda 3–5'li yüzer, yumurtlar; file ve Su Kovası ile akvaryuma taşınır.", aciklama_en: "Red, Pink, Blue, and Gold shrimp swimming in schools; lay eggs and scoop cleanly into Water Buckets or nets." },
+  { ad: "Penguen", ad_en: "Penguin", kategori: "Deniz & Kutup", varyasyon: "Yumurtlar • Gri Civciv", varyasyon_en: "Eggs • Gray Chick", gorsel: "assets/ekran/hayvanlar_kutup.jpg", aciklama: "Kar ve buzda paytak yürür, suda hızla yüzer! Yumurtalarından kabarık gri civciv çıkar (fileyle taşınabilir).", aciklama_en: "Waddles on snow and darts through water! Hatches fluffy gray chicks from eggs (carryable with Capture Net)." },
+  { ad: "Mors", ad_en: "Walrus", kategori: "Deniz & Kutup", varyasyon: "Buzul Devi • 45 HP", varyasyon_en: "Ice Giant • 45 HP", gorsel: "assets/ekran/hayvanlar_kutup.jpg", aciklama: "Uzun fildişli kahverengi kutup devi! Buzda sakin yatar, vurulunca 7 hasarlı güçlü diş darbesi vurur.", aciklama_en: "Long-tusked arctic giant resting on icebergs; deals heavy 7-damage tusk attacks if provoked." },
+  { ad: "Fok Balığı", ad_en: "Seal", kategori: "Deniz & Kutup", varyasyon: "3 renk • Amfibik", varyasyon_en: "3 colors • Amphibious", gorsel: "assets/ekran/hayvanlar_kutup.jpg", aciklama: "Gri, Beyaz ve Benekli foklar kar kıyılarında ve plajlarda yaşar; balık tutunca sevimli şekilde yaklaşır!", aciklama_en: "Gray, White, and Spotted seals lounge along icy shores and beaches; approach happily for raw fish!" },
+
+  // Sürüngen & Böcek (7)
+  { ad: "Yılan", ad_en: "Snake", kategori: "Sürüngen & Böcek", varyasyon: "5 tür • Yuva & Zehir", varyasyon_en: "5 types • Nest & Venom", gorsel: "assets/ekran/hayvanlar_kutup.jpg", aciklama: "Zümrüt, Engerek, Kobra, Mercan ve Piton! Zehirle karşılık verir, yumurta ve yosunlu 3D Yılan Yuvası bırakır; fileye alınır.", aciklama_en: "Emerald, Viper, Cobra, Coral & Python! Retaliates with venom, leaves eggs & mossy 3D nests, and fits in the Capture Net." },
+  { ad: "Timsah", ad_en: "Crocodile", kategori: "Sürüngen & Böcek", varyasyon: "2 tür • 35 HP", varyasyon_en: "2 types • 35 HP", gorsel: "assets/ekran/hayvanlar_kutup.jpg", aciklama: "Bataklık ve nehir kenarında çift çenesini açıp kapatarak saldırır! Yumurta ve çamurlu 3D Timsah Yuvası bırakır.", aciklama_en: "Snaps animated double jaws in swamps and rivers! Lays eggs and decorative mud 3D crocodile nests." },
+  { ad: "Kelebek", ad_en: "Butterfly", kategori: "Sürüngen & Böcek", varyasyon: "6 desen • File", varyasyon_en: "6 patterns • Net", gorsel: "assets/ekran/hayvanlar_bocek.jpg", aciklama: "Mavi Morpho, Monarch, Zümrüt, Altın, Pembe ve Mor! Sürekli süzülüp yere konar; fileyle yakalanabilir.", aciklama_en: "Blue Morpho, Monarch, Emerald, Gold, Pink & Violet! Flutter continuously, land gently, and fit in Capture Nets." },
+  { ad: "Akrep", ad_en: "Scorpion", kategori: "Sürüngen & Böcek", varyasyon: "3 tür • Gece Zehir", varyasyon_en: "3 types • Night Venom", gorsel: "assets/ekran/hayvanlar_bocek.jpg", aciklama: "Sarı Çöl, Siyah İmparator ve Kızıl! Gündüz tarafsız, gece saldırgan; zehirli kuyruğuyla vurur ve yumurtlar.", aciklama_en: "Desert Yellow, Black Emperor & Red scorpions! Neutral by day, venomous hunters at night; lay hatchable eggs." },
+  { ad: "Peygamber Devesi", ad_en: "Mantis", kategori: "Sürüngen & Böcek", varyasyon: "3 renk • File", varyasyon_en: "3 colors • Net", gorsel: "assets/ekran/hayvanlar_bocek.jpg", aciklama: "Yeşil, Kahverengi ve Orkide Pembe! Vurulunca ön kollarıyla hızlı kesik atar; Yakalama Filesi ile taşınabilir.", aciklama_en: "Green, Brown, and Orchid Pink mantises! Strike quickly when provoked and fit inside the Capture Net." },
+  { ad: "Gergedan Böceği", ad_en: "Rhinoceros Beetle", kategori: "Sürüngen & Böcek", varyasyon: "3 metalik • 16 HP", varyasyon_en: "3 metallic • 16 HP", gorsel: "assets/ekran/hayvanlar_bocek.jpg", aciklama: "Metalik Zümrüt, Safir ve Bakır zırhlı minik böcek! Vurulunca boynuzuyla geri tepme vurur; fileyle yakalanır.", aciklama_en: "Metallic Emerald, Sapphire, and Copper armored beetle! Knocks attackers back with its horn; net-capturable." },
+  { ad: "Ateşböceği", ad_en: "Firefly", kategori: "Sürüngen & Böcek", varyasyon: "Parlar • Gece Sürüsü", varyasyon_en: "Glowing • Night Swarm", gorsel: "assets/ekran/hayvanlar_bocek.jpg", aciklama: "Gece bataklık ve nehirlerde karanlıkta parlayarak uçan minik sürüler! Yakalama Filesi ile üssüne taşınabilir.", aciklama_en: "Tiny glowing emissive swarms lighting up swamps and rivers at night! Carryable with the Capture Net." },
+
+  // Sistem & Ekipman (13)
+  { ad: "Hayvanlar Rehberi (Pokedeks)", ad_en: "Animals Guide Book (Pokedex)", kategori: "Sistem & Ekipman", varyasyon: "1 Kitap + 1 Tüy • 47 Portre", varyasyon_en: "1 Book + 1 Feather • 47 Portraits", gorsel: "assets/ekran/hayvanlar_final.jpg", aciklama: "47/47 gerçek 3D portreli interaktif rehber! Bir hayvana yaklaşıp baktığında otomatik ✓ Keşfedildi işaretlenir ve üstte ilerleme çubuğu güncellenir.", aciklama_en: "Interactive guide with 47 real 3D portraits! Automatically checks off ✓ Discovered with a progress bar as you spot animals." },
+  { ad: "Yakalama Filesi", ad_en: "Capture Net", kategori: "Sistem & Ekipman", varyasyon: "3 İp + 2 Çubuk • 16 Hayvan", varyasyon_en: "3 String + 2 Stick • 16 Animals", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "Kelebek, muhabbet kuşu, kirpi, ateşböceği, hamster, ördek, ornitorenk, yavru penguen gibi 16 küçük hayvanı envantere alıp istediğin yere bırak!", aciklama_en: "Catch and carry 16 small animals — butterflies, budgies, hedgehogs, fireflies, hamsters, ducks, platypuses, baby penguins & more!" },
+  { ad: "3D Kuş Kafesi (7 Blok)", ad_en: "3D Bird Cage (7 Blocks)", kategori: "Sistem & Ekipman", varyasyon: "1 Demir + 5 Parmaklık", varyasyon_en: "1 Iron + 5 Bars", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "Muhabbet, Karga, Baykuş, Şahin, Akbaba ve Ördek için gerçek 3D kafes blokları! Normal sağ tık: yere koy | Shift+Sağ tık: kuşu serbest bırak.", aciklama_en: "True 3D cage blocks for budgies, crows, owls, hawks, vultures, and ducks! Right-click places it; Shift+right-click releases the bird alive." },
+  { ad: "Akvaryum Su Kovaları", ad_en: "Aquarium Water Buckets", kategori: "Sistem & Ekipman", varyasyon: "5 Deniz Canlısı", varyasyon_en: "5 Aquatic Species", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "Normal Su Kovası ile Karides, Yengeç, Denizanası, Ahtapot ve Ornitorenk'e sağ tıkla! Dolu kova bloğa koyulduğunda suyu ve canlıyı birlikte bırakır.", aciklama_en: "Right-click shrimp, crabs, jellyfish, octopuses, or platypuses with a Water Bucket to scoop and place water + animal into aquariums!" },
+  { ad: "Doğal 3D Yuvacıklar", ad_en: "Natural 3D Nests", kategori: "Sistem & Ekipman", varyasyon: "Yılan • Timsah • Kuş", varyasyon_en: "Snake • Crocodile • Bird", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "Yılanlar yosunlu yuva, timsahlar sazlık-çamur yuva, kuşlar ve ornitorenkler daldan yuva bırakır; kırınca yumurta (+ kuş yuvasında çubuk) düşer!", aciklama_en: "Snakes, crocodiles, birds, and platypuses leave natural 3D decorative nests that drop hatchable eggs (and sticks for bird nests)!" },
+  { ad: "Gergedan Boynuzu Kaskı", ad_en: "Rhino Horn Helmet", kategori: "Sistem & Ekipman", varyasyon: "4 Zırh • 380 Dayanıklılık", varyasyon_en: "4 Armor • 380 Durability", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "Gergedan Boynuzu + Demir ile üretilir. Elmas kasktan güçlü 4 Zırh ve takılıyken sürekli Direnç I etkisi verir!", aciklama_en: "Crafted from Rhino Horn & Iron. Grants 4 Armor (stronger than diamond!) and passive Resistance I while worn." },
+  { ad: "Gergedan Boynuzu Kalkanı", ad_en: "Rhino Horn Shield", kategori: "Sistem & Ekipman", varyasyon: "Sol El • Geri Tepme", varyasyon_en: "Offhand • Knockback", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "1 Gergedan Boynuzu + 1 Kalkan! Elde tutulurken Direnç I sağlar ve hasar aldığında saldırana güçlü geri tepme vurur.", aciklama_en: "1 Rhino Horn + 1 Shield! Grants Resistance I in main or offhand and blasts attackers back when hit." },
+  { ad: "Köpekbalığı Dişi Kılıcı", ad_en: "Shark Tooth Sword", kategori: "Sistem & Ekipman", varyasyon: "9 Hasar • Su Bonusu", varyasyon_en: "9 Damage • Water Bonus", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "2 Köpekbalığı Dişi + 1 Çubuk! Elmas kılıçtan güçlü 9 hasar, 420 dayanıklılık ve suda vurulduğunda +2 ekstra hasar!", aciklama_en: "2 Shark Teeth + 1 Stick! Deals 9 base damage (420 durability) plus +2 bonus damage underwater with splash effects." },
+  { ad: "Ayı Postu Pelerini", ad_en: "Bear Pelt Cloak", kategori: "Sistem & Ekipman", varyasyon: "7 Zırh • 460 Dayanıklılık", varyasyon_en: "7 Armor • 460 Durability", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "3 Ayı Postu + 4 Deri ile üretilir. 7 Zırh ve giyildiğinde sürekli sıcak Direnç I koruması sağlar!", aciklama_en: "Crafted from 3 Bear Pelts + 4 Leather. Provides 7 Armor and constant warm Resistance I protection." },
+  { ad: "Kartal Tüyü Süsü", ad_en: "Eagle Feather Crest", kategori: "Sistem & Ekipman", varyasyon: "Yavaş Düşüş • 2 Zırh", varyasyon_en: "Slow Falling • 2 Armor", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "3 Kartal Tüyü + 2 Deri! Takılıyken yüksekten kartal gibi güvenle süzülmeni sağlayan Yavaş Düşüş etkisi verir.", aciklama_en: "3 Eagle Feathers + 2 Leather! Grants Slow Falling so you can glide safely off cliffs like an eagle." },
+  { ad: "Balina Derisi Sırt Çantası", ad_en: "Whale Hide Backpack", kategori: "Sistem & Ekipman", varyasyon: "12 Göz • Kalıcı Depo", varyasyon_en: "12 Slots • Persistent", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "4 Balina Derisi + 1 Sandık + 4 İp! Sağ tıkla 12 gözlü taşınabilir depo menüsünü açıp eşyalarını her yere taşı.", aciklama_en: "4 Whale Hide + 1 Chest + 4 String! Opens a persistent 12-slot portable inventory anywhere you right-click." },
+  { ad: "47 Özel Spawn Egg", ad_en: "47 Custom Spawn Eggs", kategori: "Sistem & Ekipman", varyasyon: "Minecraft 1.21.70+ Stil", varyasyon_en: "MC 1.21.70+ Style", gorsel: "assets/ekran/hayvanlar_final.jpg", aciklama: "Her hayvan için benzersiz yüz ve habitat tabanı! Yaratıcı envanterde tek bakışta hangi yumurtanın kime ait olduğu anlaşılır.", aciklama_en: "Unique pixel-art faces and habitat bases for all 47 creatures so every spawn egg is recognizable at a glance." },
+  { ad: "Muz & Üretim Malzemeleri", ad_en: "Banana & Crafting Materials", kategori: "Sistem & Ekipman", varyasyon: "6 Yeni Öğe • Kayış 47/47", varyasyon_en: "6 New Items • 47/47 Leash", gorsel: "assets/ekran/hayvanlar_sistem.jpg", aciklama: "Maymun/goril muzu, gergedan boynuzu, köpekbalığı dişi, ayı postu, kartal tüyü ve balina derisi; ayrıca tüm 47 hayvan kayışla taşınabilir!", aciklama_en: "Bananas, rhino horns, shark teeth, bear pelts, eagle feathers & whale hides; plus all 47 animals support leashes!" }
+];
+
+const HAYVANLAR_SURUM_NOTLARI = [
+  {
+    surum: "v1.0.0",
+    tarih: "31 Aralık 2026",
+    tarih_en: "December 31, 2026",
+    maddeler: [
+      "47 özel 3D hayvan eklendi: Yırtıcılar, Savan Devleri, Orman, Avustralya (Kanguru, Koala, Wombat, Ornitorenk), Çiftlik & Evcil (Tavus Kuşu, Ördek, Hamster, Kapibara), 7 Kuş, Okyanus & Kutup, Sürüngen ve Böcekler!",
+      "47 adet tek bakışta ayırt edilen özel Spawn Egg ve 47/47 portreli Keşif/Pokedeks özellikli Hayvanlar Rehberi eklendi.",
+      "7 gerçek 3D Kuş Kafesi bloğu (normal sağ tık yere koy, Shift+sağ tık kuşu serbest bırak) ve 5 Akvaryum Su Kovası eklendi.",
+      "3 doğal 3D yuva bloğu (Yılan, Timsah, Kuş Yuvası) ve 16 canlılık Yakalama Filesi eklendi.",
+      "Gergedan Kaskı/Kalkanı, Köpekbalığı Dişi Kılıcı, Ayı Postu Pelerini, Kartal Tüyü Süsü ve 12 gözlü Balina Derisi Sırt Çantası eklendi.",
+      "Tüm hayvanlar birbirine orantılı boyutlara getirildi, 47/47 kayış desteği ve besleme esnasında saldırmama koruması eklendi."
+    ],
+    maddeler_en: [
+      "Added 47 custom 3D animals: Big Cats, Savanna Giants, Forest, Australia (Kangaroo, Koala, Wombat, Platypus), Farm & Pets (Peacock, Duck, Hamster, Capybara), Birds, Ocean & Arctic, Reptiles & Bugs!",
+      "Added 47 recognizable pixel-art Spawn Eggs and a 47-portrait Pokedex Guide Book with automatic discovery tracking.",
+      "Added 7 decorative 3D Bird Cage blocks (right-click places, Shift+right-click releases bird) and 5 Aquarium Water Buckets.",
+      "Added 3 natural 3D Nest blocks (Snake, Crocodile, Bird) and the 16-species Capture Net.",
+      "Added Rhino Helmet/Shield, Shark Tooth Sword, Bear Cloak, Eagle Crest, and persistent 12-slot Whale Hide Backpack.",
+      "Proportional scales across all 47 animals, universal 47/47 leash support, and peaceful feeding-guard protection."
+    ]
+  }
+];
+
+const HAYVANLAR_SSS = [
+  {
+    soru: "Hangi Minecraft sürümleriyle uyumludur?",
+    soru_en: "Which Minecraft versions are supported?",
+    cevap: "Minecraft Bedrock 1.21.0 ve üzeri tüm Windows ve mobil sürümleriyle uyumludur (26.65 dahil). Tek <code>.mcaddon</code> dosyası hem davranış hem kaynak paketini otomatik içe aktarır.",
+    cevap_en: "Compatible with Minecraft Bedrock 1.21.0 and newer on Windows and Mobile (including 26.65). The single <code>.mcaddon</code> file imports both packs automatically."
+  },
+  {
+    soru: "Kuş kafesini yere nasıl koyarım ve kuşu nasıl bırakırım?",
+    soru_en: "How do I place a bird cage and release the bird?",
+    cevap: "Kafes boş veya dolu fark etmeksizin bir bloğa <strong>normal sağ tık</strong> yaptığında doğrudan 3D dekoratif blok olarak yere koyulur! Dolu kafeste eğilip sağ tıklarsan (<strong>Shift + sağ tık</strong>) kuş canlı olarak özgür kalır.",
+    cevap_en: "Simply <strong>right-click</strong> a block with an empty or filled cage to place it as a 3D decorative block! To release a bird alive from a filled cage, sneak and right-click (<strong>Shift + right-click</strong>)."
+  },
+  {
+    soru: "Köpekbalıkları ve yırtıcılar beslerken saldırır mı?",
+    soru_en: "Do sharks or predators attack while feeding?",
+    cevap: "Elinde uygun yiyecek (et veya ot) tutarken 19+ savaşçı hayvan sana saldırmaz (<em>animals_feeding</em> koruması). Aslan, kaplan, çita ve kar leoparı bir kez beslenince kalıcı barışçıl olur; köpekbalığı ise sadece elinde et varken veya besledikten sonraki kısa süre sakin kalır.",
+    cevap_en: "Holding the animal's favorite food keeps 19+ combat animals calm. Lions, tigers, cheetahs, and snow leopards turn permanently peaceful once fed; sharks stay calm only while holding meat or briefly after feeding."
+  },
+  {
+    soru: "Hayvanlar Rehberi nasıl üretilir ve Keşif Modu nasıl çalışır?",
+    soru_en: "How do I craft the Guide Book and use Discovery Mode?",
+    cevap: "Çalışma masasında <strong>1 Kitap + 1 Tüy</strong> (şekilsiz) ile üretilir. Herhangi bir hayvana 12 blok yaklaştığında veya 24 bloktan baktığında otomatik olarak rehberde <strong>✓ Keşfedildi</strong> olarak işaretlenir ve üstteki sayaç artar.",
+    cevap_en: "Craft it with <strong>1 Book + 1 Feather</strong> (shapeless). Approaching within 12 blocks or looking at any animal within 24 blocks automatically marks it <strong>✓ Discovered</strong> in the Pokedex counter."
+  },
+  {
+    soru: "Chat'te bilgilendirme spam mesajları çıkıyor mu?",
+    soru_en: "Does the mod spam chat or action bar messages?",
+    cevap: "Hayır! Moddaki tüm keşif, yakalama, kafes ve besleme sistemleri sohbet ve ekran mesajı üretmeden sessiz ses/parçacık efektleriyle çalışır.",
+    cevap_en: "No! Discovery, capture, cage, and feeding systems stay completely silent without any chat or action-bar spam."
+  }
+];
+
+let hayvanlarAktifKategori = "Tümü";
+let hayvanlarArama = "";
+let hayvanlarDownloadBound = false;
+
+function setupHayvanlarSearch() {
+  const input = document.getElementById("hayvanlar-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    hayvanlarArama = input.value.trim().toLowerCase();
+    renderHayvanlarItems();
+  });
+}
+
+function renderHayvanlarCategoryFilters() {
+  const wrap = document.getElementById("hayvanlar-category-filters");
+  if (!wrap) return;
+  wrap.innerHTML = HAYVANLAR_KATEGORILER.map((kat) => {
+    const active = kat === hayvanlarAktifKategori;
+    const count = kat === "Tümü"
+      ? HAYVANLAR_LISTESI.length
+      : HAYVANLAR_LISTESI.filter((i) => i.kategori === kat).length;
+    return `
+      <button type="button" class="filter-btn${active ? " active" : ""}" data-kat="${kat}" role="tab" aria-selected="${active}">
+        <span>${hayvanlarKatAdi(kat)}</span>
+        <span class="filter-count">${count}</span>
+      </button>
+    `;
+  }).join("");
+
+  wrap.querySelectorAll(".filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      hayvanlarAktifKategori = btn.dataset.kat;
+      renderHayvanlarCategoryFilters();
+      renderHayvanlarItems();
+    });
+  });
+}
+
+function renderHayvanlarItems() {
+  const grid = document.getElementById("hayvanlar-items-grid");
+  const empty = document.getElementById("hayvanlar-items-empty");
+  const countBadge = document.getElementById("hayvanlar-count-badge");
+  if (!grid) return;
+
+  const filtered = HAYVANLAR_LISTESI.filter((item) => {
+    const katMatch = hayvanlarAktifKategori === "Tümü" || item.kategori === hayvanlarAktifKategori;
+    if (!katMatch) return false;
+    if (!hayvanlarArama) return true;
+    const hay = `${item.ad} ${item.ad_en} ${item.aciklama} ${item.aciklama_en} ${item.varyasyon} ${item.varyasyon_en} ${item.kategori}`.toLowerCase();
+    return hay.includes(hayvanlarArama);
+  });
+
+  if (countBadge) countBadge.textContent = t("hayvanlar_badge_all")(filtered.length);
+  if (empty) empty.hidden = filtered.length > 0;
+
+  grid.innerHTML = filtered.map((b) => {
+    const ad = pickLang(b, "ad");
+    const kat = hayvanlarKatAdi(b.kategori);
+    const varyasyon = pickLang(b, "varyasyon");
+    const aciklama = pickLang(b, "aciklama");
+    const imgSrc = b.gorsel || HAYVANLAR_KATEGORI_GORSEL[b.kategori] || "assets/ekran/banner_hayvanlar.jpg";
+    return `
+      <article class="item-card">
+        <div class="item-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
+        <div class="item-body">
+          <div class="item-meta-row">
+            <span class="item-cat-label">${kat}</span>
+            ${varyasyon ? `<span class="item-var-label">${varyasyon}</span>` : ""}
+          </div>
+          <h3>${ad}</h3>
+          <p>${aciklama}</p>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderHayvanlarPage() {
+  const btn = document.getElementById("hayvanlar-download-btn");
+  const btnText = document.getElementById("hayvanlar-download-btn-text");
+  const zipBtn = document.getElementById("hayvanlar-download-zip-btn");
+  const zipBtnText = document.getElementById("hayvanlar-download-zip-btn-text");
+  const metaVersion = document.getElementById("hayvanlar-meta-version");
+  const metaSize = document.getElementById("hayvanlar-meta-size");
+  const metaGame = document.getElementById("hayvanlar-meta-game");
+  const heroBadge = document.getElementById("hayvanlar-hero-badge");
+  const note = document.getElementById("hayvanlar-download-note");
+
+  if (btn) {
+    btn.setAttribute("href", HAYVANLAR_INDIRME_YOLU);
+    btn.setAttribute("download", HAYVANLAR_INDIRME_DOSYA_ADI);
+  }
+  if (zipBtn) {
+    zipBtn.setAttribute("href", HAYVANLAR_INDIRME_ZIP_YOLU);
+    zipBtn.setAttribute("download", HAYVANLAR_INDIRME_ZIP_ADI);
+  }
+  if (!hayvanlarDownloadBound) {
+    hayvanlarDownloadBound = true;
+    if (btn) btn.addEventListener("click", () => { if (note) note.textContent = t("hayvanlar_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("hayvanlar_downloading_zip"); });
+  }
+  if (btnText) btnText.textContent = t("hayvanlar_btn_download");
+  if (zipBtnText) zipBtnText.textContent = t("hayvanlar_btn_download_zip");
+  if (metaVersion) metaVersion.textContent = `v${HAYVANLAR_SURUM}`;
+  if (metaSize) metaSize.textContent = HAYVANLAR_DOSYA_BOYUTU;
+  if (metaGame) metaGame.textContent = HAYVANLAR_OYUN_SURUMU;
+  if (heroBadge) heroBadge.textContent = t("hayvanlar_hero_badge");
+
+  const featGrid = document.getElementById("hayvanlar-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = HAYVANLAR_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      const imgSrc = item.gorsel || "assets/ekran/banner_hayvanlar.jpg";
+      return `
+        <article class="featured-card">
+          <div class="featured-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  renderHayvanlarCategoryFilters();
+  renderHayvanlarItems();
+
+  const chList = document.getElementById("hayvanlar-changelog-list");
+  if (chList) {
+    chList.innerHTML = HAYVANLAR_SURUM_NOTLARI.map((kayit) => {
+      const tarih = pickLang(kayit, "tarih");
+      const maddeler = pickLang(kayit, "maddeler");
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${kayit.surum}</span>
+            <span class="changelog-date">${tarih}</span>
+          </div>
+          <ul class="changelog-items">
+            ${maddeler.map((m) => `<li>${m}</li>`).join("")}
+          </ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("hayvanlar-faq-list");
+  if (faqList) {
+    faqList.innerHTML = HAYVANLAR_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>
