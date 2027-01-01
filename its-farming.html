@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T6W0EK3BWT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T6W0EK3BWT');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Its Farming v1.4.3 — SRYC</title>
+  <meta name="description" content="SRYC Its Farming v1.4.3 — Minecraft Bedrock için detaylı hayatta kalma tarım modu! 10 mahsul, 3 meyve ağacı, 17 işlenmiş ürün, 8 ihracat kasası, 5 yuvarlak 3D işleme makinesi, elmas ekonomili 4 tüccar, WASD kontrollü saydam camlı 3 traktör, 54 slot römork, 3 ataşman, fıskiye, korkuluk ve görsel Çiftlik Rehberi." />
+  <meta name="theme-color" content="#141210" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="SRYC" />
+  <meta property="og:title" content="Its Farming v1.4.3 — SRYC" />
+  <meta property="og:description" content="10 mahsul, 3 meyve ağacı, 5 işleme makinesi, elmas ekonomili 4 tüccar, WASD traktör, 54 slot römork, 3 ataşman ve görsel Çiftlik Rehberi. Ücretsiz .mcaddon indir." />
+  <meta property="og:image" content="assets/ekran/banner_its_farming.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Its Farming v1.4.3 — SRYC" />
+  <meta name="twitter:description" content="SRYC Its Farming v1.4.3 — Minecraft Bedrock." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23182014'/%3E%3Crect x='2' y='11' width='12' height='3' fill='%236a4326'/%3E%3Crect x='3' y='6' width='10' height='5' fill='%233d963a'/%3E%3Crect x='5' y='3' width='6' height='4' fill='%23e8b931'/%3E%3Crect x='11' y='2' width='3' height='3' fill='%234ee2e4'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="its-farming">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SRYC Ana Sayfa">
+        <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="5" fill="#1e1915" stroke="#4a4136" stroke-width="1"/>
+          <polygon points="12,4 19,8 12,12 5,8" fill="#e06d3b"/>
+          <polygon points="5,8 12,12 12,20 5,16" fill="#9c4824"/>
+          <polygon points="19,8 12,12 12,20 19,16" fill="#d4a853"/>
+        </svg>
+        <span class="brand-name">SRYC</span>
+      </a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="index.html?kategori=eklenti#eklentiler" data-nav-cat="eklenti" class="active" aria-current="page" data-i18n="nav_addons">Eklentiler</a>
+        <a href="index.html?kategori=texture#eklentiler" data-nav-cat="texture" data-i18n="nav_textures">Textureler</a>
+        <a href="index.html?kategori=harita#eklentiler" data-nav-cat="harita" data-i18n="nav_maps">Haritalar</a>
+        <a href="index.html#hakkinda" data-i18n="nav_about">Hakkında</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="nav-search-toggle" class="nav-search-btn" aria-expanded="false" aria-controls="nav-search-panel" aria-label="Ara">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <span data-i18n="nav_search">Ara</span>
+        </button>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Dil değiştir / Switch language">
+          <span class="lang-opt" data-lang="tr">TR</span>
+          <span class="lang-sep">|</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+      </div>
+    </div>
+    <div id="nav-search-panel" class="nav-search-panel" hidden>
+      <div class="container nav-search-panel-inner">
+        <form id="nav-search-form" class="nav-search-form" role="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"/>
+          </svg>
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Eklenti, texture veya harita ara..." autocomplete="off" />
+          <button type="button" id="nav-search-close" class="nav-search-close" aria-label="Kapat">×</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" hidden></div>
+      </div>
+    </div>
+  </header>
+  <nav class="page-subnav" aria-label="Sayfa Bölümleri">
+    <div class="container page-subnav-inner">
+      <a href="index.html#eklentiler" class="subnav-back" data-i18n="nav_back">← Eklentiler</a>
+      <a href="#one-cikanlar" data-i18n="nav_featured">Öne Çıkanlar</a>
+      <a href="#katalog" data-i18n="nav_farming_catalog">İçerik &amp; Sistemler</a>
+      <a href="#surum-notlari" data-i18n="nav_changelog">Neler Yeni</a>
+      <a href="#kurulum" data-i18n="nav_install">Kurulum</a>
+      <a href="#sss" data-i18n="nav_faq">SSS</a>
+      <a href="#indir" class="subnav-cta" data-i18n="nav_download">İndir</a>
+    </div>
+  </nav>
+
+  <div class="ad-slot ad-slot-top" data-ad-slot="top" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="indir">
+      <div class="container hero-inner">
+        <nav class="breadcrumb" aria-label="Sayfa Yolu">
+          <a href="index.html">SRYC</a>
+          <span aria-hidden="true">/</span>
+          <a href="index.html#eklentiler" data-i18n="nav_addons">Eklentiler</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="addon_farming_name">Its Farming</span>
+        </nav>
+        <div class="hero-badge" id="farming-hero-badge">Minecraft Bedrock 1.26+ • v1.4.3 • Hayatta Kalma Tarım Modu • Ücretsiz</div>
+        <h1 data-i18n="farming_title">Its Farming</h1>
+        <div class="hero-banner-wrap">
+          <img src="assets/ekran/banner_its_farming.jpg" alt="Its Farming v1.4.3 — Traktörler, Meyve Bahçesi ve Pazar Meydanı" class="hero-banner" />
+        </div>
+        <p class="hero-desc" data-i18n="farming_desc">
+          Sıfırdan tasarlanmış, <strong>elmas ekonomili ve detaylı 3D hayatta kalma tarım modu!</strong> Dünyada doğal oluşan <strong>10 yeni mahsul</strong> ve <strong>3 meyve ağacını</strong> keşfet, <strong>5 yuvarlak 3D işleme makinesinde</strong> şişe gerektirmeden <strong>×2 verimle</strong> salça, reçel, pekmez, meyve suyu, yağ, un ve turşu üret, <strong>8 ihracat kasası</strong> hazırla. Fenerli <strong>3 pazar tezgâhıyla</strong> köylülere meslek verip vanilla ticaret penceresinden elmas kazan; kazandığın elmaslarla <strong>WASD kontrollü, saydam camlı 3 traktör</strong>, <strong>doldukça yükselen 54 slot römork</strong> ve <strong>Pulluk / Mibzer / Hasat</strong> ataşmanlarını al!
+        </p>
+        <div class="hero-actions">
+          <a href="indir/Its_Farming_v1.4.3.mcaddon" id="farming-download-btn" class="btn-download" download="Its_Farming_v1.4.3.mcaddon">
+            <span class="btn-icon" aria-hidden="true">⬇</span>
+            <span id="farming-download-btn-text">Ücretsiz İndir .mcaddon (v1.4.3)</span>
+          </a>
+          <a href="indir/Its_Farming_v1.4.3.zip" id="farming-download-zip-btn" class="btn-secondary btn-download-zip" download="Its_Farming_v1.4.3.zip">
+            <span class="btn-icon" aria-hidden="true">⬇</span>
+            <span id="farming-download-zip-btn-text">ZIP İndir (v1.4.3)</span>
+          </a>
+          <div class="download-meta" aria-label="Paket Bilgileri">
+            <span class="meta-pill" id="farming-meta-version">v1.4.3</span>
+            <span class="meta-pill" id="farming-meta-size">367.4 KB</span>
+            <span class="meta-pill meta-pill-game" id="farming-meta-game">Minecraft Bedrock 1.26+</span>
+            <span class="meta-pill" data-i18n="meta_platforms">Windows &amp; Mobil</span>
+          </div>
+        </div>
+        <div class="hero-subactions">
+          <a href="#katalog" class="btn-secondary" data-i18n="farming_cta_list">Tüm İçerikleri İncele</a>
+          <a href="#kurulum" class="btn-secondary" data-i18n="ev_cta_install">Nasıl Kurulur?</a>
+          <a href="index.html#eklentiler" class="btn-secondary" data-i18n="ev_cta_back">← Tüm Eklentiler</a>
+        </div>
+        <p id="farming-download-note" class="download-note" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="one-cikanlar">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="featured_heading">Öne Çıkanlar</h2>
+          <p data-i18n="farming_featured_sub">Doğal mahsullerden bakır fıskiyeye, 5 işleme makinesinden fenerli pazar meydanına ve WASD kontrollü 3D traktörlere kadar her detay.</p>
+        </div>
+        <div id="farming-featured-grid" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="katalog">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-i18n="farming_catalog_heading">Mahsuller, Makineler, Ticaret &amp; Araçlar</span> <span id="farming-count-badge" class="count-badge"></span></h2>
+          <p data-i18n="farming_catalog_sub">Kategori seçebilir veya arama yaparak 10 mahsulü, 3 meyve ağacını, 5 makineyi, elmas takaslarını, araçları ve görsel Çiftlik Rehberini inceleyebilirsin.</p>
+        </div>
+
+        <div class="items-controls">
+          <div id="farming-category-filters" class="category-filters" role="tablist" aria-label="Its Farming Kategorileri"></div>
+          <div class="search-wrap">
+            <label for="farming-search" class="sr-only" data-i18n="farming_search_label">Özellik veya ürün ara</label>
+            <input
+              type="search"
+              id="farming-search"
+              class="search-input"
+              placeholder="Ara... (ör. domates, traktör, römork, salça, elmas, fıskiye, rehber)"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div id="farming-items-grid" class="items-grid"></div>
+        <p id="farming-items-empty" class="items-empty" data-i18n="farming_empty" hidden>Aramanıza uygun ürün veya sistem bulunamadı.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="surum-notlari">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="changelog_heading">Neler Yeni?</h2>
+          <p data-i18n="changelog_sub">Sürüm geçmişi ve pakete eklenen özellikler.</p>
+        </div>
+        <div id="farming-changelog-list" class="changelog-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="kurulum">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="install_heading">Nasıl Kurulur?</h2>
+          <p data-i18n="install_sub">4 basit adımda dünyana ekleyip hemen kullanmaya başlayabilirsin.</p>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step_1_title">Dosyayı İndir</h3>
+            <p data-i18n="farming_step_1_desc">Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>Its_Farming_v1.4.3.mcaddon</code> dosyasını (367.4 KB) indir.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step_2_title">Dokun / Çift Tıkla ve İçe Aktar</h3>
+            <p data-i18n="step_2_desc">İndirdiğin <code>.mcaddon</code> dosyasına mobilde dokun veya bilgisayarda çift tıkla; Minecraft Bedrock otomatik açılır ve hem Behavior hem Resource paketini içe aktarır.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="farming_step_3_title">Dünyada Etkinleştir</h3>
+            <p data-i18n="farming_step_3_desc">Bir <strong>Hayatta Kalma</strong> dünyasında Kaynak ve Davranış Paketlerinden <em>Its Farming</em> ikilisini etkinleştir. Ek deneysel ayar gerekmez.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="farming_step_4_title">Rehberi Aç ve Çiftliğini Kur</h3>
+            <p data-i18n="farming_step_4_desc">İlk girişte envanterine <strong>Çiftlik Rehberi</strong> otomatik eklenir; sağ tıklayıp tüm ekim, makine, araç ve elmas takas rehberini görerek hemen başla!</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sss">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faq_heading">Sık Sorulan Sorular</h2>
+          <p data-i18n="faq_sub">Uyumluluk, bilinen sınırlar ve kullanım hakkında merak edilenler.</p>
+        </div>
+        <div id="farming-faq-list" class="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Görsel Önizleme" hidden>
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Kapat">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand" data-i18n="footer_farming_brand">SRYC — Its Farming</p>
+      <p class="footer-disclaimer" data-i18n="footer_disclaimer">
+        Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

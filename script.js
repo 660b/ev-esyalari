@@ -103,6 +103,15 @@ const RAFT_INDIRME_ZIP_ADI = "Raft_Okyanus_v1.1.zip";
 const RAFT_INDIRME_ZIP_YOLU = `indir/${RAFT_INDIRME_ZIP_ADI}`;
 const RAFT_YT_ID = "mMgE_X4a0Gc";
 
+// Its Farming — Detaylı Hayatta Kalma Tarım Modu
+const FARMING_SURUM = "1.4.3";
+const FARMING_OYUN_SURUMU = "Minecraft Bedrock 1.26+";
+const FARMING_DOSYA_BOYUTU = "367.4 KB";
+const FARMING_INDIRME_DOSYA_ADI = "Its_Farming_v1.4.3.mcaddon";
+const FARMING_INDIRME_YOLU = `indir/${FARMING_INDIRME_DOSYA_ADI}`;
+const FARMING_INDIRME_ZIP_ADI = "Its_Farming_v1.4.3.zip";
+const FARMING_INDIRME_ZIP_YOLU = `indir/${FARMING_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -507,6 +516,30 @@ const UI_TEXT = {
     raft_step_3_desc: "Yeni bir <strong>Hayatta Kalma</strong> dünyasında Kaynak ve Davranış Paketlerinden <em>Raft: Okyanusta Hayatta Kalma</em> ikilisini etkinleştir. Ek deneysel ayar gerekmez.",
     raft_step_4_title: "Doğ ve Hayatta Kalmaya Başla",
     raft_step_4_desc: "Dünyaya girdiğinde script okyanusu ve 3×3 salını otomatik kurar; başlangıç setinle (Kanca, Tahta Mızrak, Su Kabı, Rehber, Görev Kitabı) hemen başla!",
+    title_farming: "Its Farming v1.4.3 — SRYC",
+    footer_farming_brand: "SRYC — Its Farming",
+    nav_farming_catalog: "İçerik & Sistemler",
+    addon_farming_name: "Its Farming",
+    farming_title: "Its Farming",
+    farming_desc: "Sıfırdan tasarlanmış, <strong>elmas ekonomili ve detaylı 3D hayatta kalma tarım modu!</strong> Dünyada doğal oluşan <strong>10 yeni mahsul</strong> ve <strong>3 meyve ağacını</strong> keşfet, <strong>5 yuvarlak 3D işleme makinesinde</strong> şişe gerektirmeden <strong>×2 verimle</strong> salça, reçel, pekmez, meyve suyu, yağ, un ve turşu üret, <strong>8 ihracat kasası</strong> hazırla. Fenerli <strong>3 pazar tezgâhıyla</strong> köylülere meslek verip vanilla ticaret penceresinden elmas kazan; kazandığın elmaslarla <strong>WASD kontrollü, saydam camlı 3 traktör</strong>, <strong>doldukça yükselen 54 slot römork</strong> ve <strong>Pulluk / Mibzer / Hasat</strong> ataşmanlarını al!",
+    farming_hero_badge: `${FARMING_OYUN_SURUMU} • v${FARMING_SURUM} • Hayatta Kalma Tarım Modu • Ücretsiz`,
+    farming_btn_download: `Ücretsiz İndir .mcaddon (v${FARMING_SURUM})`,
+    farming_btn_download_zip: `ZIP İndir (v${FARMING_SURUM})`,
+    farming_downloading: `${FARMING_INDIRME_DOSYA_ADI} indiriliyor...`,
+    farming_downloading_zip: `${FARMING_INDIRME_ZIP_ADI} indiriliyor...`,
+    farming_cta_list: "Tüm İçerikleri İncele",
+    farming_featured_sub: "Doğal mahsullerden bakır fıskiyeye, 5 işleme makinesinden fenerli pazar meydanına ve WASD kontrollü 3D traktörlere kadar her detay.",
+    farming_catalog_heading: "Mahsuller, Makineler, Ticaret & Araçlar",
+    farming_catalog_sub: "Kategori seçebilir veya arama yaparak 10 mahsulü, 3 meyve ağacını, 5 makineyi, elmas takaslarını, araçları ve görsel Çiftlik Rehberini inceleyebilirsin.",
+    farming_search_label: "Özellik veya ürün ara",
+    farming_search_ph: "Ara... (ör. domates, traktör, römork, salça, elmas, fıskiye, rehber)",
+    farming_empty: "Aramanıza uygun ürün veya sistem bulunamadı.",
+    farming_badge_all: (n) => `${n} Sistem & Kategori`,
+    farming_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${FARMING_INDIRME_DOSYA_ADI}</code> dosyasını (${FARMING_DOSYA_BOYUTU}) indir.`,
+    farming_step_3_title: "Dünyada Etkinleştir",
+    farming_step_3_desc: "Bir <strong>Hayatta Kalma</strong> dünyasında Kaynak ve Davranış Paketlerinden <em>Its Farming</em> ikilisini etkinleştir. Ek deneysel ayar gerekmez.",
+    farming_step_4_title: "Rehberi Aç ve Çiftliğini Kur",
+    farming_step_4_desc: "İlk girişte envanterine <strong>Çiftlik Rehberi</strong> otomatik eklenir; sağ tıklayıp tüm ekim, makine, araç ve elmas takas rehberini görerek hemen başla!",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -903,6 +936,30 @@ const UI_TEXT = {
     raft_step_3_desc: "In a new <strong>Survival</strong> world, activate both the Behavior and Resource packs for <em>Raft: Ocean Survival</em>. No experimental toggles required.",
     raft_step_4_title: "Spawn & Start Surviving",
     raft_step_4_desc: "The script auto-builds the ocean and your 3×3 starter raft on spawn — jump right in with your Hook, Wooden Spear, Water Cup, Guide, and Quest Book!",
+    title_farming: "Its Farming v1.4.3 — SRYC",
+    footer_farming_brand: "SRYC — Its Farming",
+    nav_farming_catalog: "Features & Systems",
+    addon_farming_name: "Its Farming",
+    farming_title: "Its Farming",
+    farming_desc: "A detailed <strong>3D survival farming add-on with a diamond economy!</strong> Discover <strong>10 naturally spawning crops</strong> and <strong>3 fruit trees</strong>, process harvests with <strong>×2 bottle-free yield</strong> inside <strong>5 rounded 3D machines</strong> (pastes, jams, molasses, juices, oil, flours, pickles), and pack <strong>8 export crates</strong>. Assign villager professions using <strong>3 lantern-lit market stalls</strong> for vanilla diamond trading, then spend your diamonds on <strong>3 WASD-steered tractors with transparent cab glass</strong>, a <strong>54-slot trailer with rising cargo</strong>, and <strong>Plow / Seeder / Harvester</strong> attachments!",
+    farming_hero_badge: `${FARMING_OYUN_SURUMU} • v${FARMING_SURUM} • Survival Farming Add-On • Free`,
+    farming_btn_download: `Free Download .mcaddon (v${FARMING_SURUM})`,
+    farming_btn_download_zip: `Download ZIP (v${FARMING_SURUM})`,
+    farming_downloading: `Downloading ${FARMING_INDIRME_DOSYA_ADI}...`,
+    farming_downloading_zip: `Downloading ${FARMING_INDIRME_ZIP_ADI}...`,
+    farming_cta_list: "Explore All Features",
+    farming_featured_sub: "From wild crops and brass sprinklers to 5 processing machines, lantern-lit market stalls, and WASD-driven 3D tractors.",
+    farming_catalog_heading: "Crops, Machines, Trading & Vehicles",
+    farming_catalog_sub: "Filter by category or search to explore 10 crops, 3 fruit trees, 5 machines, diamond trades, vehicles, and the visual Farming Guide Book.",
+    farming_search_label: "Search features or items",
+    farming_search_ph: "Search... (e.g. tomato, tractor, trailer, paste, diamond, sprinkler, guide)",
+    farming_empty: "No features or items matched your search.",
+    farming_badge_all: (n) => `${n} Systems & Features`,
+    farming_step_1_desc: `Click the <strong>Download</strong> button above to download <code>${FARMING_INDIRME_DOSYA_ADI}</code> (${FARMING_DOSYA_BOYUTU}).`,
+    farming_step_3_title: "Enable in Your World",
+    farming_step_3_desc: "In a <strong>Survival</strong> world, enable both the Behavior and Resource packs for <em>Its Farming</em>. No experimental toggles required.",
+    farming_step_4_title: "Open the Guide & Build Your Farm",
+    farming_step_4_desc: "On first spawn you automatically receive the <strong>Farming Guide Book</strong> — right-click to view every crop, machine recipe, vehicle, and diamond trade!",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -1136,6 +1193,22 @@ const EKLENTILER = [
     aciklama: "Tamamen bağımsız Raft hayatta kalma modu! Script doğduğun dünyayı otomatik 256×256 okyanusa çevirip 3×3 salını kurar; gündüz/gece ufuk sisi chunk sınırlarını gizler. Fırlatma Kancası, Toplama Ağı, sesli 10 aşamalı Görev Kitabı, Su Damıtıcı, Izgara, Yelken, Çapa, köpek balığı savunması, Çelik Çene (Alfa Megalodon) ve Derin Kraken bosslarıyla kurtarma finali!",
     aciklama_en: "Completely standalone Raft survival add-on! Auto-clears a 256×256 ocean with a 3×3 starter raft and day/night horizon fog hiding distant chunks. Features Throwing Hook, Collection Net, 10-step Quest Book with sounds & checkmarks, Purifier, Grill, Sail, Anchor, shark defense, Ironjaw & Deep Kraken bosses, and rescue finale!",
     gorsel: "assets/ekran/banner_raft.jpg",
+    ikon: "ev_esyalari"
+  },
+  {
+    ad: "Its Farming",
+    ad_en: "Its Farming",
+    tur: "eklenti",
+    sayfa: "its-farming.html",
+    surum: `v${FARMING_SURUM}`,
+    surum_en: `v${FARMING_SURUM}`,
+    oyunSurumu: FARMING_OYUN_SURUMU,
+    etiket: "10 Mahsul • 5 Makine • Elmas Ticareti • WASD Traktör & Römork",
+    etiket_en: "10 Crops • 5 Machines • Diamond Trades • WASD Tractor & Trailer",
+    durum: "yayinda",
+    aciklama: "Detaylı 3D hayatta kalma tarım modu! Doğada otomatik oluşan 10 mahsul ve 3 meyve ağacı, 17 işlenmiş ürün, 8 ihracat kasası, 5 yuvarlak 3D işleme makinesi (şişesiz ×2 verim), fenerli 3 pazar tezgâhı ve 4 elmas tüccarı, WASD kontrollü saydam camlı 3 traktör, doldukça yükselen 54 slot römork, 3 ataşman (Pulluk/Mibzer/Hasat), Otomatik Fıskiye, Korkuluk ve görsel Çiftlik Rehberi!",
+    aciklama_en: "Detailed 3D survival farming add-on! 10 naturally spawning crops, 3 fruit trees, 17 processed goods, 8 export crates, 5 rounded 3D processing machines (×2 bottle-free yield), 3 lantern-lit market stalls with 4 diamond traders, 3 WASD-steered tractors with transparent glass, 54-slot trailer with rising cargo heap, 3 attachments, Auto Sprinkler, Scarecrow, and visual Farming Guide Book!",
+    gorsel: "assets/ekran/banner_its_farming.jpg",
     ikon: "ev_esyalari"
   },
   {
@@ -2806,7 +2879,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : (page === "texture" ? t("title_texture") : (page === "fps-boost" ? t("title_fps") : (page === "zoom" ? t("title_zoom") : (page === "raft" ? t("title_raft") : t("title_ev")))))))))))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : (page === "texture" ? t("title_texture") : (page === "fps-boost" ? t("title_fps") : (page === "zoom" ? t("title_zoom") : (page === "raft" ? t("title_raft") : (page === "its-farming" ? t("title_farming") : t("title_ev"))))))))))))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -2832,6 +2905,8 @@ function applyStaticTranslations() {
   if (zoomSearch) zoomSearch.placeholder = t("zoom_search_ph");
   const raftSearch = document.getElementById("raft-search");
   if (raftSearch) raftSearch.placeholder = t("raft_search_ph");
+  const farmingSearch = document.getElementById("farming-search");
+  if (farmingSearch) farmingSearch.placeholder = t("farming_search_ph");
   const golemSearch = document.getElementById("golem-search");
   if (golemSearch) golemSearch.placeholder = t("golem_search_ph");
   const guvenlikSearch = document.getElementById("guvenlik-search");
@@ -3289,6 +3364,10 @@ function renderAll() {
   }
   if (page === "raft") {
     renderRaftPage();
+    return;
+  }
+  if (page === "its-farming") {
+    renderFarmingPage();
     return;
   }
   setupDownloadSection();
@@ -3795,6 +3874,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (page === "raft") {
     setupRaftSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "its-farming") {
+    setupFarmingSearch();
     setupLightbox();
     renderAll();
     return;
@@ -7466,6 +7551,7 @@ function renderTexturePage() {
   }
 }
 
+
 // ============================================================
 // SRYC FPS Boost — Optimizasyon Texture Pack Sayfası
 // ============================================================
@@ -7724,6 +7810,7 @@ function renderFpsBoostPage() {
   }
 }
 
+
 // ============================================================
 // SRYC Zoom — Dürbünsüz Zoom Behavior Pack Sayfası
 // ============================================================
@@ -7959,6 +8046,7 @@ function renderZoomPage() {
     });
   }
 }
+
 
 // ============================================================
 // Raft: Okyanusta Hayatta Kalma v1.1 Sayfası
@@ -8218,6 +8306,292 @@ function renderRaftPage() {
   const faqList = document.getElementById("raft-faq-list");
   if (faqList) {
     faqList.innerHTML = RAFT_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+// ============================================================
+// Its Farming v1.4.3 — Detay Sayfası Verisi & Render
+// ============================================================
+const FARMING_ONE_CIKANLAR = [
+  {
+    ad: "10 Mahsul & 3 Meyve Ağacı",
+    ad_en: "10 Crops & 3 Fruit Trees",
+    aciklama: "Ovalarda, ormanlarda ve nehir kenarlarında otomatik oluşan sırıklı domates, uzun altın mısır, 12 yapraklı 3D ayçiçeği, çilek, pirinç ve sarkan 3D meyveli elma, armut, portakal ağaçları.",
+    aciklama_en: "Naturally spawning staked tomatoes, tall corn, 12-petal 3D sunflowers, strawberries, riverbank rice, and apple, pear & orange trees with dangling 3D fruits.",
+    gorsel: "assets/ekran/its_farming_tarla.jpg"
+  },
+  {
+    ad: "Bakır Fıskiye & Korkuluk",
+    ad_en: "Brass Sprinkler & Scarecrow",
+    aciklama: "Yan dişlili 3D bakır fıskiye 5×5 tarla alanını sürekli sulu tutup büyümeyi hızlandırır. Ekose gömlekli korkuluk 7×7 alandaki toprağı ezilmeye ve kurumaya karşı korur.",
+    aciklama_en: "Geared 3D brass sprinkler keeps a 5×5 area continuously hydrated and boosts growth. The plaid scarecrow protects 7×7 farmland from drying or trampling.",
+    gorsel: "assets/ekran/its_farming_fiskiye.jpg"
+  },
+  {
+    ad: "5 Yuvarlak 3D İşleme Makinesi",
+    ad_en: "5 Rounded 3D Processing Machines",
+    aciklama: "Ateş hazneli Salça Kazanı, vida kollu Meyve Presi, 12 kenarlı Taş Değirmen, çemberli Turşu Fıçısı ve Kasalama Tezgâhı — şişesiz ×2 verim, canlı buhar/ses efektleri ve Türkçe tarif menüsü!",
+    aciklama_en: "Brick-hearth Sauce Cauldron, screw Fruit Press, 12-sided Stone Mill, hooped Pickling Barrel, and Packing Bench — ×2 bottle-free yield, particles, sounds & recipe picker!",
+    gorsel: "assets/ekran/its_farming_makineler.jpg"
+  },
+  {
+    ad: "Fenerli Pazar & 4 Elmas Tüccarı",
+    ad_en: "Lantern Market & 4 Diamond Traders",
+    aciklama: "Tohumcu, Hal Tüccarı ve Makine Ustası tezgâhlarıyla köylülere meslek ver; ayrıca dünyada doğal gezen Seyyar Çiftlik Tüccarıyla vanilla ticaret penceresinde elmas alışverişi yap!",
+    aciklama_en: "Assign professions via Seed, Market & Mechanic stalls or trade with the naturally wandering Farm Trader through genuine vanilla villager trade windows using diamonds!",
+    gorsel: "assets/ekran/its_farming_pazar.jpg"
+  },
+  {
+    ad: "WASD Traktör & 54 Slot Römork",
+    ad_en: "WASD Tractor & 54-Slot Trailer",
+    aciklama: "Fareyle serbestçe etrafa bakarken sadece WASD ile sür! Saydam camlı kabin, 12 kenarlı yuvarlak tekerlekler, egzoz dumanı, dönen biçer tamburu ve doldukça yükselen römork yükü.",
+    aciklama_en: "Pure WASD steering with free mouse camera look! Transparent cab glass, 12-sided round lugged wheels, exhaust smoke, spinning harvester reel, and rising trailer cargo heap.",
+    gorsel: "assets/ekran/its_farming_traktor.jpg"
+  },
+  {
+    ad: "3 Renkli Traktör & Büyük Çiftlik",
+    ad_en: "3 Tractor Colors & Full Farm Loop",
+    aciklama: "Kırmızı, Yeşil ve Mavi traktörler; aynı anda önde Pulluk / Mibzer / Hasat ataşmanı, arkada 54 slot römork! Tüm tarif ve fiyatlar otomatik verilen görsel Çiftlik Rehberinde.",
+    aciklama_en: "Red, Green & Blue tractors with simultaneous front Plow / Seeder / Harvester and rear 54-slot trailer! All recipes & prices inside the auto-granted visual Guide Book.",
+    gorsel: "assets/ekran/banner_its_farming.jpg"
+  }
+];
+
+const FARMING_OGELER = [
+  { ad: "10 Tarla Mahsulü (4 Aşama)", ad_en: "10 Field Crops (4 Stages)", kat: "Mahsuller", kat_en: "Crops", ozet: "Domates, Biber, Çilek, Soğan, Mısır, Salatalık, Patlıcan, Yağlık Ayçiçeği, Üzüm ve Pirinç. Sağ tıkla hasat + otomatik yeniden ekim, çimenden ~%11 tohum düşme ve dünyada doğal kümeler.", ozet_en: "Tomato, Pepper, Strawberry, Onion, Corn, Cucumber, Eggplant, Sunflower, Grapes, and Rice. Right-click harvest with auto-replant, ~11% grass seed drops & natural wild patches." },
+  { ad: "3 Meyve Ağacı (Elma, Armut, Portakal)", ad_en: "3 Fruit Trees (Apple, Pear, Orange)", kat: "Mahsuller", kat_en: "Crops", ozet: "Fidan → yaprak → çiçek → ham → alttan sarkan yuvarlak 3D meyveli olgun aşama. Elma ağacı vanilla minecraft:apple verir; sağ tıkla hasatta yaprak tekrar çiçeklenir.", ozet_en: "Sapling → leaves → blossoms → unripe → hanging round 3D fruits. Apple trees yield vanilla minecraft:apple; right-click harvesting regrows blossoms." },
+  { ad: "17 İşlenmiş Ürün & Bonus Etkiler", ad_en: "17 Processed Goods & Buffs", kat: "İşlenmiş", kat_en: "Processed", ozet: "Salçalar, Çiftlik Sosu, Köz Konserve, reçeller, meyve suları, üzüm pekmezi, ayçiçek yağı, 3 un çuvalı ve 4 turşu. Yendiğinde Hız, Yenilenme, Acele, Güç, Direnç veya Emilim verir!", ozet_en: "Pastes, Gourmet Sauce, Roasted Preserve, jams, juices, molasses, sunflower oil, 3 flour sacks & 4 pickles granting Speed, Regeneration, Haste, Strength, Resistance, or Absorption!" },
+  { ad: "8 Yerleştirilebilir 3D İhracat Kasası", ad_en: "8 Placeable 3D Export Crates", kat: "İşlenmiş", kat_en: "Processed", ozet: "Domates, Biber, Çilek, Mısır, Patlıcan, Üzüm, Karışık Meyve ve Gurme Kavanoz Kasası (1 kasa → 4 Elmas!). Dekor olarak dizilebilir, Kasalama Tezgâhında 9 yerine 6 ürünle yapılır.", ozet_en: "Tomato, Pepper, Strawberry, Corn, Eggplant, Grape, Assorted Fruit & Gourmet Jar Crates (1 crate → 4 Diamonds!). Placeable 3D decor; only 6 items needed on the Packing Bench." },
+  { ad: "Salça & Konserve Kazanı", ad_en: "Sauce & Preserve Cauldron", kat: "Makineler", kat_en: "Machines", ozet: "Tuğla ocaklı 12 kenarlı bakır kazan, çalışınca parlayan ateş haznesi (ışık 10), duman ve kaynama sesi. Domates/Biber Salçası, Çiftlik Sosu ve Köz Konserve'yi şişesiz ×2 üretir.", ozet_en: "12-sided copper cauldron on a brick hearth with glowing firebox (light 10), steam & bubbling audio. Produces ×2 Pastes, Gourmet Sauce & Roasted Preserve without bottles." },
+  { ad: "Meyve Sıkacağı & Yağ Presi", ad_en: "Fruit & Oil Press", kat: "Makineler", kat_en: "Machines", ozet: "12 kenarlı ahşap sepet fıçı, vida mili, pirinç T-kol ve damlama kovası. Çilek/Armut reçeli, Elma/Portakal suyu, Üzüm pekmezi ve Ayçiçek yağını şekersiz/şişesiz ×2 üretir.", ozet_en: "12-sided barrel press basket, screw shaft, brass T-bar & bucket. Makes ×2 jams, juices, grape molasses & sunflower oil without bottles or sugar." },
+  { ad: "Taş Değirmen & Turşu Fıçısı", ad_en: "Stone Mill & Pickling Barrel", kat: "Makineler", kat_en: "Machines", ozet: "12 kenarlı değirmen taşları Mısır/Pirinç/Buğday ununu ×2 öğütür; göbekli 12 kenarlı çemberli Turşu Fıçısı 4 çeşit turşuyu kabarcık efektleriyle şişesiz ×2 fermente eder.", ozet_en: "12-sided millstones grind ×2 corn, rice & wheat flour; bulging 12-sided hooped Pickling Barrel ferments ×2 pickles across 4 varieties with bubble FX." },
+  { ad: "Kasalama Tezgâhı & Tarif Menüsü", ad_en: "Packing Bench & Recipe Menu", kat: "Makineler", kat_en: "Machines", ozet: "Boş elle sağ tıklayınca Türkçe tarif seçici menü açılır (yeterli/eksik malzemeler yeşil/kırmızı görünür); tekli malzeme eldeyse anında başlar. Kırıldığında ürünler yere güvenle düşer.", ozet_en: "Empty-hand right-click opens the recipe picker with live green/red ingredient checks; holding a single-input item starts instantly. Safely drops outputs/inputs when broken." },
+  { ad: "3 Pazar Tezgâhı & 4 Elmas Tüccarı", ad_en: "3 Stalls & 4 Diamond Traders", kat: "Ticaret", kat_en: "Trading", ozet: "Seyyar Çiftlik Tüccarı dünyada zil sesiyle gelir. Tohumcu, Hal Tüccarı ve Makine Ustası tezgâhları (ışıklı fenerli) işsiz köylülere meslek verir; Çiftçi Sözleşmesi anında dönüşüm sağlar.", ozet_en: "Wandering Farm Trader arrives with a bell chime. Seed, Market & Mechanic lantern-lit stalls convert jobless villagers, or assign instantly with a Farmer Contract." },
+  { ad: "3 Renkli Traktör (Pure WASD)", ad_en: "3 Colored Tractors (Pure WASD)", kat: "Araçlar", kat_en: "Vehicles", ozet: "Kırmızı, Yeşil ve Mavi! 12 kenarlı sarı jantlı tekerlekler, entity_alphablend saydam cam, egzoz dumanı, motor sesi, 27 slot depo ve fare kameradan bağımsız saf WASD sürüş.", ozet_en: "Red, Green & Blue! 12-sided yellow-rimmed wheels, transparent entity_alphablend glass, exhaust smoke, 27-slot trunk, and pure WASD steering with free mouse look." },
+  { ad: "54 Slot Römork & 3 Ön Ataşman", ad_en: "54-Slot Trailer & 3 Attachments", kat: "Araçlar", kat_en: "Vehicles", ozet: "Çift dingilli römork doldukça ürün yığını 3 kademede yükselir. Aynı anda öne Pulluk (3 blok tarla sürer), Mibzer (3 blok tohum eker) veya Hasat Aparatı (biçip römorka doldurur!) bağlanır.", ozet_en: "Tandem-axle trailer displays a 3-tier rising harvest heap as it fills. Mount Plow (tills 3-wide), Seeder (plants 3-wide), or Harvester (reaps directly into trailer!) on the front." },
+  { ad: "Rehber Kitabı & Çiftlik Araçları", ad_en: "Guide Book & Farm Helpers", kat: "Araçlar", kat_en: "Vehicles", ozet: "İlk girişte otomatik verilen görsel Çiftlik Rehberi (gerçek eşya & makine ikonlarıyla), Çeki Anahtarı, Otomatik Fıskiye (5×5), Korkuluk (7×7), Bakır Sulama Kabı (3×3), Tırpan (3×3) ve Süper Gübre.", ozet_en: "Auto-granted visual Farming Guide Book with real icons, Hitch Wrench, Auto Sprinkler (5×5), Scarecrow (7×7), Copper Watering Can (3×3), Scythe (3×3) & Super Fertilizer." }
+];
+
+const FARMING_SURUM_NOTLARI = [
+  {
+    surum: "v1.4.3",
+    tarih: "2027-01-01",
+    maddeler: [
+      "WASD traktör A/D dönüş yönü düzeltildi (A sola, D sağa; geri viteste gerçek araç gibi ters dönüş).",
+      "Traktörde kamera/fare bakışından bağımsız saf WASD sürüş eklendi (input_ground_controlled kaldırıldı).",
+      "Traktör kabin camı ayrı windshield kemiğine alınıp entity_alphablend ile saydam yapıldı (%20 opaklık + yansıma çizgileri)."
+    ],
+    maddeler_en: [
+      "Fixed WASD tractor A/D steering sign (A turns left, D turns right; inverted in reverse).",
+      "Switched tractors to pure WASD steering with free mouse camera look (removed input_ground_controlled).",
+      "Moved tractor windshield to a dedicated bone using entity_alphablend translucent glass (20% opacity with diagonal reflections)."
+    ]
+  },
+  {
+    surum: "v1.4.0",
+    tarih: "2027-01-01",
+    maddeler: [
+      "HD yuvarlak model yükseltmesi: 997 kemik, 1.531 küp (~18.372 üçgen) — 12 kenarlı traktör tekerlekleri, çift dingilli 4 tekerlekli römork, 12 kenarlı fıçı/kazan/değirmen taşları, 12 yapraklı 3D ayçiçeği, dişlili fıskiye ve yuvarlatılmış meyveler."
+    ],
+    maddeler_en: [
+      "HD rounded geometry upgrade: 997 bones, 1,531 cubes (~18,372 triangles) — 12-sided tractor tires, tandem 4-wheel trailer, 12-sided barrels/cauldrons/millstones, 12-petal radial sunflower, geared sprinkler & rounded 3D fruits."
+    ]
+  },
+  {
+    surum: "v1.3.0 — v1.0.0",
+    tarih: "2027-01-01",
+    maddeler: [
+      "Aşama 1: 10 mahsul, 3 meyve ağacı, doğal dünya oluşumu, 3 pazar tezgâhı, 4 elmas tüccarı, Çiftçi Sözleşmesi ve başlangıç aletleri.",
+      "Aşama 2: 17 işlenmiş ürün (bonus etkili kavanoz/şişe/çuval/turşu) ve 8 yerleştirilebilir 3D ihracat kasası.",
+      "Aşama 3: 5 animasyonlu 3D işleme makinesi (şişesiz ×2 verim + Türkçe tarif seçici menü).",
+      "Aşama 4: 3 renkli traktör, 54 slot römork, 3 ön ataşman, Çeki Anahtarı, Otomatik Fıskiye, Korkuluk ve görsel Çiftlik Rehberi Kitabı."
+    ],
+    maddeler_en: [
+      "Phase 1: 10 crops, 3 fruit trees, natural worldgen, 3 market stalls, 4 diamond traders, Farmer Contract & starter tools.",
+      "Phase 2: 17 processed goods with status buffs and 8 placeable 3D export crates.",
+      "Phase 3: 5 animated 3D processing machines (×2 bottle-free yield + recipe picker UI).",
+      "Phase 4: 3 colored tractors, 54-slot trailer, 3 front attachments, Hitch Wrench, Auto Sprinkler, Scarecrow & visual Farming Guide Book."
+    ]
+  }
+];
+
+const FARMING_SSS = [
+  {
+    soru: "Köylülere nasıl meslek veririm?",
+    soru_en: "How do I give villagers a farming profession?",
+    cevap: "<strong>Tohumcu Tezgâhı</strong>, <strong>Hal Tezgâhı</strong> veya <strong>Makine Ustası Tezgâhı</strong> üretip koy. 14 blok yakındaki işsiz köylüler otomatik olarak ilgili tüccara dönüşür. İstersen <strong>Çiftçi Sözleşmesi</strong> (Kâğıt + Altın + Buğday) ile köylüye sağ tıklayıp anında da meslek verebilirsin!",
+    cevap_en: "Craft and place a <strong>Seed</strong>, <strong>Market</strong>, or <strong>Mechanic Stall</strong>. Jobless villagers within 14 blocks automatically convert. You can also craft a <strong>Farmer Contract</strong> (Paper + Gold + Wheat) and right-click a jobless villager directly."
+  },
+  {
+    soru: "Traktöre römork ve ataşman nasıl bağlanır?",
+    soru_en: "How do I hitch a trailer and front attachment?",
+    cevap: "<strong>Çeki Anahtarı</strong> elindeyken traktöre sağ tıklayıp bağlama menüsünü açabilir veya doğrudan römork/ataşmana sağ tıklayarak 10 blok yakındaki traktöre takabilirsin. Aynı anda önde 1 ataşman + arkada 1 römork taşınabilir. Eğilerek sağ tıklamak aracı (içindekileri yere bırakarak) eşya olarak kaldırır.",
+    cevap_en: "Hold the <strong>Hitch Wrench</strong> and right-click a tractor to open the hitch menu, or right-click a trailer/attachment directly to link it to a tractor within 10 blocks. Both a front attachment and rear trailer can be mounted simultaneously. Sneak-click picks the vehicle back up safely."
+  },
+  {
+    soru: "Traktör fareyi çevirince dönüyor mu?",
+    soru_en: "Does the tractor turn when I look around?",
+    cevap: "Hayır! v1.4.3 itibarıyla traktörler <strong>saf WASD</strong> ile sürülür. İleri giderken fareyle arkadaki römorka veya etrafa serbestçe bakabilirsin.",
+    cevap_en: "No! As of v1.4.3, tractors use <strong>pure WASD steering</strong>. You can freely look around at your fields or trailer with the mouse without steering off course."
+  },
+  {
+    soru: "Deneysel ayar gerekiyor mu?",
+    soru_en: "Are any experimental toggles required?",
+    cevap: "Hayır. Kararlı <code>@minecraft/server 2.11.0</code> ve <code>@minecraft/server-ui 2.0.0</code> API'lerini kullanır; <strong>Minecraft Bedrock 1.26+</strong> üzerinde deneysel ayar açmadan çalışır.",
+    cevap_en: "No. Uses stable <code>@minecraft/server 2.11.0</code> and <code>@minecraft/server-ui 2.0.0</code> APIs on <strong>Minecraft Bedrock 1.26+</strong> with zero experimental toggles required."
+  }
+];
+
+let farmingAktifKategori = "Tümü";
+let farmingArama = "";
+
+function setupFarmingSearch() {
+  const input = document.getElementById("farming-search");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    farmingArama = input.value;
+    renderFarmingItems();
+  });
+}
+
+function renderFarmingItems() {
+  const grid = document.getElementById("farming-items-grid");
+  const empty = document.getElementById("farming-items-empty");
+  const badge = document.getElementById("farming-count-badge");
+  if (!grid) return;
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const q = farmingArama.trim().toLocaleLowerCase(locale);
+  const filtered = FARMING_OGELER.filter((item) => {
+    const kMatch = farmingAktifKategori === "Tümü" || item.kat === farmingAktifKategori;
+    if (!kMatch) return false;
+    if (!q) return true;
+    const hay = `${item.ad} ${item.ad_en || ""} ${item.kat} ${item.kat_en || ""} ${item.ozet} ${item.ozet_en || ""}`.toLocaleLowerCase(locale);
+    return hay.includes(q);
+  });
+
+  if (badge) badge.textContent = t("farming_badge_all")(FARMING_OGELER.length);
+  if (filtered.length === 0) {
+    grid.innerHTML = "";
+    if (empty) empty.hidden = false;
+    return;
+  }
+  if (empty) empty.hidden = true;
+  grid.innerHTML = filtered.map((item) => `
+    <article class="item-card">
+      <div class="item-body">
+        <span class="item-cat">${aktifDil === "en" ? item.kat_en : item.kat}</span>
+        <h3>${pickLang(item, "ad")}</h3>
+        <p>${pickLang(item, "ozet")}</p>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderFarmingPage() {
+  const dlBtn = document.getElementById("farming-download-btn");
+  const dlText = document.getElementById("farming-download-btn-text");
+  const zipBtn = document.getElementById("farming-download-zip-btn");
+  const zipText = document.getElementById("farming-download-zip-btn-text");
+  const note = document.getElementById("farming-download-note");
+  const badge = document.getElementById("farming-hero-badge");
+  const metaV = document.getElementById("farming-meta-version");
+  const metaS = document.getElementById("farming-meta-size");
+  const metaG = document.getElementById("farming-meta-game");
+
+  if (dlBtn) { dlBtn.href = FARMING_INDIRME_YOLU; dlBtn.download = FARMING_INDIRME_DOSYA_ADI; }
+  if (zipBtn) { zipBtn.href = FARMING_INDIRME_ZIP_YOLU; zipBtn.download = FARMING_INDIRME_ZIP_ADI; }
+  if (dlText) dlText.textContent = t("farming_btn_download");
+  if (zipText) zipText.textContent = t("farming_btn_download_zip");
+  if (badge) badge.textContent = t("farming_hero_badge");
+  if (metaV) metaV.textContent = `v${FARMING_SURUM}`;
+  if (metaS) metaS.textContent = FARMING_DOSYA_BOYUTU;
+  if (metaG) metaG.textContent = FARMING_OYUN_SURUMU;
+
+  if (dlBtn && !dlBtn.dataset.bound) {
+    dlBtn.dataset.bound = "1";
+    dlBtn.addEventListener("click", () => { if (note) note.textContent = t("farming_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("farming_downloading_zip"); });
+  }
+
+  const featGrid = document.getElementById("farming-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = FARMING_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      const imgSrc = item.gorsel || "assets/ekran/banner_its_farming.jpg";
+      return `
+        <article class="featured-card">
+          <div class="featured-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const filters = document.getElementById("farming-category-filters");
+  if (filters) {
+    const cats = [
+      { key: "Tümü", label: aktifDil === "en" ? "All" : "Tümü" },
+      { key: "Mahsuller", label: aktifDil === "en" ? "Crops" : "Mahsuller" },
+      { key: "İşlenmiş", label: aktifDil === "en" ? "Processed" : "İşlenmiş" },
+      { key: "Makineler", label: aktifDil === "en" ? "Machines" : "Makineler" },
+      { key: "Ticaret", label: aktifDil === "en" ? "Trading" : "Ticaret" },
+      { key: "Araçlar", label: aktifDil === "en" ? "Vehicles" : "Araçlar" }
+    ];
+    filters.innerHTML = cats.map((c) => `
+      <button type="button" class="filter-btn${farmingAktifKategori === c.key ? " active" : ""}" data-cat="${c.key}" role="tab" aria-selected="${farmingAktifKategori === c.key}">
+        ${c.label}
+      </button>
+    `).join("");
+    filters.querySelectorAll(".filter-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        farmingAktifKategori = b.dataset.cat;
+        renderFarmingPage();
+      });
+    });
+  }
+
+  renderFarmingItems();
+
+  const changelog = document.getElementById("farming-changelog-list");
+  if (changelog) {
+    changelog.innerHTML = FARMING_SURUM_NOTLARI.map((entry) => {
+      const list = aktifDil === "en" ? entry.maddeler_en : entry.maddeler;
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${entry.surum}</span>
+            <span class="changelog-date">${entry.tarih}</span>
+          </div>
+          <ul class="changelog-items">${list.map((m) => `<li>${m}</li>`).join("")}</ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("farming-faq-list");
+  if (faqList) {
+    faqList.innerHTML = FARMING_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>
