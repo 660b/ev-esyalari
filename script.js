@@ -111,6 +111,7 @@ const FARMING_INDIRME_DOSYA_ADI = "Its_Farming_v1.4.3.mcaddon";
 const FARMING_INDIRME_YOLU = `indir/${FARMING_INDIRME_DOSYA_ADI}`;
 const FARMING_INDIRME_ZIP_ADI = "Its_Farming_v1.4.3.zip";
 const FARMING_INDIRME_ZIP_YOLU = `indir/${FARMING_INDIRME_ZIP_ADI}`;
+const FARMING_YT_ID = "Jp6WuiE5HbA";
 
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
@@ -528,6 +529,7 @@ const UI_TEXT = {
     farming_downloading: `${FARMING_INDIRME_DOSYA_ADI} indiriliyor...`,
     farming_downloading_zip: `${FARMING_INDIRME_ZIP_ADI} indiriliyor...`,
     farming_cta_list: "Tüm İçerikleri İncele",
+    farming_video_sub: "10 mahsul ve 3 meyve ağacından bakır fıskiyeye, 5 yuvarlak 3D işleme makinesinden fenerli pazar meydanına, elmas ticaretine ve WASD kontrollü 3 traktörün tarlada çalışmasına kadar tüm modun tanıtımını izleyin.",
     farming_featured_sub: "Doğal mahsullerden bakır fıskiyeye, 5 işleme makinesinden fenerli pazar meydanına ve WASD kontrollü 3D traktörlere kadar her detay.",
     farming_catalog_heading: "Mahsuller, Makineler, Ticaret & Araçlar",
     farming_catalog_sub: "Kategori seçebilir veya arama yaparak 10 mahsulü, 3 meyve ağacını, 5 makineyi, elmas takaslarını, araçları ve görsel Çiftlik Rehberini inceleyebilirsin.",
@@ -948,6 +950,7 @@ const UI_TEXT = {
     farming_downloading: `Downloading ${FARMING_INDIRME_DOSYA_ADI}...`,
     farming_downloading_zip: `Downloading ${FARMING_INDIRME_ZIP_ADI}...`,
     farming_cta_list: "Explore All Features",
+    farming_video_sub: "Watch the full showcase featuring 10 crops & 3 fruit trees, brass sprinklers, 5 rounded 3D processing machines, lantern-lit diamond trading stalls, and 3 WASD-driven tractors harvesting fields.",
     farming_featured_sub: "From wild crops and brass sprinklers to 5 processing machines, lantern-lit market stalls, and WASD-driven 3D tractors.",
     farming_catalog_heading: "Crops, Machines, Trading & Vehicles",
     farming_catalog_sub: "Filter by category or search to explore 10 crops, 3 fruit trees, 5 machines, diamond trades, vehicles, and the visual Farming Guide Book.",
