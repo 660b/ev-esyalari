@@ -266,6 +266,16 @@ create policy "mod_covers_owner_or_admin_delete"
     )
   );
 
+-- 5b) Rol yetkileri (RLS aktifken yeni Supabase projelerinde açıkça gerekir!)
+grant usage on schema public to anon, authenticated;
+grant select on public.mods to anon, authenticated;
+grant insert, update, delete on public.mods to authenticated;
+grant select on public.admins to authenticated;
+grant insert on public.mod_reports to anon, authenticated;
+grant select, update, delete on public.mod_reports to authenticated;
+grant execute on function public.is_admin() to authenticated;
+grant execute on function public.increment_download(uuid) to anon, authenticated;
+
 -- ============================================================================
 -- 6) KENDİNİ ADMIN YAPMAK İÇİN (yukle.html'den hesabını açtıktan sonra!):
 -- Aşağıdaki satırda kendi e-postanı yazıp TEK BAŞINA çalıştır:

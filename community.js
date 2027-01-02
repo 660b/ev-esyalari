@@ -1,9 +1,81 @@
 // SRYC Topluluk Mod Platformu — topluluk.html, yukle.html & admin.html
 (() => {
-  const CFG = window.SRYC_SUPABASE_CONFIG;
-  if (!CFG || !window.supabase) return;
+  function showGlobalMsg(text, type = "err") {
+    const el =
+      document.getElementById("cm-auth-msg") ||
+      document.getElementById("cm-status-msg") ||
+      document.getElementById("admin-login-msg");
+    if (el) {
+      el.textContent = text;
+      el.className = `cm-msg cm-msg-${type}`;
+      el.hidden = !text;
+    } else if (text) {
+      console.error("[SRYC]", text);
+    }
+  }
 
-  const sb = window.supabase.createClient(CFG.url, CFG.publishableKey);
+  function createSafeStorage() {
+    try {
+      const k = "__sryc_test__";
+      window.localStorage.setItem(k, "1");
+      window.localStorage.removeItem(k);
+      return window.localStorage;
+    } catch {
+      const mem = new Map();
+      return {
+        getItem: (k) => (mem.has(k) ? mem.get(k) : null),
+        setItem: (k, v) => { mem.set(k, String(v)); },
+        removeItem: (k) => { mem.delete(k); }
+      };
+    }
+  }
+
+  function formatErr(err) {
+    const msg = err?.message || String(err || "Bilinmeyen hata");
+    if (/failed to fetch|networkerror|load failed/i.test(msg)) {
+      const fileHint = location.protocol === "file:"
+        ? " Sayfayı doğrudan dosyadan (file://) açtığın için tarayıcı engelliyor olabilir; localhost veya GitHub Pages üzerinden dene."
+        : " Tarayıcı eklentisi (ör. Brave Kalkanları / reklam engelleyici) veya internet bağlantısı engelliyor olabilir.";
+      return `Supabase sunucusuna ulaşılamadı.${fileHint}`;
+    }
+    return msg;
+  }
+
+  function boot(fn) {
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", fn);
+    } else {
+      fn();
+    }
+  }
+
+  const CFG = window.SRYC_SUPABASE_CONFIG;
+  if (!CFG) {
+    boot(() => showGlobalMsg("Yapılandırma dosyası (supabase-config.js) yüklenemedi."));
+    return;
+  }
+  if (!window.supabase || typeof window.supabase.createClient !== "function") {
+    boot(() => showGlobalMsg("Supabase kütüphanesi (CDN) yüklenemedi. İnternet bağlantını kontrol et veya Brave Kalkanları / reklam engelleyiciyi bu sayfa için kapatıp yenile."));
+    return;
+  }
+
+  let sb;
+  try {
+    const authOpts = {
+      storage: createSafeStorage(),
+      persistSession: true,
+      autoRefreshToken: true,
+      detectSessionInUrl: location.protocol !== "file:"
+    };
+    if ((location.protocol === "file:" || !navigator.locks) && typeof window.supabase.processLock === "function") {
+      authOpts.lock = window.supabase.processLock;
+    }
+    sb = window.supabase.createClient(CFG.url, CFG.publishableKey, { auth: authOpts });
+  } catch (err) {
+    console.error("[SRYC createClient]", err);
+    boot(() => showGlobalMsg(`Supabase başlatılamadı: ${formatErr(err)}`));
+    return;
+  }
 
   const CAT_LABELS = {
     eklenti: "Eklenti",
@@ -80,12 +152,21 @@
 
   async function isCurrentUserAdmin(user) {
     if (!user) return false;
-    const { data } = await sb
-      .from("admins")
-      .select("user_id")
-      .eq("user_id", user.id)
-      .maybeSingle();
-    return Boolean(data);
+    try {
+      const { data, error } = await sb
+        .from("admins")
+        .select("user_id")
+        .eq("user_id", user.id)
+        .maybeSingle();
+      if (error) {
+        console.error("[SRYC is_admin]", error);
+        return false;
+      }
+      return Boolean(data);
+    } catch (err) {
+      console.error("[SRYC is_admin]", err);
+      return false;
+    }
   }
 
   // ========================================================================
@@ -261,19 +342,24 @@
 
     async function load() {
       setMsg(statusBar, "Topluluk modları yükleniyor...", "info");
-      const { data, error } = await sb
-        .from("mods")
-        .select("*")
-        .eq("status", "approved")
-        .order("created_at", { ascending: false });
+      try {
+        const { data, error } = await sb
+          .from("mods")
+          .select("*")
+          .eq("status", "approved")
+          .order("created_at", { ascending: false });
 
-      if (error) {
-        setMsg(statusBar, `Bağlantı hatası: ${error.message} (Supabase'de supabase_setup.sql çalıştırıldı mı?)`, "err");
-        return;
+        if (error) {
+          setMsg(statusBar, `Bağlantı hatası: ${error.message} (Supabase'de supabase_setup.sql ve GRANT izinleri çalıştırıldı mı?)`, "err");
+          return;
+        }
+        setMsg(statusBar, "");
+        allMods = data || [];
+        renderMods();
+      } catch (err) {
+        console.error("[SRYC load]", err);
+        setMsg(statusBar, `Hata: ${formatErr(err)}`, "err");
       }
-      setMsg(statusBar, "");
-      allMods = data || [];
-      renderMods();
     }
 
     load();
@@ -381,52 +467,81 @@
     }
 
     async function syncSession() {
-      const { data: { user } } = await sb.auth.getUser();
-      if (user) {
-        authBox.hidden = true;
-        uploadSection.hidden = false;
-        userEmailEl.textContent = user.email || "";
-        const isAdmin = await isCurrentUserAdmin(user);
-        if (adminLink) adminLink.hidden = !isAdmin;
-        loadMyMods(user);
-      } else {
+      try {
+        const { data, error } = await sb.auth.getUser();
+        const user = error ? null : data?.user;
+        if (user) {
+          authBox.hidden = true;
+          uploadSection.hidden = false;
+          userEmailEl.textContent = user.email || "";
+          const isAdmin = await isCurrentUserAdmin(user);
+          if (adminLink) adminLink.hidden = !isAdmin;
+          loadMyMods(user);
+        } else {
+          authBox.hidden = false;
+          uploadSection.hidden = true;
+          if (adminLink) adminLink.hidden = true;
+        }
+      } catch (err) {
+        console.error("[SRYC syncSession]", err);
         authBox.hidden = false;
         uploadSection.hidden = true;
-        if (adminLink) adminLink.hidden = true;
+        setMsg(authMsg, formatErr(err), "err");
       }
     }
 
     authForm?.addEventListener("submit", async (e) => {
       e.preventDefault();
-      const email = document.getElementById("auth-email").value.trim();
-      const password = document.getElementById("auth-password").value;
+      const email = document.getElementById("auth-email")?.value.trim() || "";
+      const password = document.getElementById("auth-password")?.value || "";
+      const submitBtn = authForm.querySelector("button[type=submit]");
+      if (submitBtn) submitBtn.disabled = true;
       setMsg(authMsg, "Giriş yapılıyor...", "info");
-      const { error } = await sb.auth.signInWithPassword({ email, password });
-      if (error) { setMsg(authMsg, `Giriş başarısız: ${error.message}`, "err"); return; }
-      setMsg(authMsg, "");
-      syncSession();
+      try {
+        const { error } = await sb.auth.signInWithPassword({ email, password });
+        if (error) { setMsg(authMsg, `Giriş başarısız: ${error.message}`, "err"); return; }
+        setMsg(authMsg, "");
+        syncSession();
+      } catch (err) {
+        console.error("[SRYC login]", err);
+        setMsg(authMsg, `Giriş başarısız: ${formatErr(err)}`, "err");
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
     });
 
     signupBtn?.addEventListener("click", async () => {
-      const email = document.getElementById("auth-email").value.trim();
-      const password = document.getElementById("auth-password").value;
-      if (!email || password.length < 6) {
+      const email = document.getElementById("auth-email")?.value.trim() || "";
+      const password = document.getElementById("auth-password")?.value || "";
+      if (!email || !email.includes("@") || password.length < 6) {
         setMsg(authMsg, "Geçerli bir e-posta ve en az 6 karakterli şifre gir.", "err");
         return;
       }
+      signupBtn.disabled = true;
       setMsg(authMsg, "Hesap oluşturuluyor...", "info");
-      const { data, error } = await sb.auth.signUp({ email, password });
-      if (error) { setMsg(authMsg, `Kayıt başarısız: ${error.message}`, "err"); return; }
-      if (data.session) {
-        setMsg(authMsg, "");
-        syncSession();
-      } else {
-        setMsg(authMsg, "Hesap oluşturuldu! E-postana gelen doğrulama bağlantısına tıklayıp giriş yap.", "ok");
+      try {
+        const { data, error } = await sb.auth.signUp({ email, password });
+        if (error) { setMsg(authMsg, `Kayıt başarısız: ${error.message}`, "err"); return; }
+        if (data?.session) {
+          setMsg(authMsg, "Hesap oluşturuldu, giriş yapıldı!", "ok");
+          syncSession();
+        } else {
+          setMsg(authMsg, "Hesap oluşturuldu! E-postana gelen doğrulama bağlantısına tıklayıp giriş yap.", "ok");
+        }
+      } catch (err) {
+        console.error("[SRYC signup]", err);
+        setMsg(authMsg, `Kayıt başarısız: ${formatErr(err)}`, "err");
+      } finally {
+        signupBtn.disabled = false;
       }
     });
 
     logoutBtn?.addEventListener("click", async () => {
-      await sb.auth.signOut();
+      try {
+        await sb.auth.signOut();
+      } catch (err) {
+        console.error("[SRYC logout]", err);
+      }
       syncSession();
     });
 
@@ -661,28 +776,46 @@
     }
 
     async function loadData() {
-      const [{ data: mods }, { data: reps }] = await Promise.all([
-        sb.from("mods").select("*").order("created_at", { ascending: false }),
-        sb.from("mod_reports").select("*").order("created_at", { ascending: false })
-      ]);
-      modsCache = mods || [];
-      reportsCache = reps || [];
-      renderTab();
+      try {
+        const [{ data: mods, error: mErr }, { data: reps, error: rErr }] = await Promise.all([
+          sb.from("mods").select("*").order("created_at", { ascending: false }),
+          sb.from("mod_reports").select("*").order("created_at", { ascending: false })
+        ]);
+        if (mErr || rErr) {
+          listWrap.innerHTML = `<p class="cm-msg cm-msg-err">Veri okunamadı: ${esc((mErr || rErr).message)}</p>`;
+          return;
+        }
+        modsCache = mods || [];
+        reportsCache = reps || [];
+        renderTab();
+      } catch (err) {
+        console.error("[SRYC admin loadData]", err);
+        listWrap.innerHTML = `<p class="cm-msg cm-msg-err">${esc(formatErr(err))}</p>`;
+      }
     }
 
     async function syncAdmin() {
-      const { data: { user } } = await sb.auth.getUser();
-      if (!user) {
+      try {
+        const { data, error } = await sb.auth.getUser();
+        const user = error ? null : data?.user;
+        if (!user) {
+          authBox.hidden = false;
+          deniedBox.hidden = true;
+          panel.hidden = true;
+          return;
+        }
+        const ok = await isCurrentUserAdmin(user);
+        authBox.hidden = true;
+        deniedBox.hidden = ok;
+        panel.hidden = !ok;
+        if (ok) loadData();
+      } catch (err) {
+        console.error("[SRYC syncAdmin]", err);
         authBox.hidden = false;
         deniedBox.hidden = true;
         panel.hidden = true;
-        return;
+        setMsg(loginMsg, formatErr(err), "err");
       }
-      const ok = await isCurrentUserAdmin(user);
-      authBox.hidden = true;
-      deniedBox.hidden = ok;
-      panel.hidden = !ok;
-      if (ok) loadData();
     }
 
     tabsWrap?.querySelectorAll(".filter-btn").forEach((b) => {
@@ -695,17 +828,26 @@
 
     loginForm?.addEventListener("submit", async (e) => {
       e.preventDefault();
-      const email = document.getElementById("admin-email").value.trim();
-      const password = document.getElementById("admin-password").value;
+      const email = document.getElementById("admin-email")?.value.trim() || "";
+      const password = document.getElementById("admin-password")?.value || "";
+      const submitBtn = loginForm.querySelector("button[type=submit]");
+      if (submitBtn) submitBtn.disabled = true;
       setMsg(loginMsg, "Kontrol ediliyor...", "info");
-      const { error } = await sb.auth.signInWithPassword({ email, password });
-      if (error) { setMsg(loginMsg, `Giriş başarısız: ${error.message}`, "err"); return; }
-      setMsg(loginMsg, "");
-      syncAdmin();
+      try {
+        const { error } = await sb.auth.signInWithPassword({ email, password });
+        if (error) { setMsg(loginMsg, `Giriş başarısız: ${error.message}`, "err"); return; }
+        setMsg(loginMsg, "");
+        syncAdmin();
+      } catch (err) {
+        console.error("[SRYC admin login]", err);
+        setMsg(loginMsg, `Giriş başarısız: ${formatErr(err)}`, "err");
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
     });
 
     logoutBtn?.addEventListener("click", async () => {
-      await sb.auth.signOut();
+      try { await sb.auth.signOut(); } catch {}
       syncAdmin();
     });
 
@@ -713,7 +855,7 @@
   }
 
   // Boot by data-page attribute
-  document.addEventListener("DOMContentLoaded", () => {
+  boot(() => {
     const page = document.body?.dataset?.page;
     if (page === "topluluk") initTopluluk();
     else if (page === "yukle") initYukle();
