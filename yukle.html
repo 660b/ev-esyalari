@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T6W0EK3BWT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T6W0EK3BWT');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mod Yükle — SRYC Topluluk</title>
+  <meta name="description" content="Kendi Minecraft Bedrock (.mcaddon veya .mcpack) eklentini, texture paketini veya haritanı SRYC Topluluk sayfasına gönder." />
+  <meta name="theme-color" content="#141210" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230d1117'/%3E%3Crect x='1' y='1' width='14' height='14' fill='%2318202c'/%3E%3Crect x='3' y='3' width='10' height='10' fill='%233fb950'/%3E%3Crect x='5' y='5' width='6' height='6' fill='%230d1117'/%3E%3Crect x='6' y='6' width='4' height='4' fill='%23e3b341'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="yukle">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SRYC Ana Sayfa">
+        <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="5" fill="#1e1915" stroke="#4a4136" stroke-width="1"/>
+          <polygon points="12,4 19,8 12,12 5,8" fill="#e06d3b"/>
+          <polygon points="5,8 12,12 12,20 5,16" fill="#9c4824"/>
+          <polygon points="19,8 12,12 12,20 19,16" fill="#d4a853"/>
+        </svg>
+        <span class="brand-name">SRYC</span>
+      </a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="index.html?kategori=eklenti#eklentiler">Eklentiler</a>
+        <a href="index.html?kategori=texture#eklentiler">Textureler</a>
+        <a href="index.html?kategori=harita#eklentiler">Haritalar</a>
+        <a href="topluluk.html" class="active" aria-current="page">Topluluk</a>
+        <a href="index.html#hakkinda">Hakkında</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="topluluk.html" class="btn-secondary cm-btn-sm">← Topluluk</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="page-subnav" aria-label="Topluluk Bölümleri">
+    <div class="container page-subnav-inner">
+      <a href="topluluk.html" class="subnav-back">← Topluluk Vitrini</a>
+      <a href="yukle.html">Mod Yükle</a>
+      <a href="#modlarim">Modlarım</a>
+      <a href="admin.html" class="subnav-cta">Yönetici</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <nav class="breadcrumb" aria-label="Sayfa Yolu">
+          <a href="index.html">SRYC</a>
+          <span aria-hidden="true">/</span>
+          <a href="topluluk.html">Topluluk</a>
+          <span aria-hidden="true">/</span>
+          <span>Mod Yükle</span>
+        </nav>
+        <div class="hero-badge">Sadece .mcaddon &amp; .mcpack • Maks. 25 MB • Yönetici Onaylı</div>
+        <h1>Modunu Yayınla</h1>
+        <p class="hero-desc">
+          Yalnızca <strong>Minecraft Bedrock</strong> formatındaki <code>.mcaddon</code> ve <code>.mcpack</code> paketleri kabul edilir. Gönderdiğin modlar güvenlik ve kalite için yönetici onaylandıktan sonra <a href="topluluk.html" class="cm-inline-link">Topluluk</a> sayfasında yayına girer.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container cm-narrow">
+        <!-- Giriş / Kayıt Kutusu -->
+        <div id="cm-auth-box" class="cm-form-card">
+          <div class="cm-panel-head">
+            <h2>Giriş Yap veya Kayıt Ol</h2>
+            <p class="cm-muted">Mod yükleyebilmek ve kendi modlarını yönetebilmek için ücretsiz bir hesap gerekir.</p>
+          </div>
+          <form id="cm-auth-form" class="cm-form">
+            <div class="cm-field">
+              <label for="auth-email">E-posta</label>
+              <input type="email" id="auth-email" class="search-input" placeholder="ornek@eposta.com" autocomplete="email" required />
+            </div>
+            <div class="cm-field">
+              <label for="auth-password">Şifre</label>
+              <input type="password" id="auth-password" class="search-input" placeholder="En az 6 karakter" minlength="6" autocomplete="current-password" required />
+            </div>
+            <div id="cm-auth-msg" class="cm-msg" hidden></div>
+            <div class="cm-btn-row">
+              <button type="submit" class="btn-download cm-btn-sm">Giriş Yap</button>
+              <button type="button" id="cm-signup-btn" class="btn-secondary cm-btn-sm">Kayıt Ol</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Giriş Yapıldıktan Sonra: Mod Yükleme Formu + Modlarım -->
+        <div id="cm-upload-section" hidden>
+          <div class="cm-user-bar">
+            <div>
+              <span class="cm-muted">Giriş yapılan hesap:</span>
+              <strong id="cm-user-email"></strong>
+            </div>
+            <div class="cm-btn-row">
+              <a href="admin.html" id="cm-admin-link" class="btn-secondary cm-btn-sm" hidden>Yönetici Paneli</a>
+              <button type="button" id="cm-logout-btn" class="cm-btn-danger">Çıkış Yap</button>
+            </div>
+          </div>
+
+          <div class="cm-form-card">
+            <div class="cm-panel-head">
+              <h2>Yeni Bedrock Modu Gönder</h2>
+              <p class="cm-muted">Yalnızca <code>.mcaddon</code> veya <code>.mcpack</code> (maks. 25 MB). İsteğe bağlı kapak görseli en fazla 5 MB.</p>
+            </div>
+
+            <div class="cm-notice">
+              <strong>Önemli:</strong> Gönderilen her mod <em>Onay Bekliyor</em> olarak kaydedilir. Yönetici onayladığında herkese görünür olur. Başkasına ait içerikleri izinsiz paylaşmak yasaktır.
+            </div>
+
+            <form id="cm-upload-form" class="cm-form">
+              <div class="cm-field-row">
+                <div class="cm-field">
+                  <label for="mod-title">Mod Adı *</label>
+                  <input type="text" id="mod-title" class="search-input" minlength="3" maxlength="80" placeholder="Örn: Ultra Maden Paketi" required />
+                </div>
+                <div class="cm-field">
+                  <label for="mod-author">Geliştirici / Takma Ad *</label>
+                  <input type="text" id="mod-author" class="search-input" minlength="2" maxlength="40" placeholder="Örn: SRYC_Oyuncu" required />
+                </div>
+              </div>
+
+              <div class="cm-field">
+                <label for="mod-desc">Açıklama *</label>
+                <textarea id="mod-desc" class="cm-textarea" rows="5" minlength="10" maxlength="1500" placeholder="Modunun neler eklediğini, nasıl kullanıldığını ve varsa gereken ayarları yaz (10-1500 karakter)..." required></textarea>
+              </div>
+
+              <div class="cm-field-row cm-field-row-3">
+                <div class="cm-field">
+                  <label for="mod-category">Kategori *</label>
+                  <select id="mod-category" class="cm-select" required>
+                    <option value="eklenti">Eklenti (Add-On)</option>
+                    <option value="texture">Texture Pack</option>
+                    <option value="harita">Harita / Şablon</option>
+                  </select>
+                </div>
+                <div class="cm-field">
+                  <label for="mod-mc-version">Minecraft Sürümü</label>
+                  <input type="text" id="mod-mc-version" class="search-input" maxlength="30" value="1.21+" placeholder="Örn: 1.21+" />
+                </div>
+                <div class="cm-field">
+                  <label for="mod-version">Mod Sürümü</label>
+                  <input type="text" id="mod-version" class="search-input" maxlength="20" value="1.0.0" placeholder="Örn: 1.0.0" />
+                </div>
+              </div>
+
+              <div class="cm-field">
+                <label for="mod-file">Mod Dosyası (.mcaddon veya .mcpack) *</label>
+                <div class="cm-file-box">
+                  <input type="file" id="mod-file" accept=".mcaddon,.mcpack" required />
+                  <p id="mod-file-info" class="cm-field-hint">Maksimum 25 MB • Sadece .mcaddon ve .mcpack kabul edilir.</p>
+                </div>
+              </div>
+
+              <div class="cm-field">
+                <label for="mod-cover">Kapak Görseli (isteğe bağlı — JPG, PNG, WEBP)</label>
+                <div class="cm-file-box">
+                  <input type="file" id="mod-cover" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" />
+                  <p class="cm-field-hint">16:9 önerilir • Maksimum 5 MB.</p>
+                  <img id="mod-cover-preview" class="cm-cover-preview" alt="Kapak önizleme" hidden />
+                </div>
+              </div>
+
+              <div id="cm-upload-msg" class="cm-msg" hidden></div>
+
+              <div class="cm-btn-row">
+                <button type="submit" class="btn-download">↑ Onaya Gönder</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="cm-form-card" id="modlarim">
+            <div class="cm-panel-head">
+              <h2>Modlarım</h2>
+              <p class="cm-muted">Gönderdiğin modların onay durumunu buradan takip edebilir veya silebilirsin.</p>
+            </div>
+            <div id="cm-my-mods" class="cm-list-stack"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">SRYC — Mod Yükle</p>
+      <p class="footer-disclaimer">
+        Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="community.js"></script>
+</body>
+</html>

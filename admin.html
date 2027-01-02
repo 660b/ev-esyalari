@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T6W0EK3BWT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T6W0EK3BWT');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Yönetici Paneli — SRYC Topluluk</title>
+  <meta name="theme-color" content="#141210" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230d1117'/%3E%3Crect x='1' y='1' width='14' height='14' fill='%2318202c'/%3E%3Crect x='3' y='3' width='10' height='10' fill='%233fb950'/%3E%3Crect x='5' y='5' width='6' height='6' fill='%230d1117'/%3E%3Crect x='6' y='6' width='4' height='4' fill='%23e3b341'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="admin">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SRYC Ana Sayfa">
+        <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="5" fill="#1e1915" stroke="#4a4136" stroke-width="1"/>
+          <polygon points="12,4 19,8 12,12 5,8" fill="#e06d3b"/>
+          <polygon points="5,8 12,12 12,20 5,16" fill="#9c4824"/>
+          <polygon points="19,8 12,12 12,20 19,16" fill="#d4a853"/>
+        </svg>
+        <span class="brand-name">SRYC</span>
+      </a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="index.html?kategori=eklenti#eklentiler">Eklentiler</a>
+        <a href="index.html?kategori=texture#eklentiler">Textureler</a>
+        <a href="index.html?kategori=harita#eklentiler">Haritalar</a>
+        <a href="topluluk.html" class="active" aria-current="page">Topluluk</a>
+        <a href="index.html#hakkinda">Hakkında</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="topluluk.html" class="btn-secondary cm-btn-sm">← Topluluk</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="page-subnav" aria-label="Topluluk Bölümleri">
+    <div class="container page-subnav-inner">
+      <a href="topluluk.html" class="subnav-back">← Topluluk Vitrini</a>
+      <a href="yukle.html">Mod Yükle</a>
+      <a href="admin.html">Yönetici Paneli</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge">SRYC • Moderasyon &amp; Onay Merkezi</div>
+        <h1>Yönetici Paneli</h1>
+        <p class="hero-desc">
+          Gönderilen <code>.mcaddon</code> / <code>.mcpack</code> paketlerini indirip incele, onaylayarak yayına al veya kullanıcı bildirimlerini yönet.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container cm-narrow">
+        <!-- Giriş kutusu -->
+        <div id="admin-auth-box" class="cm-form-card">
+          <div class="cm-panel-head">
+            <h2>Yönetici Girişi</h2>
+            <p class="cm-muted">Yetkili Supabase hesabınla giriş yap.</p>
+          </div>
+          <form id="admin-login-form" class="cm-form">
+            <div class="cm-field">
+              <label for="admin-email">E-posta</label>
+              <input type="email" id="admin-email" class="search-input" autocomplete="email" required />
+            </div>
+            <div class="cm-field">
+              <label for="admin-password">Şifre</label>
+              <input type="password" id="admin-password" class="search-input" autocomplete="current-password" required />
+            </div>
+            <div id="admin-login-msg" class="cm-msg" hidden></div>
+            <div class="cm-btn-row">
+              <button type="submit" class="btn-download cm-btn-sm">Giriş Yap</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Yetkisiz uyarı -->
+        <div id="admin-denied-box" class="cm-form-card" hidden>
+          <div class="cm-panel-head">
+            <h2>Yetkiniz Yok</h2>
+            <p class="cm-muted">Bu hesap <code>public.admins</code> tablosuna eklenmemiş. Kendi hesabını eklemek için Supabase SQL Editor'de <code>supabase_setup.sql</code> dosyasının sonundaki sorguyu çalıştır.</p>
+          </div>
+          <div class="cm-btn-row">
+            <a href="topluluk.html" class="btn-secondary cm-btn-sm">Topluluğa Dön</a>
+            <button type="button" id="admin-logout-btn" class="cm-btn-danger">Çıkış Yap</button>
+          </div>
+        </div>
+
+        <!-- Panel -->
+        <div id="admin-panel" hidden>
+          <div class="cm-user-bar">
+            <div class="category-filters" id="admin-tabs" role="tablist">
+              <button type="button" class="filter-btn active" data-tab="pending">
+                Onay Bekleyen <span id="cnt-pending" class="filter-count">0</span>
+              </button>
+              <button type="button" class="filter-btn" data-tab="reports">
+                Bildirimler <span id="cnt-reports" class="filter-count">0</span>
+              </button>
+              <button type="button" class="filter-btn" data-tab="approved">
+                Yayında <span id="cnt-approved" class="filter-count">0</span>
+              </button>
+            </div>
+            <button type="button" class="cm-btn-danger" onclick="document.getElementById('admin-logout-btn').click()">Çıkış</button>
+          </div>
+
+          <div id="admin-list" class="cm-list-stack"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">SRYC — Yönetici Paneli</p>
+      <p class="footer-disclaimer">
+        Bu panel yalnızca yetkili yöneticiler içindir. Veritabanı yetkileri Supabase RLS ile korunur.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="community.js"></script>
+</body>
+</html>
