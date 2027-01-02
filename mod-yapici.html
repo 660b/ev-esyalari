@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T6W0EK3BWT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T6W0EK3BWT');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mod Yapıcı v1 — SRYC</title>
+  <meta name="description" content="Kod yazmadan kendi Minecraft Bedrock kılıç, kazma ve zırh setini tasarla; canlı 16x16 piksel editörüyle boya ve hazır .mcaddon dosyasını anında indir." />
+  <meta name="theme-color" content="#141210" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="SRYC" />
+  <meta property="og:title" content="SRYC Mod Yapıcı v1 — Bedrock Kılıç, Kazma & Zırh" />
+  <meta property="og:description" content="Tarayıcıda kendi Minecraft Bedrock .mcaddon ekipman modunu oluştur, 16x16 ikonunu boya, tarifini belirle ve ücretsiz indir." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="SRYC Mod Yapıcı v1" />
+  <meta name="twitter:description" content="Bedrock kılıç, kazma ve zırh modu oluşturucu." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230d1117'/%3E%3Crect x='1' y='1' width='14' height='14' fill='%2318202c'/%3E%3Crect x='3' y='3' width='10' height='10' fill='%23e06d3b'/%3E%3Crect x='5' y='5' width='6' height='6' fill='%23141210'/%3E%3Crect x='6' y='6' width='4' height='4' fill='%23d4a853'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="mod-yapici">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SRYC Ana Sayfa">
+        <svg class="brand-logo" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="5" fill="#1e1915" stroke="#4a4136" stroke-width="1"/>
+          <polygon points="12,4 19,8 12,12 5,8" fill="#e06d3b"/>
+          <polygon points="5,8 12,12 12,20 5,16" fill="#9c4824"/>
+          <polygon points="19,8 12,12 12,20 19,16" fill="#d4a853"/>
+        </svg>
+        <span class="brand-name">SRYC</span>
+      </a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="index.html?kategori=eklenti#eklentiler">Eklentiler</a>
+        <a href="index.html?kategori=texture#eklentiler">Textureler</a>
+        <a href="index.html?kategori=harita#eklentiler">Haritalar</a>
+        <a href="topluluk.html">Topluluk</a>
+        <a href="mod-yapici.html" class="active" aria-current="page">Mod Yapıcı</a>
+        <a href="index.html#hakkinda">Hakkında</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="yukle.html" class="btn-secondary cm-btn-sm">Topluluğa Yükle</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="page-subnav" aria-label="Mod Yapıcı Bölümleri">
+    <div class="container page-subnav-inner">
+      <a href="index.html" class="subnav-back">← Ana Sayfa</a>
+      <a href="#mod-bilgileri">1. Mod Bilgileri</a>
+      <a href="#esya-duzenleyici">2. Eşyalar &amp; Doku</a>
+      <a href="#paket-indir">3. İndir</a>
+      <a href="#nasil-kullanilir">Kurulum</a>
+      <a href="#paket-indir" class="subnav-cta">.mcaddon Oluştur</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <nav class="breadcrumb" aria-label="Sayfa Yolu">
+          <a href="index.html">SRYC</a>
+          <span aria-hidden="true">/</span>
+          <span>Mod Yapıcı</span>
+        </nav>
+        <div class="hero-badge">Minecraft Bedrock 1.21+ • v1 • %100 Tarayıcıda • Ücretsiz</div>
+        <h1>Mod Yapıcı</h1>
+        <p class="hero-desc">
+          Kod yazmadan kendi <strong>kılıç</strong>, <strong>kazma</strong> ve <strong>4 parça zırh</strong> setini oluştur. Renk paletini seç, <strong>16×16 piksel editöründe</strong> istediğin gibi boya, hasar / koruma / kazma hızı ve çalışma masası tarifini ayarla, tek tıkla <strong>hazır <code>.mcaddon</code></strong> indir!
+        </p>
+        <div class="hero-actions">
+          <a href="#esya-duzenleyici" class="btn-download">⚔ Modunu Tasarlamaya Başla</a>
+          <a href="topluluk.html" class="btn-secondary">Topluluk Modlarına Bak</a>
+        </div>
+        <div class="download-meta">
+          <span class="meta-pill meta-pill-game">Kılıç • Kazma • Kask • Göğüslük • Pantolon • Bot</span>
+          <span class="meta-pill">Otomatik 64×32 Zırh Kaplaması</span>
+          <span class="meta-pill">Çalışma Masası Tarifleri Dahil</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. MOD GENEL BİLGİLERİ -->
+    <section class="section section-alt" id="mod-bilgileri">
+      <div class="container">
+        <div class="section-head">
+          <h2>1. Mod Bilgileri ve Hızlı Set</h2>
+          <p>Ayarlar otomatik olarak tarayıcında taslak olarak saklanır.</p>
+        </div>
+
+        <div class="cm-form-card mm-card">
+          <div class="cm-field-row cm-field-row-3">
+            <div class="cm-field">
+              <label for="mm-pack-name">Mod Adı *</label>
+              <input type="text" id="mm-pack-name" class="search-input" maxlength="50" placeholder="Örn: Yakut Ekipmanları" />
+            </div>
+            <div class="cm-field">
+              <label for="mm-namespace">Kısa Kimlik (Namespace)</label>
+              <input type="text" id="mm-namespace" class="search-input mm-mono" maxlength="24" placeholder="yakut" />
+              <span class="cm-field-hint">Oyun içi ID örneği: <code id="mm-id-sample">yakut:yakut_kilic</code></span>
+            </div>
+            <div class="cm-field">
+              <label for="mm-author">Geliştirici</label>
+              <input type="text" id="mm-author" class="search-input" maxlength="32" placeholder="SRYC_Oyuncu" />
+            </div>
+          </div>
+
+          <div class="cm-field-row" style="margin-top:14px;">
+            <div class="cm-field">
+              <label for="mm-description">Mod Açıklaması</label>
+              <input type="text" id="mm-description" class="search-input" maxlength="140" placeholder="Yeni kılıç, kazma ve zırh seti ekler." />
+            </div>
+            <div class="cm-field-row">
+              <div class="cm-field">
+                <label for="mm-version">Sürüm</label>
+                <input type="text" id="mm-version" class="search-input mm-mono" maxlength="16" value="1.0.0" />
+              </div>
+              <div class="cm-field">
+                <label for="mm-pack-material">Hızlı Set Malzemesi</label>
+                <select id="mm-pack-material" class="cm-select"></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="mm-preset-bar">
+            <div class="mm-preset-group">
+              <span class="mm-label-sm">Tema / Renk Paleti:</span>
+              <div id="mm-palettes" class="mm-palettes"></div>
+            </div>
+            <div class="mm-color-pickers">
+              <label class="mm-color-chip">
+                <span>Ana Renk</span>
+                <input type="color" id="mm-base-color" value="#e03a4f" />
+              </label>
+              <label class="mm-color-chip">
+                <span>Vurgu / Sap</span>
+                <input type="color" id="mm-accent-color" value="#f5c26b" />
+              </label>
+              <button type="button" id="mm-generate-set-btn" class="btn-download cm-btn-sm">⚡ Tam Set Oluştur (6 Eşya)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EŞYALAR & DÜZENLEYİCİ -->
+    <section class="section" id="esya-duzenleyici">
+      <div class="container">
+        <div class="section-head">
+          <h2>
+            <span>2. Eşyalar ve Doku Editörü</span>
+            <span id="mm-item-count" class="count-badge">0 Eşya</span>
+          </h2>
+          <p>Sol taraftan bir eşya seç veya yeni kılıç / kazma / zırh ekle.</p>
+        </div>
+
+        <div class="mm-quick-add">
+          <span class="mm-label-sm">+ Yeni Eşya Ekle:</span>
+          <button type="button" class="btn-secondary cm-btn-sm" data-add-type="sword">⚔ Kılıç</button>
+          <button type="button" class="btn-secondary cm-btn-sm" data-add-type="pickaxe">⛏ Kazma</button>
+          <button type="button" class="btn-secondary cm-btn-sm" data-add-type="helmet">🪖 Kask</button>
+          <button type="button" class="btn-secondary cm-btn-sm" data-add-type="chestplate">🛡 Göğüslük</button>
+          <button type="button" class="btn-secondary cm-btn-sm" data-add-type="leggings">👖 Pantolon</button>
+          <button type="button" class="btn-secondary cm-btn-sm" data-add-type="boots">🥾 Bot</button>
+        </div>
+
+        <div class="mm-workbench">
+          <!-- Sol: Eşya Listesi -->
+          <aside class="mm-sidebar">
+            <div id="mm-items-list" class="mm-items-list"></div>
+            <p id="mm-empty-list" class="cm-muted mm-empty" hidden>Henüz eşya yok. Yukarıdan ekle veya <strong>Tam Set Oluştur</strong> butonunu kullan.</p>
+          </aside>
+
+          <!-- Sağ: Seçili Eşya Düzenleyici -->
+          <div class="mm-editor" id="mm-editor-panel">
+            <div class="mm-editor-head">
+              <div class="mm-editor-title">
+                <canvas id="mm-preview-icon" width="16" height="16" class="mm-pixel-thumb-lg"></canvas>
+                <div>
+                  <span id="mm-editor-type-badge" class="meta-pill">Kılıç</span>
+                  <h3 id="mm-editor-title">Eşya Seçilmedi</h3>
+                </div>
+              </div>
+              <div class="cm-btn-row">
+                <button type="button" id="mm-dup-item-btn" class="btn-secondary cm-btn-sm">Kopyala</button>
+                <button type="button" id="mm-del-item-btn" class="cm-btn-danger">Sil</button>
+              </div>
+            </div>
+
+            <div class="cm-form">
+              <div class="cm-field-row">
+                <div class="cm-field">
+                  <label for="mm-item-name">Görünen Ad *</label>
+                  <input type="text" id="mm-item-name" class="search-input" maxlength="48" />
+                </div>
+                <div class="cm-field">
+                  <label for="mm-item-id">Eşya ID</label>
+                  <input type="text" id="mm-item-id" class="search-input mm-mono" maxlength="32" />
+                </div>
+              </div>
+
+              <div class="cm-field-row cm-field-row-3">
+                <div class="cm-field">
+                  <label for="mm-item-type">Tür</label>
+                  <select id="mm-item-type" class="cm-select">
+                    <option value="sword">Kılıç</option>
+                    <option value="pickaxe">Kazma</option>
+                    <option value="helmet">Kask</option>
+                    <option value="chestplate">Göğüslük</option>
+                    <option value="leggings">Pantolon</option>
+                    <option value="boots">Bot</option>
+                  </select>
+                </div>
+                <div class="cm-field">
+                  <label for="mm-item-durability">Dayanıklılık</label>
+                  <input type="number" id="mm-item-durability" class="search-input mm-mono" min="10" max="32000" />
+                </div>
+                <div class="cm-field">
+                  <label for="mm-item-enchant">Büyülenebilirlik</label>
+                  <input type="number" id="mm-item-enchant" class="search-input mm-mono" min="0" max="30" />
+                </div>
+              </div>
+
+              <!-- Türüne göre dinamik istatistikler -->
+              <div class="cm-field-row cm-field-row-3" id="mm-stat-row">
+                <div class="cm-field" id="mm-field-damage">
+                  <label for="mm-item-damage">Saldırı Hasarı</label>
+                  <input type="number" id="mm-item-damage" class="search-input mm-mono" min="1" max="100" />
+                </div>
+                <div class="cm-field" id="mm-field-dig-speed">
+                  <label for="mm-item-dig-speed">Kazma Hızı</label>
+                  <input type="number" id="mm-item-dig-speed" class="search-input mm-mono" min="1" max="60" />
+                </div>
+                <div class="cm-field" id="mm-field-tier">
+                  <label for="mm-item-tier">Kazma Seviyesi</label>
+                  <select id="mm-item-tier" class="cm-select">
+                    <option value="minecraft:stone_tier">Taş</option>
+                    <option value="minecraft:iron_tier">Demir</option>
+                    <option value="minecraft:diamond_tier">Elmas</option>
+                    <option value="minecraft:netherite_tier">Netherit</option>
+                  </select>
+                </div>
+                <div class="cm-field" id="mm-field-protection">
+                  <label for="mm-item-protection">Zırh Koruması</label>
+                  <input type="number" id="mm-item-protection" class="search-input mm-mono" min="1" max="20" />
+                </div>
+              </div>
+
+              <div class="cm-field-row">
+                <div class="cm-field">
+                  <label for="mm-item-ingredient">Üretim / Onarım Malzemesi</label>
+                  <select id="mm-item-ingredient" class="cm-select"></select>
+                </div>
+                <div class="cm-field mm-toggles">
+                  <label class="mm-check">
+                    <input type="checkbox" id="mm-item-recipe" checked />
+                    <span>Çalışma masası tarifi ekle</span>
+                  </label>
+                  <label class="mm-check">
+                    <input type="checkbox" id="mm-item-foil" />
+                    <span>Büyülü parlama efekti (foil)</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Renk, Piksel Editörü ve Canlı Önizlemeler -->
+              <div class="mm-visual-grid">
+                <div class="mm-box">
+                  <div class="mm-box-head">
+                    <strong>16×16 Piksel Doku Editörü</strong>
+                    <button type="button" id="mm-reset-tex-btn" class="mm-mini-btn">Şablonu Sıfırla</button>
+                  </div>
+                  <div class="mm-item-colors">
+                    <label class="mm-color-chip">
+                      <span>Eşya Rengi</span>
+                      <input type="color" id="mm-item-primary" value="#e03a4f" />
+                    </label>
+                    <label class="mm-color-chip">
+                      <span>Vurgu / Sap</span>
+                      <input type="color" id="mm-item-accent" value="#f5c26b" />
+                    </label>
+                    <button type="button" id="mm-recolor-item-btn" class="mm-mini-btn">Renkle Yenile</button>
+                  </div>
+                  <div class="mm-paint-tools">
+                    <button type="button" class="mm-tool-btn active" data-tool="brush">Fırça</button>
+                    <button type="button" class="mm-tool-btn" data-tool="eraser">Silgi</button>
+                    <button type="button" class="mm-tool-btn" data-tool="pick">Damlalık</button>
+                    <input type="color" id="mm-brush-color" value="#ff5a6e" title="Fırça rengi" />
+                  </div>
+                  <div class="mm-pixel-wrap">
+                    <canvas id="mm-pixel-canvas" width="256" height="256" aria-label="16x16 Piksel Editörü"></canvas>
+                  </div>
+                  <p class="cm-field-hint">Tıkla veya sürükle; sağ tık ile sil.</p>
+                </div>
+
+                <div class="mm-side-previews">
+                  <div class="mm-box">
+                    <div class="mm-box-head">
+                      <strong>Çalışma Masası Tarifi</strong>
+                      <span class="cm-muted" id="mm-recipe-status">Aktif</span>
+                    </div>
+                    <div id="mm-recipe-grid" class="mm-recipe-grid"></div>
+                    <p class="cm-field-hint" id="mm-recipe-hint"></p>
+                  </div>
+
+                  <div class="mm-box" id="mm-armor-preview-box">
+                    <div class="mm-box-head">
+                      <strong>Oyuncu Zırh Önizleme</strong>
+                      <span class="cm-muted">64×32 Bedrock UV</span>
+                    </div>
+                    <div class="mm-armor-stage">
+                      <canvas id="mm-armor-body-canvas" width="96" height="128" class="mm-armor-body"></canvas>
+                      <div class="mm-uv-wrap">
+                        <canvas id="mm-armor-uv-canvas" width="64" height="32" class="mm-armor-uv"></canvas>
+                        <span class="cm-field-hint" id="mm-armor-uv-label">Katman 1 (64×32)</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PAKETLEME & İNDİRME -->
+    <section class="section section-alt" id="paket-indir">
+      <div class="container">
+        <div class="section-head">
+          <h2>3. Paketle ve İndir</h2>
+          <p>Dosya tamamen tarayıcında üretilir, sunucuya hiçbir şey gönderilmez.</p>
+        </div>
+
+        <div class="cm-form-card mm-export-card">
+          <div class="mm-export-info">
+            <div class="mm-stats-badges" id="mm-export-stats"></div>
+            <p class="cm-muted" id="mm-export-filename"></p>
+          </div>
+          <div id="mm-status-msg" class="cm-msg" hidden></div>
+          <div class="cm-btn-row">
+            <button type="button" id="mm-download-btn" class="btn-download">⬇ .mcaddon Oluştur &amp; İndir</button>
+            <button type="button" id="mm-toggle-tree-btn" class="btn-secondary cm-btn-sm">Dosya Ağacını Göster</button>
+            <a href="yukle.html" class="btn-secondary cm-btn-sm">↑ Toplulukta Yayınla</a>
+          </div>
+          <pre id="mm-file-tree" class="mm-file-tree" hidden></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- KURULUM -->
+    <section class="section" id="nasil-kullanilir">
+      <div class="container">
+        <div class="section-head">
+          <h2>Oluşturduğun Modu Nasıl Kurarsın?</h2>
+          <p>Minecraft Bedrock (Windows &amp; Mobil) ile tam uyumlu.</p>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3>.mcaddon İndir</h3>
+            <p>Yukarıdaki butona basarak Behavior Pack ve Resource Pack içeren tek dosyalık <code>.mcaddon</code> paketini indir.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3>Minecraft'ta Aç</h3>
+            <p>Dosyaya bilgisayarda çift tıkla veya telefonda dokun. Minecraft otomatik açılır ve iki paketi birden içe aktarır.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3>Dünyanda Etkinleştir</h3>
+            <p>Dünya ayarlarında <strong>Kaynak</strong> ve <strong>Davranış</strong> paketlerinden modunu aktif et. Deneysel ayar gerekmez!</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3>İstersen Paylaş</h3>
+            <p>Test edip beğendiysen <a href="yukle.html" class="cm-inline-link">Mod Yükle</a> sayfasından göndererek Topluluk vitrininde yayınlayabilirsin.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">SRYC — Mod Yapıcı v1</p>
+      <p class="footer-disclaimer">
+        Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="mod-maker.js"></script>
+</body>
+</html>
